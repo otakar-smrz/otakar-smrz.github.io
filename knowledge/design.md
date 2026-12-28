@@ -25,12 +25,13 @@ Coarse, impressionistic brush strokes; few, large, slightly untidy shapes; leave
 | File | Scene | Status |
 |---|---|---|
 | `forest` | Wild mixed forest by a lake: firs, birches, an oak, angular rocks | "The top painting is great!" Do not change without being asked |
-| `courtyard` | Arabic, **summer**: arches, a fountain, an olive tree | Published |
-| `temple` | Korean, **autumn**: a temple hall, a maple twig, pine, misty mountains | Published |
-| `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published |
+| `desert` | Arabic, **summer**: a starry night over dunes, with rocks in the distance. The tower houses of Sanaa and a courtyard with an olive tree came before it | Draft |
+| `temple` | Korean, **autumn**: a small temple below a granite wall on a wooded ridge, shaped after photos of Ulsanbawi in Seoraksan; maple leaves, pine | Draft |
+| `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published. A poet's shrine and Damavand, \"fine\" [Otakar, 2026-12-28] |
+| `ruin` | Czech, **winter**: a castle ruin on two rocks, after Trosky, with firs and a rowan with orange berries. A cottage and a chapel were tried first and left out | Draft |
 
 
-The order is Arabic, Korean, Farsi. The picture stands where reading begins: right for Arabic and Farsi, left for Korean.
+The order is Czech, Arabic, Korean, Farsi. The picture stands where reading begins: right for Arabic and Farsi, left for Korean and Czech.
 
 Inspiration: Sérusier's *The Talisman*, Tom Thomson's *The Jack Pine*, Klimt's birch and beech forests, Kandinsky's Murnau landscapes, Slavíček's birches.
 

@@ -12,8 +12,6 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 - Music: what would Otakar like to say about it? The page only names it.
 
-- Feedback on the summer (Arabic), autumn (Korean) and spring (Farsi) paintings.
-- A winter painting for Czech, to complete the four seasons.
 
 ## Ideas
 

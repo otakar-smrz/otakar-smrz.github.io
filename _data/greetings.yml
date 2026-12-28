@@ -1,17 +1,34 @@
 # Greetings, in page order. Every sentence has its English translation, shown on hover or tap.
 hint: "Hover over a sentence, or tap it, to read it in English."
 list:
+  - lang: cs
+    name: "Česky"
+    dir: ltr
+    painting: ruin
+    alt: "Painting of a snowy hillside in winter, with a castle ruin on two rocks, firs and a rowan with orange berries"
+    riddle:
+      - text: "Kdo umí všechny jazyky, ale nikdy nepromluví první?"
+        en: "Who knows every language, but never speaks first?"
+    intro:
+      - text: "Ozvěna!"
+        en: "An echo!"
+      - text: "Já jsem Otakar."
+        en: "And I am Otakar."
+      - text: "Taky vás rád nechám mluvit, jen se občas na něco zeptám."
+        en: "I am happy to let you talk too, I will just ask something now and then."
+      - text: "Česky nebo anglicky."
+        en: "In Czech or English."
   - lang: ar
     name: "العربية"
     dir: rtl
-    painting: courtyard
-    alt: "Painting of a courtyard with arches, a fountain and an olive tree in summer"
+    painting: desert
+    alt: "Painting of a summer night in the desert, with many stars above dunes and distant rocks"
     riddle:
-      - text: "أسمعك، والجواب عندك."
-        en: "I hear you, and the answer is with you."
-      - text: "من أنا؟"
-        en: "Who am I?"
+      - text: "ما الشيء الذي كلما أعطيت منه زاد؟"
+        en: "What grows, the more of it you give away?"
     intro:
+      - text: "المعرفة!"
+        en: "Knowledge!"
       - text: "أنا أوتاكار."
         en: "I am Otakar."
       - text: "درست العربية الفصحى، وأعرف شيئًا من اللهجات."
@@ -24,17 +41,15 @@ list:
     name: "한국어"
     dir: ltr
     painting: temple
-    alt: "Painting of a Korean temple in autumn, seen past a maple twig and pine, with misty mountains"
+    alt: "Painting of a Korean mountain temple in autumn, below a pale granite ridge, seen past maple leaves and pine"
     riddle:
-      - text: "가을입니다."
-        en: "It is autumn."
-      - text: "산이 조용합니다."
-        en: "The mountain is quiet."
-      - text: "무슨 생각을 하세요?"
-        en: "What are you thinking about?"
+      - text: "이름을 부르면 사라지는 것은 무엇일까요?"
+        en: "What disappears when you call its name?"
     intro:
-      - text: "안녕하세요?"
-        en: "Hello!"
+      - text: "침묵입니다."
+        en: "Silence."
+      - text: "가을 산이 조용합니다."
+        en: "The autumn mountain is quiet."
       - text: "저는 오타카르입니다."
         en: "I am Otakar."
       - text: "한국어를 조금 배웠습니다."

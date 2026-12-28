@@ -4,7 +4,7 @@ title: Coaching
 # The text is in _data/. This file only arranges it.
 ---
 {% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="hero">
-  <nav>{% include menu.html %}<div><a href="#en">English</a><a href="#cs" lang="cs">Česky</a>{% for g in site.data.greetings.list %}<a href="#{{ g.lang }}" lang="{{ g.lang }}">{{ g.name }}</a>{% endfor %}</div></nav>
+  <nav>{% include menu.html %}</nav>
   <div class="say">
     <h1>{{ en.headline }}</h1>
     <p class="cs" lang="cs">{{ cs.headline }}</p>
@@ -24,9 +24,9 @@ title: Coaching
 {% endfor %}</section>
 {% include lines.html name="untangle" height="560" %}
 <section class="band">
-  <p class="hint">{{ site.data.greetings.hint }}</p>
   <div class="more">
-{% for g in site.data.greetings.list %}  <article id="{{ g.lang }}" dir="{{ g.dir }}">
+{% for g in site.data.greetings.list %}{% if forloop.first %}  <p class="hint">{{ site.data.greetings.hint }}</p>
+{% endif %}  <article id="{{ g.painting }}" dir="{{ g.dir }}">
     <img src="/assets/paintings/{{ g.painting }}.webp" width="960" height="720" loading="lazy" alt="{{ g.alt | escape }}">
     <div lang="{{ g.lang }}">
       <h2>{% include sentences.html list=g.riddle %}</h2>
