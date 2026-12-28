@@ -13,7 +13,7 @@ description: Record new facts, wishes or corrections from Otakar and carry them 
 3. Change the page if it should change. Words are in `_data/`. If the meaning changes in English, change Czech too, and the other way round. Every greeting sentence needs its `en` translation.
 4. Run `studio/build.sh` and `node studio/screenshots.cjs /tmp/shots`. Look at the desktop, phone and dark pictures, and correct what is wrong.
 5. Commit the knowledge and the page together, with a message that says what changed for the reader. Push to `main` if Otakar asked for the change; show it first if you invented wording or changed the design.
-6. After a push, look at the workflow runs "pages build and deployment" and "Check site". Report that it is live only when the first has succeeded.
+6. After a push, look at the workflow runs "pages build and deployment" and "Check site". Report that it is live only when the first has succeeded. Its log must show the commit you pushed and a Jekyll build step: never add a `.nojekyll` file, because GitHub would then serve the raw templates.
 7. Tell Otakar in a few lines what is new on the page, what was only recorded, and what still needs an answer.
 
 ## A photo
