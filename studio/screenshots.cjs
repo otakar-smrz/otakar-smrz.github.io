@@ -10,14 +10,14 @@ const server = http.createServer((q, s) => {
 (async () => {
   fs.mkdirSync(out, { recursive: true }); await new Promise(r => server.listen(0, r));
   const b = await chromium.launch(); let failed = false;
-  for (const [name, width, colorScheme] of [['desktop', 1280, 'light'], ['phone', 390, 'light'], ['phone-dark', 390, 'dark']]) {
-    const p = await b.newPage({ viewport: { width, height: 844 }, colorScheme, deviceScaleFactor: 1 });
+  for (const [page, url] of [['home', '/'], ['coach', '/coach/'], ['career', '/career/']]) for (const [size, width, colorScheme] of [['desktop', 1280, 'light'], ['phone', 390, 'light'], ['phone-dark', 390, 'dark']]) {
+    const name = `${page}-${size}`, p = await b.newPage({ viewport: { width, height: 844 }, colorScheme, deviceScaleFactor: 1 });
     p.on('pageerror', e => { failed = true; console.error(e.message); });
-    await p.goto(`http://localhost:${server.address().port}/`);
+    await p.goto(`http://localhost:${server.address().port}${url}`);
     await p.evaluate(async () => { const i = [...document.images]; i.forEach(x => x.loading = 'eager'); await Promise.all(i.map(x => x.decode())); await document.fonts.ready; });
     if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth)) { failed = true; console.error(`${name}: the page scrolls sideways`); }
-    await p.locator('.t').last().click();
-    if (!await p.locator('#tip').isVisible()) { failed = true; console.error(`${name}: tapping a sentence shows no translation`); }
+    if (page === 'coach') await p.locator('.t').last().click();
+    if (page === 'coach' && !await p.locator('#tip').isVisible()) { failed = true; console.error(`${name}: tapping a sentence shows no translation`); }
     await p.keyboard.press('Escape'); await p.mouse.move(0, 0); await p.evaluate(() => { document.activeElement.blur(); scrollTo(0, 0); });
     await p.screenshot({ path: `${out}/${name}.png`, fullPage: true });
   }

@@ -31,4 +31,8 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 - Google Scholar: https://scholar.google.com/citations?user=flBSfMoAAAAJ
 - GitHub: https://github.com/otakar-smrz
 
-Career history is not recorded here: Otakar gave the CV for reference only and asked not to publish it.
+## Career
+
+The timeline stays on LinkedIn. `/career/` tells stories of collaborations instead; those are what Otakar values most, together with future engagements. [Otakar, 2026-12-28] No employer names on the site or in this repository. The full CV was given for reference only and must not be published.
+
+Today: agentic AI, knowledge graphs, coaching and music. Languages are part of the interests and projects; Arabic was long ago, so it is not highlighted up front. [Otakar, 2026-12-28]

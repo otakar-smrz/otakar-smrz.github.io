@@ -1,5 +1,14 @@
 # The look
 
+## Pages
+
+Each page has one purpose, its own address and its own scenery. [2026-12-28]
+
+- `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28]
+- `/coach/`: coaching, for possible clients.
+- `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
+- `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
+
 One page with room to breathe, painted scenes and rounded shapes. It should inspire fantasy and feel like a quiet place to sit and talk.
 
 ## Colours and type
@@ -16,10 +25,10 @@ Coarse, impressionistic brush strokes; few, large, slightly untidy shapes; leave
 | File | Scene | Status |
 |---|---|---|
 | `forest` | Wild mixed forest by a lake: firs, birches, an oak, angular rocks | "The top painting is great!" Do not change without being asked |
-| `birches` | Birch trunks over a carpet of small leaves, after Klimt and Slavíček | Published |
 | `courtyard` | Arabic, **summer**: arches, a fountain, an olive tree | Published |
 | `temple` | Korean, **autumn**: a temple hall, a maple twig, pine, misty mountains | Published |
 | `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published |
+
 
 The order is Arabic, Korean, Farsi. The picture stands where reading begins: right for Arabic and Farsi, left for Korean.
 
@@ -32,3 +41,25 @@ Inspiration: Sérusier's *The Talisman*, Tom Thomson's *The Jack Pine*, Klimt's 
 - A symmetrical, realistic lake view: too tidy, not coarse enough.
 - A single round tree with a sun and smooth boulders: "more like an orchard", no sun necessary, rocks rather than boulders.
 - A birch wood with rocks: the rocks did not fit there.
+- The birch wood in the middle of the coaching page: it "makes little sense" there. Its code is still in `studio/paintings.html`.
+- A photo in a perfect circle: "weird".
+
+## Portrait
+
+`assets/lines/stamp.webp` is Otakar's photo turned into a coarse, imperfect stamp in indigo ink, printed straight on a stave, without any background. The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `studio/stamp.py` makes it. The photo itself is not in this repository.
+
+Tried before: drawn avatars, a painted forest around the photo, a toned photo, a circle, an ink blot ("too symmetrical and aura-like") and a wax seal ("too heavy and concrete, while a stamp is imperfectly printed"). [Otakar, 2026-12-28]
+
+## The five lines
+
+`/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `studio/lines.cjs` draws them from `studio/lines.html`, in a light and a dark version each.
+
+- `hills`: the stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
+- `together`: separate lines join into one stave
+- `graph`: lines meet in knots, like a knowledge graph
+- `untangle`: a tangle comes out as calm lines, for coaching
+- `letters`: a line learns to write, for languages
+- `stave`: a short stave, which `studio/stamp.py` joins with the portrait into `stamp`
+- `open`: the lines end openly, for the invitation
+
+"Great idea and approach!" [Otakar, 2026-12-28]

@@ -1,16 +1,18 @@
 // Checks the built site, and that nothing private is about to become public.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
-const bad = [], html = readFileSync('_site/index.html', 'utf8');
-const ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map(m => m[1]));
-for (const [, u] of html.matchAll(/ (?:src|href)="([^"]*)"/g)) {
-  if (u.startsWith('#')) { if (!ids.has(u.slice(1))) bad.push(`link to missing section ${u}`); }
-  else if (!/^https:/.test(u) && !existsSync('_site/' + u.split('?')[0])) bad.push(`missing file "${u}"`);
+const bad = [], pages = execSync("find _site -name '*.html'").toString().trim().split('\n');
+for (const page of pages) {
+  const html = readFileSync(page, 'utf8'), ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map(m => m[1]));
+  for (const [, u] of html.matchAll(/ (?:src|href)="([^"]*)"/g)) {
+    if (u.startsWith('#')) { if (!ids.has(u.slice(1))) bad.push(`${page}: link to missing section ${u}`); }
+    else if (!/^https:/.test(u)) { const f = '_site' + u.split(/[?#]/)[0]; if (!u.startsWith('/') || !existsSync(f.endsWith('/') ? f + 'index.html' : f)) bad.push(`${page}: missing "${u}"`); }
+  }
+  if (/\{\{|\{%/.test(html)) bad.push(`${page}: unprocessed template code`);
+  if (/data-en=""/.test(html)) bad.push(`${page}: a sentence has no English translation`);
+  if (/<(h1|h2|h3|p|li)[^>]*>\s*<\/\1>/.test(html)) bad.push(`${page}: an empty heading, paragraph or list item`);
 }
-if (/\{\{|\{%/.test(html)) bad.push('unprocessed template code on the page');
-if (/data-en=""/.test(html)) bad.push('a greeting sentence has no English translation');
-if (/<(h1|h2|p|li)[^>]*>\s*<\/\1>/.test(html)) bad.push('an empty heading, paragraph or question');
-for (const f of readdirSync('_site')) if (!['index.html', 'assets'].includes(f)) bad.push(`"${f}" should not be on the website`);
+for (const f of readdirSync('_site')) if (!['index.html', 'assets', 'coach', 'career'].includes(f)) bad.push(`"${f}" should not be on the website`);
 // The repository is public: no email addresses or phone numbers in any text file
 const files = execSync('git ls-files -co --exclude-standard -z').toString().split('\0').filter(f => f && existsSync(f) && !/\.(webp|jpg|png|woff2)$/.test(f));
 for (const f of files) {

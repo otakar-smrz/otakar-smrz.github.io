@@ -13,7 +13,7 @@ First person, "you". Coaching may be called coaching.
 
 ## Czech
 
-Formal *vy*, lower case. Natural spoken Czech, as in "Co se vám pořád honí hlavou?". Written for Czech readers, not translated word for word.
+Formal *vy*, lower case. Natural spoken Czech, as in "Co se vám pořád honí hlavou?". Written for Czech readers, not translated word for word. Teams are *různorodé*, not *rozmanité*. [Otakar, 2026-12-28]
 
 ## Arabic, Korean, Farsi
 

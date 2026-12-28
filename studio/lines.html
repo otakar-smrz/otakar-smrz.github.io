@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf-8"><script>
+// Five brushed lines that run through the pages, like a stave. Each scene bends them in its own way.
+let g,seed,dark;const R=()=>(seed=(seed*16807)%2147483647)/2147483647,r=(a,b)=>a+(b-a)*R(),TAU=Math.PI*2;
+const ink=()=>dark?'#cbb0ea':'#4b0082',soft=()=>dark?'#8f6bb8':'#a98acb',gold='#ffa500',deep=()=>dark?'#ffb93d':'#ee8a00';
+// a dry brush pulled along the points: many bristles, uneven pressure, a few gaps
+function brush(P,w,c){const n=P.length,N=[],pr=[];const a=r(0,9),b=r(0,9);
+  for(let i=0;i<n;i++){const p=P[Math.max(0,i-1)],q=P[Math.min(n-1,i+1)],d=Math.hypot(q[0]-p[0],q[1]-p[1])||1;N.push([-(q[1]-p[1])/d,(q[0]-p[0])/d]);pr.push(.8+.22*Math.sin(i/47+a)+.14*Math.sin(i/19+b))}
+  g.strokeStyle=c;g.lineCap='round';g.lineJoin='round';const k=Math.max(5,Math.round(w/2));
+  for(let j=0;j<k;j++){const o=(j/(k-1)-.5)*w,ph=r(0,9),edge=Math.abs(o)/w*2;let i=Math.round(r(0,5+edge*18));const stop=n-Math.round(r(0,5+edge*18));
+    while(i<stop){const e=Math.min(stop,i+Math.round(r(90,420)*(1.25-edge*.6)));g.lineWidth=w/k*r(1.3,2.1);g.globalAlpha=r(.8,1);g.beginPath();
+      for(let m=i;m<e;m++){const f=o*pr[m]+Math.sin(m/31+ph)*.7,x=P[m][0]+N[m][0]*f,y=P[m][1]+N[m][1]*f;m===i?g.moveTo(x,y):g.lineTo(x,y)}g.stroke();i=e+Math.round(r(1,3+edge*9))}}
+  g.globalAlpha=1}
+const run=(f,n=1100)=>Array.from({length:n},(_,i)=>f(i/(n-1)));
+const smooth=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+function note(x,y,z){const c=gold,a=-.38;
+  g.save();g.translate(x,y);g.rotate(a);g.beginPath();g.ellipse(0,0,z*1.12,z*.8,0,0,TAU);g.clip();g.fillStyle=c;g.fillRect(-2*z,-2*z,4*z,4*z);
+  for(let i=0;i<9;i++)brushLocal(-z*1.3,(i/8-.5)*z*1.8,z*2.6,z*.3,i%3?c:deep());g.restore()}
+function brushLocal(x,y,l,w,c){g.strokeStyle=c;for(let i=0;i<5;i++){g.lineWidth=w/4;g.globalAlpha=r(.5,.95);g.beginPath();g.moveTo(x,y+(i/4-.5)*w);g.lineTo(x+l,y+(i/4-.5)*w+r(-2,2));g.stroke()}g.globalAlpha=1}
+const W=2400;const spline=(pts,n=1100)=>run(t=>{const u=t*(pts.length-1),i=Math.min(pts.length-2,Math.floor(u)),f=u-i,p=k=>pts[Math.max(0,Math.min(pts.length-1,k))],[a,b,c,d]=[p(i-1),p(i),p(i+1),p(i+2)];return[0,1].map(q=>.5*(2*b[q]+(c[q]-a[q])*f+(2*a[q]-5*b[q]+4*c[q]-d[q])*f*f+(3*b[q]-a[q]-3*c[q]+d[q])*f**3))},n);
+const scenes={
+ // the stave swells into hills
+ hills:[760,11,()=>{const Y=(i,x)=>{const u=x/W,h=smooth(.12,.62,u);const hill=Math.sin(u*5.2-1.25)*150+Math.sin(u*10.5+.6+i*.32)*54;return 470+(i-2)*(30+h*52)-h*(hill+30)*(1-i*.17)};
+   for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(W+120);return[x,Y(i,x)]}),17+i*1.5,ink());
+   // chords: notes on several lines at once
+   for(const [x,on] of [[210,[3]],[430,[0,2,4]],[690,[2]],[900,[0,2,3]],[1110,[1]],[1330,[0,1,3,4]],[1570,[2]],[1760,[0,2,4]],[1990,[1,3]],[2210,[0,2,3]]])for(const i of on)note(x+r(-7,7),Y(i,x),r(25,31))}],
+ // separate lines come together
+ together:[460,23,()=>{const from=[60,140,225,310,385],to=[2,0,4,1,3];const Y=(i,x)=>{const u=x/W,a=smooth(.1,.72,u);return from[i]*(1-a)+(150+to[i]*38)*a+Math.sin(u*9+i*1.9)*48*(1-smooth(.4,.74,u))};
+   for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(W+120);return[x,Y(i,x)]}),19,i===3?deep():ink());
+   for(const [x,i] of [[420,1],[760,4],[1010,0],[1760,3],[2060,2]])note(x,Y(i,x),29)}],
+ // knots and links
+ graph:[540,37,()=>{const n=[[-60,270],[330,130],[420,400],[760,260],[1040,90],[1110,430],[1400,270],[1690,120],[1770,420],[2070,250],[2460,130],[2460,390],[-60,90],[-60,450]];
+   for(const q of [[12,1,3,5,8,11],[0,2,3,4,7,10],[13,2,5,6,7,9,11],[0,1,4,6,8,9,10],[13,2,3,6,9,10]])brush(spline(q.map(k=>n[k])),15,ink());
+   for(const [k,z] of [[1,26],[2,32],[3,44],[4,28],[5,34],[6,48],[7,30],[8,28],[9,38]])note(...n[k],z)}],
+ // a tangle that comes out as calm lines
+ untangle:[560,51,()=>{for(let i=0;i<5;i++){const n=[2,3,2,3,4][i],s=i%2?-1:1,a=[0,.5,.25,.8,.4][i]*TAU,rx=[230,150,300,190,110][i],ry=[190,150,120,205,95][i];
+   brush(run(t=>{const m=Math.exp(-(((t-.37)/.15)**2)),e=smooth(.4,.68,t),q=a+s*TAU*(n+1.5)*smooth(.06,.7,t)*1.0;const x=-60+t*(W+120),y0=280+(i-2)*(44*e+26*(1-e))+(1-e)*Math.sin(t*9+i*2)*24;return[x+m*rx*Math.sin(q),y0+m*ry*Math.cos(q)]},1700),17,i===2?deep():ink())}
+   note(1770,236,30);note(2050,324,30)}],
+ // the lines learn to write
+ letters:[460,67,()=>{for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(W+120);return[x,150+i*42+Math.sin(t*5+1)*16]}),11,soft());
+   const A=[60,150,62,66,170,58,64,60,155,64,-120,60,66,160,62,58,-110,64,60,60],at=u=>{const k=Math.floor(u),f=smooth(0,1,u-k),v=q=>A[Math.max(0,Math.min(19,q))];return v(k)*(1-f)+v(k+1)*f};
+   brush(run(t=>{const u=t*19,h=at(u),e=smooth(0,.04,t)*(1-smooth(.96,1,t)),c=Math.cos(u*TAU);return[120+t*2140-Math.sin(u*TAU)*62*e+c*-22*e,262+Math.sin(t*5+1)*16-(h>0?(c>0?c*h:c*52):(c>0?c*56:-c*h*-1*-1))*e]},2800),20,ink());
+   for(const [x,y] of [[470,52],[960,60],[1015,66],[1540,48],[1960,60]])note(x,y,17)}],
+ // the lines stay open
+ open:[380,83,()=>{const end=[1500,1780,1640,1930,1420];for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(end[i]+60);return[x,110+i*42+Math.sin(x/420+1)*22-smooth(1000,2000,x)*(3-i)*16]}),18,ink());note(2090,170,34)}]};
+// a short stave, on which the portrait is stamped (studio/stamp.py joins them)
+scenes.stave=[1000,97,()=>{for(let i=0;i<5;i++){const a=r(0,60),b=[1330,1420,1370,1290,1400][i];brush(run(t=>{const x=a+t*(b-a);return[x,470+i*78+Math.sin(x/260+.4)*26-(x/1400)*70]},800),17,ink())}},1440];
+window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
+</script>

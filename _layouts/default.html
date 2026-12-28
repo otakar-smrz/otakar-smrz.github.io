@@ -1,0 +1,18 @@
+{% assign site_ = site.data.site %}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site_.name }}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.description | default: site_.description | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ page.share_title | default: site.data.en.headline | escape }}">
+<meta property="og:description" content="{{ page.description | default: site_.share_description | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/preview.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+{{ content }}</body>
+</html>
