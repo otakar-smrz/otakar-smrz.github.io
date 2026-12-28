@@ -1,0 +1,62 @@
+# Greetings, in page order. Every sentence has its English translation, shown on hover or tap.
+hint: "Hover over a sentence, or tap it, to read it in English."
+list:
+  - lang: ar
+    name: "العربية"
+    dir: rtl
+    painting: courtyard
+    alt: "Painting of a courtyard with arches, a fountain and an olive tree in summer"
+    riddle:
+      - text: "أسمعك، والجواب عندك."
+        en: "I hear you, and the answer is with you."
+      - text: "من أنا؟"
+        en: "Who am I?"
+    intro:
+      - text: "أنا أوتاكار."
+        en: "I am Otakar."
+      - text: "درست العربية الفصحى، وأعرف شيئًا من اللهجات."
+        en: "I studied Fusha, the standard Arabic, and know bits of the dialects."
+      - text: "أما جلساتنا فبالإنجليزية أو التشيكية فقط."
+        en: "Our sessions, though, are in English or Czech only."
+      - text: "أهلًا بك!"
+        en: "Welcome!"
+  - lang: ko
+    name: "한국어"
+    dir: ltr
+    painting: temple
+    alt: "Painting of a Korean temple in autumn, seen past a maple twig and pine, with misty mountains"
+    riddle:
+      - text: "가을입니다."
+        en: "It is autumn."
+      - text: "산이 조용합니다."
+        en: "The mountain is quiet."
+      - text: "무슨 생각을 하세요?"
+        en: "What are you thinking about?"
+    intro:
+      - text: "안녕하세요?"
+        en: "Hello!"
+      - text: "저는 오타카르입니다."
+        en: "I am Otakar."
+      - text: "한국어를 조금 배웠습니다."
+        en: "I have learned a little Korean."
+      - text: "대화는 영어나 체코어로만 합니다."
+        en: "Our conversations are in English or Czech only."
+  - lang: fa
+    name: "فارسی"
+    dir: rtl
+    painting: garden
+    alt: "Painting of a Persian garden in spring, with almond blossom, tulips, cypresses, a water channel and a snowy mountain"
+    riddle:
+      - text: "آن چیست که مال شماست، ولی دیگران بیشتر از آن استفاده می‌کنند؟"
+        en: "What is it that belongs to you, but others use it more?"
+    intro:
+      - text: "نام شما!"
+        en: "Your name!"
+      - text: "نام من اوتاکار است."
+        en: "My name is Otakar."
+      - text: "نام شما چیست؟"
+        en: "What is your name?"
+      - text: "من کمی فارسی بلدم."
+        en: "I know a little Farsi."
+      - text: "گفت‌وگوهای ما فقط به انگلیسی یا چکی است."
+        en: "Our conversations are in English or Czech only."

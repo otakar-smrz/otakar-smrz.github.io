@@ -1,0 +1,34 @@
+# Facts about Otakar
+
+Only facts that are already public or that Otakar has cleared for the page. The source is in brackets. Facts without a place on the page are kept here for later use.
+
+## Now
+
+- Otakar Smrž, Ph.D., lives in Prague. [GitHub profile, 2026-12]
+- In training as a coach in an accredited course at QED GROUP, and looking for new clients as part of it. [LinkedIn post, about 2026-11]
+- Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
+- LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
+- Affiliated with Džám-e Džam Language Institute, dzamedzam.eu. [GitHub and Google Scholar profiles, 2026-12]
+
+## Languages
+
+- Czech and English: coaches in both. [LinkedIn post]
+- Arabic: studied Fusha (standard Arabic) and knows bits of the dialects. Not native. [Otakar, 2026-12-28]
+- Farsi and Korean: basic, textbook level. [Otakar, 2026-12-28]
+
+## Research and open source
+
+- Ph.D. thesis at Charles University, 2007: "Functional Arabic Morphology: Formal System and Implementation". [Google Scholar]
+- ElixirFM, a model of Arabic morphology in Haskell: https://github.com/otakar-smrz/elixir-fm
+- Encode Arabic, conversion between Arabic script and its transliterations: https://github.com/otakar-smrz/encode-arabic
+- Prague Arabic Dependency Treebank; the 2004 paper with Hajič and others is the most cited, with 262 citations. [Google Scholar, 2026-12-28]
+- Online Text Flow, live multilingual subtitles for the ELITR project: https://github.com/ELITR/online-text-flow
+- 912 citations, h-index 15. [Google Scholar, 2026-12-28]
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/otakarsmrz (refuses automated visits, so ask Otakar for a screenshot or text)
+- Google Scholar: https://scholar.google.com/citations?user=flBSfMoAAAAJ
+- GitHub: https://github.com/otakar-smrz
+
+Career history is not recorded here: Otakar gave the CV for reference only and asked not to publish it.

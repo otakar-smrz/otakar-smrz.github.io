@@ -1,0 +1,10 @@
+# GitHub Pages builds this repository with Jekyll on every push to main.
+# Only index.html and assets/ reach the website. Everything excluded here stays
+# in the repository, which is public, so it can still be read on GitHub.
+url: "https://otakar-smrz.github.io"
+exclude:
+  - CLAUDE.md
+  - README.md
+  - knowledge/
+  - studio/
+  - node_modules/

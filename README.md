@@ -1,8 +1,12 @@
 # otakar-smrz.github.io
 
-A plain website with no build step: edit a file, and GitHub Pages serves it.
+The website of Otakar Smrž, https://otakar-smrz.github.io, and the knowledge it is made from.
 
-- `index.html`: all text, in five languages. English translations of the Arabic, Korean and Farsi sentences are in `data-en`.
-- `style.css`: colours, type and layout
-- `*.webp`: the paintings, drawn by `source/painting.html`
-- `fonts/`: Nunito and Vazirmatn, both under the SIL Open Font License
+- **`knowledge/`** holds the facts, the coaching offer, the voice, the design and the open questions
+- **`_data/`** holds the words on the page
+- **`studio/`** holds the tools, including the code that paints the pictures
+- **`CLAUDE.md`** tells Claude Code how to work here
+
+GitHub Pages builds the site from `main` on every push. To build it yourself, run `studio/build.sh` (needs Ruby and Node).
+
+The fonts Nunito and Vazirmatn are under the SIL Open Font License.

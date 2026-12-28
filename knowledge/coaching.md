@@ -1,0 +1,29 @@
+# The coaching offer
+
+In Otakar's own published words where possible. [LinkedIn post and services page, seen 2026-12-28]
+
+## For whom
+
+People with a personal or professional challenge. The LinkedIn service names life, business and career development coaching. Otakar does not need to know their field or their story.
+
+## The questions people carry
+
+> What keeps going round in my head? Who could help me with that? What if they don't understand my situation? How different can their questions ever be from mine? How could I find my own answer? When will I finally sort this out? And what do I actually want and need to change?
+
+The first is the headline of the page, turned towards the visitor.
+
+## How it works
+
+- Otakar listens and asks thoughtfully, in confidence and without judgment.
+- Clients find their own way and make their own decisions.
+- A coach is not a trainer, an adviser or a mentor. The coach listens and looks for the way forward together with the client.
+
+## Practical
+
+- In English or Czech, in Prague or online.
+- Contact is through LinkedIn.
+- Price, length and number of sessions: not decided for the page. See `open.md`.
+
+## Enquiries and clients
+
+Nothing about them belongs in this repository. A private Google Sheet was suggested for follow-up: name, source, interest, stage, last contact, next step, next date.

@@ -1,108 +1,61 @@
-<!DOCTYPE html>
+---
+# The text is in _data/. This file only arranges it.
+---
+{% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Otakar Smrž</title>
+<title>{{ site_.name }}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Coaching with Otakar Smrž, in English or Czech, in Prague or online. Koučování česky nebo anglicky, v Praze nebo online.">
-<link rel="canonical" href="https://otakar-smrz.github.io/">
-<meta property="og:title" content="What keeps going round in your head?">
-<meta property="og:description" content="Coaching with Otakar Smrž, in English or Czech, in Prague or online.">
-<meta property="og:url" content="https://otakar-smrz.github.io/">
-<meta property="og:image" content="https://otakar-smrz.github.io/preview.jpg">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="{{ site_.description | escape }}">
+<link rel="canonical" href="{{ site.url }}/">
+<meta property="og:title" content="{{ en.headline | escape }}">
+<meta property="og:description" content="{{ site_.share_description | escape }}">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:image" content="{{ site.url }}/assets/preview.jpg">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
 <header class="hero">
-  <nav><span>Otakar Smrž</span><div><a href="#en">English</a><a href="#cs" lang="cs">Česky</a><a href="#ar" lang="ar">العربية</a><a href="#ko" lang="ko">한국어</a><a href="#fa" lang="fa">فارسی</a></div></nav>
+  <nav><span>{{ site_.name }}</span><div><a href="#en">English</a><a href="#cs" lang="cs">Česky</a>{% for g in site.data.greetings.list %}<a href="#{{ g.lang }}" lang="{{ g.lang }}">{{ g.name }}</a>{% endfor %}</div></nav>
   <div class="say">
-    <h1>What keeps going round in your head?</h1>
-    <p class="cs" lang="cs">Co se vám pořád honí hlavou?</p>
-    <a class="button" href="#talk">Let's talk · <span lang="cs">Promluvme si</span></a>
+    <h1>{{ en.headline }}</h1>
+    <p class="cs" lang="cs">{{ cs.headline }}</p>
+    <a class="button" href="#talk">{{ en.button }} · <span lang="cs">{{ cs.button }}</span></a>
   </div>
-  <img src="forest.webp" width="2400" height="1200" alt="Coarse painting of an autumn forest in indigo and orange: firs, birches and an oak beside a lake, with rocks to sit on">
+  <img src="assets/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}">
 </header>
 <main>
 <section class="band both">
-  <article id="en">
-    <h2>These are the questions coaching works with</h2>
+{% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article id="{{ code }}" lang="{{ code }}">
+    <h2>{{ t.questions_title }}</h2>
     <ul class="asks">
-      <li>Who could help me with that?</li>
-      <li>What if they don't understand my situation?</li>
-      <li>How different can their questions ever be from mine?</li>
-      <li>How could I find my own answer?</li>
-      <li>When will I finally sort this out?</li>
-      <li>What do I actually want and need to change?</li>
-    </ul>
-    <p>I do not need to know your field or your story. I listen and ask thoughtfully, in confidence and without judgment. You find your own way and make your own decisions.</p>
-    <p>I'm Otakar. I have led diverse innovation teams and supported others in their own growth. I am looking for new clients as part of my accredited coach training at QED&nbsp;GROUP.</p>
-  </article>
-  <article id="cs" lang="cs">
-    <h2>S takovými otázkami koučování pracuje</h2>
-    <ul class="asks">
-      <li>Kdo by mi s tím mohl pomoct?</li>
-      <li>Co když moji situaci nepochopí?</li>
-      <li>V čem by se jejich otázky mohly lišit od mých?</li>
-      <li>Jak najít svou vlastní odpověď?</li>
-      <li>Kdy už to konečně vyřeším?</li>
-      <li>Co vlastně chci a potřebuju změnit?</li>
-    </ul>
-    <p>Nepotřebuji znát váš obor ani váš příběh. Naslouchám a citlivě se ptám, důvěrně a bez posuzování. Vy nacházíte vlastní cestu a rozhodujete se sami za sebe.</p>
-    <p>Jsem Otakar. Vedl jsem rozmanité inovační týmy a podporoval druhé v jejich seberozvoji. V rámci akreditovaného výcviku v QED&nbsp;GROUP hledám nové klienty.</p>
-  </article>
-</section>
-<img class="scene" src="birches.webp" width="2400" height="900" loading="lazy" alt="Coarse painting inside a birch wood, with slender white trunks above a carpet of small orange and lilac leaves">
+{% for q in t.questions %}      <li>{{ q }}</li>
+{% endfor %}    </ul>
+{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", "QED&nbsp;GROUP" }}</p>
+{% endfor %}  </article>
+{% endfor %}</section>
+<img class="scene" src="assets/paintings/{{ site_.middle_painting.file }}.webp" width="2400" height="900" loading="lazy" alt="{{ site_.middle_painting.alt | escape }}">
 <section class="band">
-  <p class="hint">Hover over a sentence, or tap it, to read it in English.</p>
+  <p class="hint">{{ site.data.greetings.hint }}</p>
   <div class="more">
-  <article id="ar" dir="rtl">
-    <img src="courtyard.webp" width="960" height="720" loading="lazy" alt="Painting of a courtyard with arches, a fountain and an olive tree in summer">
-    <div lang="ar">
-      <h2><span class="t" tabindex="0" data-en="I hear you, and the answer is with you.">أسمعك، والجواب عندك.</span> <span class="t" tabindex="0" data-en="Who am I?">من أنا؟</span></h2>
-      <p><span class="t" tabindex="0" data-en="I am Otakar.">أنا أوتاكار.</span> <span class="t" tabindex="0" data-en="I studied Fusha, the standard Arabic, and know bits of the dialects.">درست العربية الفصحى، وأعرف شيئًا من اللهجات.</span> <span class="t" tabindex="0" data-en="Our sessions, though, are in English or Czech only.">أما جلساتنا فبالإنجليزية أو التشيكية فقط.</span> <span class="t" tabindex="0" data-en="Welcome!">أهلًا بك!</span></p>
+{% for g in site.data.greetings.list %}  <article id="{{ g.lang }}" dir="{{ g.dir }}">
+    <img src="assets/paintings/{{ g.painting }}.webp" width="960" height="720" loading="lazy" alt="{{ g.alt | escape }}">
+    <div lang="{{ g.lang }}">
+      <h2>{% include sentences.html list=g.riddle %}</h2>
+      <p>{% include sentences.html list=g.intro %}</p>
     </div>
   </article>
-  <article id="ko" dir="ltr">
-    <img src="temple.webp" width="960" height="720" loading="lazy" alt="Painting of a Korean temple in autumn, seen past a maple twig and pine, with misty mountains">
-    <div lang="ko">
-      <h2><span class="t" tabindex="0" data-en="It is autumn.">가을입니다.</span> <span class="t" tabindex="0" data-en="The mountain is quiet.">산이 조용합니다.</span> <span class="t" tabindex="0" data-en="What are you thinking about?">무슨 생각을 하세요?</span></h2>
-      <p><span class="t" tabindex="0" data-en="Hello!">안녕하세요?</span> <span class="t" tabindex="0" data-en="I am Otakar.">저는 오타카르입니다.</span> <span class="t" tabindex="0" data-en="I have learned a little Korean.">한국어를 조금 배웠습니다.</span> <span class="t" tabindex="0" data-en="Our conversations are in English or Czech only.">대화는 영어나 체코어로만 합니다.</span></p>
-    </div>
-  </article>
-  <article id="fa" dir="rtl">
-    <img src="garden.webp" width="960" height="720" loading="lazy" alt="Painting of a Persian garden in spring, with almond blossom, tulips, cypresses, a water channel and a snowy mountain">
-    <div lang="fa">
-      <h2><span class="t" tabindex="0" data-en="What is it that belongs to you, but others use it more?">آن چیست که مال شماست، ولی دیگران بیشتر از آن استفاده می‌کنند؟</span></h2>
-      <p><span class="t" tabindex="0" data-en="Your name!">نام شما!</span> <span class="t" tabindex="0" data-en="My name is Otakar.">نام من اوتاکار است.</span> <span class="t" tabindex="0" data-en="What is your name?">نام شما چیست؟</span> <span class="t" tabindex="0" data-en="I know a little Farsi.">من کمی فارسی بلدم.</span> <span class="t" tabindex="0" data-en="Our conversations are in English or Czech only.">گفت‌وگوهای ما فقط به انگلیسی یا چکی است.</span></p>
-    </div>
-  </article>
-  </div>
+{% endfor %}  </div>
 </section>
 <section class="band end" id="talk">
-  <h2>Happy to talk! <span lang="cs">Těším se na vás!</span></h2>
-  <p>In English or Czech, in Prague or online.<br><span lang="cs">Česky nebo anglicky, v Praze nebo online.</span></p>
-  <a class="button" href="https://www.linkedin.com/in/otakarsmrz">LinkedIn</a>
+  <h2>{{ en.talk_title }} <span lang="cs">{{ cs.talk_title }}</span></h2>
+  <p>{{ en.talk_where }}<br><span lang="cs">{{ cs.talk_where }}</span></p>
+  <a class="button" href="{{ site_.contact_url }}">{{ site_.contact_label }}</a>
 </section>
 </main>
 <div id="tip" role="tooltip" lang="en" hidden></div>
-<script>{
-// English translation of the sentence under the pointer, in focus, or tapped
-const tip=document.getElementById('tip');let now=null;
-const hide=()=>{tip.hidden=true;now?.removeAttribute('aria-describedby');now=null};
-const show=(t,x)=>{if(now!==t)hide();now=t;tip.textContent=t.dataset.en;tip.hidden=false;t.setAttribute('aria-describedby','tip');
-  const r=t.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,c=x??r.left+r.width/2;
-  tip.style.left=Math.max(12,Math.min(c-w/2,document.documentElement.clientWidth-w-12))+'px';
-  tip.style.top=(r.top-h-10>8?r.top-h-10:r.bottom+10)+'px'};
-for(const t of document.querySelectorAll('.t')){
-  t.addEventListener('pointerenter',e=>e.pointerType==='mouse'&&show(t,e.clientX));
-  t.addEventListener('pointerleave',e=>e.pointerType==='mouse'&&hide());
-  t.addEventListener('focus',()=>t.matches(':focus-visible')&&show(t));
-  t.addEventListener('blur',hide);
-  t.addEventListener('click',e=>show(t,e.clientX));
-}
-addEventListener('scroll',()=>now&&(now===document.activeElement?show(now):hide()),{passive:true});
-addEventListener('keydown',e=>e.key==='Escape'&&hide());
-}</script>
+<script src="assets/site.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
