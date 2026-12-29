@@ -78,3 +78,13 @@ dl{margin:0;display:grid;gap:20px}
 dt{font-weight:700;font-size:23px}
 dd{margin:0}
 @media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}.end .button,.hero .button{background:#fff;color:#4b0082}}
+/* Music: a question first, the answer on a tap */
+.pieces{display:grid;gap:clamp(40px,5vw,68px)}
+.pieces h2{margin:0}
+.piece h3{font-size:clamp(20px,1.9vw,25px);line-height:1.35;margin:0 0 .35em}
+.piece small{font-size:.82em;font-weight:400;margin-left:.35em}
+.verse .ask{font-size:clamp(27px,3.2vw,42px);font-weight:800;line-height:1.15;letter-spacing:-.01em;max-width:22em;text-wrap:balance}
+summary{cursor:pointer;color:var(--link);font-weight:700;padding:6px 0;width:fit-content}
+summary::marker{color:#ffa500}
+summary:focus-visible{outline:3px solid var(--link);outline-offset:4px;border-radius:8px}
+details p{margin-top:.5em}

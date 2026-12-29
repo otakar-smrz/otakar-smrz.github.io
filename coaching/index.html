@@ -1,0 +1,45 @@
+---
+layout: default
+title: Coaching
+# The text is in _data/. This file only arranges it.
+---
+{% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="hero">
+  <nav>{% include menu.html %}</nav>
+  <div class="say">
+    <h1>{{ en.headline }}</h1>
+    <p class="cs" lang="cs">{{ cs.headline }}</p>
+    <a class="button" href="#talk">{{ en.button }} · <span lang="cs">{{ cs.button }}</span></a>
+  </div>
+  <img src="/assets/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}">
+</header>
+<main>
+<section class="band both">
+{% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article id="{{ code }}" lang="{{ code }}">
+    <h2>{{ t.questions_title }}</h2>
+    <ul class="asks">
+{% for q in t.questions %}      <li>{{ q }}</li>
+{% endfor %}    </ul>
+{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", "QED&nbsp;GROUP" }}</p>
+{% endfor %}  </article>
+{% endfor %}</section>
+{% include lines.html name="untangle" height="560" %}
+<section class="band">
+  <div class="more">
+{% for g in site.data.greetings.list %}{% if forloop.first %}  <p class="hint">{{ site.data.greetings.hint }}</p>
+{% endif %}  <article id="{{ g.painting }}" dir="{{ g.dir }}">
+    <img src="/assets/paintings/{{ g.painting }}.webp" width="960" height="720" loading="lazy" alt="{{ g.alt | escape }}">
+    <div lang="{{ g.lang }}">
+      <h2>{% include sentences.html list=g.riddle %}</h2>
+      <p>{% include sentences.html list=g.intro %}</p>
+    </div>
+  </article>
+{% endfor %}  </div>
+</section>
+<section class="band end" id="talk">
+  <h2>{{ en.talk_title }} <span lang="cs">{{ cs.talk_title }}</span></h2>
+  <p>{{ en.talk_where }}<br><span lang="cs">{{ cs.talk_where }}</span></p>
+  <a class="button" href="{{ site_.contact_url }}">{{ site_.contact_label }}</a>
+</section>
+</main>
+<div id="tip" role="tooltip" lang="en" hidden></div>
+<script src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>

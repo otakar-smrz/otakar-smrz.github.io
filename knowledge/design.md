@@ -2,10 +2,11 @@
 
 ## Pages
 
-Each page has one purpose, its own address and its own scenery. [2026-12-28]
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Music, Career. [Otakar, 2026-12-29]
 
 - `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28]
-- `/coach/`: coaching, for possible clients.
+- `/coaching/`: coaching, for possible clients. `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
+- `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29]
 - `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
 - `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
 
@@ -25,10 +26,10 @@ Coarse, impressionistic brush strokes; few, large, slightly untidy shapes; leave
 | File | Scene | Status |
 |---|---|---|
 | `forest` | Wild mixed forest by a lake: firs, birches, an oak, angular rocks | "The top painting is great!" Do not change without being asked |
-| `desert` | Arabic, **summer**: a starry night over dunes, with rocks in the distance. The tower houses of Sanaa and a courtyard with an olive tree came before it | Draft |
-| `temple` | Korean, **autumn**: a small temple below a granite wall on a wooded ridge, shaped after photos of Ulsanbawi in Seoraksan; maple leaves, pine | Draft |
-| `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published. A poet's shrine and Damavand, \"fine\" [Otakar, 2026-12-28] |
-| `ruin` | Czech, **winter**: a castle ruin on two rocks, after Trosky, with firs and a rowan with orange berries. A cottage and a chapel were tried first and left out | Draft |
+| `desert` | Arabic, **summer**: a starry night over dunes, with rocks in the distance. The tower houses of Sanaa and a courtyard with an olive tree came before it | Published |
+| `temple` | Korean, **autumn**: a small temple below a granite wall on a wooded ridge, shaped after photos of Ulsanbawi in Seoraksan; maple leaves, pine | Published |
+| `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published. A poet's shrine and Damavand, "fine" [Otakar, 2026-12-28] |
+| `ruin` | Czech, **winter**: a castle ruin on two rocks, after Trosky, with firs and a rowan with orange berries. A cottage and a chapel were tried first and left out | Published |
 
 
 The order is Czech, Arabic, Korean, Farsi. The picture stands where reading begins: right for Arabic and Farsi, left for Korean and Czech.
@@ -53,7 +54,7 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 
 ## The five lines
 
-`/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `studio/lines.cjs` draws them from `studio/lines.html`, in a light and a dark version each.
+`/`, `/music/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `studio/lines.cjs` draws them from `studio/lines.html`, in a light and a dark version each.
 
 - `hills`: the stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
 - `together`: separate lines join into one stave
@@ -61,6 +62,8 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 - `untangle`: a tangle comes out as calm lines, for coaching
 - `letters`: a line learns to write, for languages
 - `stave`: a short stave, which `studio/stamp.py` joins with the portrait into `stamp`
+- `crescendo`: the lines and the notes grow, after Boléro
+- `buttons`: rows of accordion buttons on the stave
 - `open`: the lines end openly, for the invitation
 
 "Great idea and approach!" [Otakar, 2026-12-28]

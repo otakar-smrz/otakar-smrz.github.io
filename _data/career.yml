@@ -1,6 +1,6 @@
 # The Career page: stories, not a timeline. The timeline is on LinkedIn. Facts: knowledge/facts.md
 title: "Working together"
-lead: "A few things I have made with others. The timeline is on"
+lead: "My career in a few stories of making things with others. The timeline is on"
 stories:
   - title: "Subtitles that keep up with the speaker"
     text: "When a talk is recognised and translated live, the text keeps changing as the speaker goes on. For the European Live Translator, I wrote the part that turns this flow into subtitles people can read, in many languages at once."

@@ -22,11 +22,11 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 | `knowledge/voice.md` | How the page speaks, in each language |
 | `knowledge/design.md` | The look, the paintings, what was tried and rejected |
 | `knowledge/open.md` | Unanswered questions, and ideas for later |
-| `_data/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, and `site` for links and pictures |
-| `index.html`, `coach/`, `career/`, `_layouts/`, `_includes/`, `assets/` | Layout, style, fonts and finished paintings |
+| `_data/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, and `site` for links and pictures |
+| `index.html`, `coaching/`, `music/`, `career/`, `_layouts/`, `_includes/`, `assets/` | Layout, style, fonts and finished paintings |
 | `studio/` | Tools: build, checks, screenshots, painting code |
 
-Only `index.html`, `coach/`, `career/` and `assets/` are served as the website. When you add a file or folder at the top level, add it to `exclude` in `_config.yml` unless it belongs on the site.
+Only `index.html`, `coaching/`, `music/`, `career/`, `coach/` and `assets/` are served as the website. `coach/` only forwards to `coaching/`, the address before 2026-12-29; keep it. When you add a file or folder at the top level, add it to `exclude` in `_config.yml` unless it belongs on the site.
 
 ## How a change happens
 
@@ -41,7 +41,7 @@ The skills `update-site` and `paint` give the details.
 
 ## Rules for the page
 
-- `/` says modestly who Otakar is and leads to the other pages. `/coach/` is about the visitor. Career and projects belong on `/career/`.
+- `/` says modestly who Otakar is and leads to the other pages. `/coaching/` is about the visitor. `/music/` gives the visitor a question to listen with. Career and projects belong on `/career/`.
 - No grand statements or slogans.
 - Never invent testimonials, qualifications, results, prices or promises. Otakar is in training as a coach, and the page says so.
 - Coaching is in English and Czech only. The Arabic, Korean and Farsi texts are greetings and must say this.

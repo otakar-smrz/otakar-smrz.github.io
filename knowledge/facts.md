@@ -36,3 +36,7 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 The timeline stays on LinkedIn. `/career/` tells stories of collaborations instead; those are what Otakar values most, together with future engagements. [Otakar, 2026-12-28] No employer names on the site or in this repository. The full CV was given for reference only and must not be published.
 
 Today: agentic AI, knowledge graphs, coaching and music. Languages are part of the interests and projects; Arabic was long ago, so it is not highlighted up front. [Otakar, 2026-12-28]
+
+## Music
+
+Otakar plays the digital button accordion: Boléro by Ravel, Eleanor Rigby by the Beatles, Balada o poľných vtákoch by Žbirka. On the piano: Stáří by Hapka. Other pieces are in preparation. Not a recognised musician, and prefers no labels. [Otakar, 2026-12-29]

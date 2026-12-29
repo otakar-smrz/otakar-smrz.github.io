@@ -27,3 +27,5 @@ The first is the headline of the page, turned towards the visitor.
 ## Enquiries and clients
 
 Nothing about them belongs in this repository. A private Google Sheet was suggested for follow-up: name, source, interest, stage, last contact, next step, next date.
+
+No prices on the page. [Otakar, 2026-12-29]
