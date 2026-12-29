@@ -23,23 +23,10 @@ title: Coaching
 {% endfor %}  </article>
 {% endfor %}</section>
 {% include lines.html name="untangle" height="560" %}
-<section class="band">
-  <div class="more">
-{% for g in site.data.greetings.list %}{% if forloop.first %}  <p class="hint">{{ site.data.greetings.hint }}</p>
-{% endif %}  <article id="{{ g.painting }}" dir="{{ g.dir }}">
-    <img src="/assets/paintings/{{ g.painting }}.webp" width="960" height="720" loading="lazy" alt="{{ g.alt | escape }}">
-    <div lang="{{ g.lang }}">
-      <h2>{% include sentences.html list=g.riddle %}</h2>
-      <p>{% include sentences.html list=g.intro %}</p>
-    </div>
-  </article>
-{% endfor %}  </div>
-</section>
+<p class="aside"><a href="/tongues/">{{ en.riddles }}</a><br><a href="/tongues/" lang="cs">{{ cs.riddles }}</a></p>
 <section class="band end" id="talk">
   <h2>{{ en.talk_title }} <span lang="cs">{{ cs.talk_title }}</span></h2>
   <p>{{ en.talk_where }}<br><span lang="cs">{{ cs.talk_where }}</span></p>
   <a class="button" href="{{ site_.contact_url }}">{{ site_.contact_label }}</a>
 </section>
 </main>
-<div id="tip" role="tooltip" lang="en" hidden></div>
-<script src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>

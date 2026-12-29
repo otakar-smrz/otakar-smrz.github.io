@@ -1,5 +1,6 @@
 # The Music page: pieces Otakar plays, each with one question to listen with. The newest can go on top.
-# Every piece: what it is, a question, an answer that opens on a tap, a recording, and one more link.
+# Every piece: what it is, a question, an answer that opens on a tap, a recording, and `more` links.
+# `note` is an optional second paragraph.
 # `original` is optional: a second recording, such as the original version.
 title: "Listening to music"
 lead: "A few pieces I play, each with a question to listen with. The recordings are by others, and they are the ones I learn from."
@@ -13,14 +14,19 @@ groups:
         question: "What keeps changing while the drum stays the same?"
         answer: "The colours. The drum repeats one rhythm from beginning to end, and two melodies take turns above it. Each time other instruments play them, a little louder. Close to the end even the key changes, for a few bars."
         listen: {text: "Alondra de la Parra with the WDR Symphony Orchestra", url: "https://www.youtube.com/watch?v=cmNEvSFWftc"}
-        more: {text: "Seven facts about Boléro, by the Berlin Philharmonic", url: "https://berliner-philharmoniker.de/en/stories/7-facts-about-bolero"}
+        more:
+          - {text: "The score I use, on IMSLP: full score 878040", url: "https://imslp.org/wiki/Bol%C3%A9ro,_M.81_(Ravel,_Maurice)"}
+          - {text: "Leonard Bernstein: What Is Orchestration?, a Young People's Concert", url: "https://www.youtube.com/watch?v=tV1gbZhz10w"}
+          - {text: "The script of that concert, with Boléro", url: "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/what-is-orchestration"}
       - id: eleanor-rigby
         title: "Eleanor Rigby"
         by: "The Beatles, strings by George Martin"
         question: "How many chords does a song need?"
-        answer: "Here, two: E minor and C. The movement comes from the voices and from a string octet, and the Beatles themselves only sing. Two old modes give the song its colour: it opens in C Lydian, which is C major with an F sharp, and the verse is in E Dorian, which is E minor with a C sharp. Can you hear where those notes shine through?"
+        answer: "Here, two: E minor and C. The movement comes from the voices and from a string octet, and the Beatles themselves only sing. Two old modes give the song its colour: it opens in C Lydian, which is C major with an F sharp, and the verse turns to E Dorian, which is E minor with a C sharp. Can you hear it on the word church?"
         listen: {text: "A careful transcription of the string octet, to read along", url: "https://www.youtube.com/watch?v=FcIkVMWPJuU"}
-        more: {text: "How the strings were recorded, on The Beatles Bible", url: "https://www.beatlesbible.com/1966/04/28/recording-eleanor-rigby/"}
+        more:
+          - {text: "Ethan Hein about Eleanor Rigby", url: "https://www.ethanhein.com/wp/2020/eleanor-rigby/"}
+          - {text: "David Bennett: How The Beatles use Modes", url: "https://www.youtube.com/watch?v=zY6mtCK9OF4"}
       - id: balada
         title: "Balada o poľných vtákoch"
         lang: sk
@@ -28,18 +34,23 @@ groups:
         question: "How can something so simple move us so much?"
         answer: "This ballad of the field birds is plain, pure and clear on purpose, like its words. The music is so essential that it sounds almost basic, and yet the effect surprises me."
         listen: {text: "A piano version where you can see the chords", url: "https://www.youtube.com/watch?v=bhvluOUkC3E"}
-        more: {text: "Words and chords, in Slovak", url: "https://pisnicky-akordy.cz/miroslav-zbirka/balada-o-polnych-vtakoch"}
+        more:
+          - {text: "Words and chords", url: "https://akordy.kytary.cz/en/song/balada-o-polnych-vtakoch"}
+          - {text: "How the song came about, in Slovak, by the daily SME", url: "https://www.sme.sk/kultura/c/ako-vznika-hit-zbirkova-balada-o-polnych-vtakoch"}
   - instrument: "On the piano"
     pieces:
       - id: stari
         title: "Stáří"
         lang: cs
         by: "Petr Hapka, words by Michal Horáček"
-        question: "If you did not know its name, what would you call it?"
-        answer: "Listen first, then compare. The title means Old Age."
+        question: "What is the weather like, and who is at the door?"
+        answer: "The title means Old Age. I like to think there is a door bell and a thunder in the piano. The prelude opens with a C chord over C3, and then the bell rings, E3 G2. After a single C3 comes the thunder, a strong C2 under the same chord, just before the sky begins to frown. In the third line the bell is back: <i lang='cs'>zazvoní</i>, somebody rings, is sung on D4, the piano rings E4 C4, and only then the voice goes on, <i lang='cs'>tak naléhavě</i>, so urgently."
+        note: "One word to notice: the frowning sky is a <a href='https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&amp;heslo=zlopov%C4%9Bstn%C3%BD&amp;sti=EMPTY&amp;where=hesla&amp;hsubstr=no'><i lang='cs'>zlopověstné</i></a> sign. I thought the word was invented, merging <i lang='cs'>zlé znamení</i>, a bad omen, and <i lang='cs'>pověstné</i>, proverbial. I have just learned that it exists in a dictionary."
         listen: {text: "A piano version with sheet music", url: "https://www.youtube.com/watch?v=AUPZRiRcneY"}
         original: {text: "The original with lyrics", url: "https://www.youtube.com/watch?v=jMqlDm3xSqM"}
-        more: {text: "The words, in Czech, by Michal Horáček", url: "https://www.michalhoracek.cz/alba/v-penzionu-svet/stari/"}
+        more:
+          - {text: "Chords for songs by Petr Hapka, Stáří among them", url: "https://pisnicky-akordy.cz/petr-hapka"}
+          - {text: "About the album V penziónu Svět, in Czech, by Czech Radio", url: "https://budejovice.rozhlas.cz/hapka-horacek-v-penzionu-svet-1988-8601577"}
 invite: "What do you like to listen to?"
 invite_text: "I am always learning something new. If a piece comes to mind, tell me about it."
 invite_button: "Write to me on LinkedIn"

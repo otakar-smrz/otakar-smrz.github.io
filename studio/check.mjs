@@ -12,7 +12,7 @@ for (const page of pages) {
   if (/data-en=""/.test(html)) bad.push(`${page}: a sentence has no English translation`);
   if (/<(h1|h2|h3|p|li)[^>]*>\s*<\/\1>/.test(html)) bad.push(`${page}: an empty heading, paragraph or list item`);
 }
-for (const f of readdirSync('_site')) if (!['index.html', 'assets', 'coach', 'coaching', 'music', 'career'].includes(f)) bad.push(`"${f}" should not be on the website`);
+for (const f of readdirSync('_site')) if (!['index.html', 'assets', 'coach', 'coaching', 'music', 'tongues', 'career'].includes(f)) bad.push(`"${f}" should not be on the website`);
 // The repository is public: no email addresses or phone numbers in any text file
 const files = execSync('git ls-files -co --exclude-standard -z').toString().split('\0').filter(f => f && existsSync(f) && !/\.(webp|jpg|png|woff2)$/.test(f));
 for (const f of files) {

@@ -2,11 +2,12 @@
 
 ## Pages
 
-Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Music, Career. [Otakar, 2026-12-29]
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, in this order. [Otakar, 2026-12-29]
 
 - `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28]
 - `/coaching/`: coaching, for possible clients. `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
 - `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29]
+- `/tongues/`: the seasons and riddles in Czech, Arabic, Korean and Farsi, moved here from the coaching page, which links to it. It ends with a hint to coaching, through the four answers, and to music, through the rediscovered word "zlopověstné". [Otakar, 2026-12-29]
 - `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
 - `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
 
@@ -54,7 +55,7 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 
 ## The five lines
 
-`/`, `/music/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `studio/lines.cjs` draws them from `studio/lines.html`, in a light and a dark version each.
+`/`, `/music/`, `/tongues/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `studio/lines.cjs` draws them from `studio/lines.html`, in a light and a dark version each.
 
 - `hills`: the stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
 - `together`: separate lines join into one stave

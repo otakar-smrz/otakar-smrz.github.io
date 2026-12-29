@@ -15,7 +15,7 @@ parts:
   - lines: {name: letters, height: 460}
     title: "Languages, for the joy of it"
     text: "I like to learn how languages work. Some of that curiosity turned into tools that others can use."
-    link: {text: "Projects you can open", url: "/career/#projects"}
+    link: {text: "Riddles in four tongues", url: "/tongues/"}
 invite: "What are you exploring?"
 invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
 invite_button: "Write to me on LinkedIn"

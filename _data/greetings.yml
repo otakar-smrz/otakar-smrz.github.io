@@ -1,5 +1,15 @@
 # Greetings, in page order. Every sentence has its English translation, shown on hover or tap.
+title: "Tongues"
+lead: "Four languages, four seasons, four riddles."
 hint: "Hover over a sentence, or tap it, to read it in English."
+# After the riddles: how they lead to the other pages
+after:
+  - title: "Four answers in one conversation"
+    text: "An echo, knowledge that grows when you share it, silence, and your name. In coaching, you can meet all four."
+    link: {text: "About the coaching", url: "/coaching/"}
+  - title: "A word found in a song"
+    text: "In a Czech song I play, the frowning sky is a <i lang='cs'>zlopověstné</i> sign. I took the word for an invention, until I found it in a dictionary."
+    link: {text: "The song, its door bell and its thunder", url: "/music/#stari"}
 list:
   - lang: cs
     name: "Česky"
