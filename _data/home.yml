@@ -8,14 +8,19 @@ parts:
   - lines: {name: graph, height: 540}
     title: "Connecting what we know"
     text: "Much of what people know sits in separate places. I connect it in knowledge graphs, and help AI agents use it so that you can see where an answer comes from."
+    link: {text: "Projects you can open", url: "/career/#projects"}
   - lines: {name: untangle, height: 560}
     title: "Talking things through"
-    text: "I am training as a coach. I listen and ask, and you find your own way."
-    link: {text: "About the coaching", url: "/coaching/"}
+    text: "What keeps going round in your head? I am training as a coach. I listen and ask, and you find your own way."
+    link: {text: "Coaching, in English or Czech", url: "/coaching/"}
   - lines: {name: letters, height: 460}
     title: "Languages, for the joy of it"
-    text: "I like to learn how languages work. Some of that curiosity turned into tools that others can use."
-    link: {text: "Riddles in four tongues", url: "/tongues/"}
+    text: "What disappears when you call its name? I like to learn how languages work and play. This riddle is in Korean, and there is one in Czech, Arabic and Farsi too."
+    link: {text: "Four tongues, four riddles", url: "/tongues/"}
+  - lines: {name: buttons, height: 460}
+    title: "Listening closely"
+    text: "How many chords does a song need? I play the button accordion and the piano, and I like to find out what is hidden in a piece. Sometimes it is a door bell, or a thunder."
+    link: {text: "Music, with a question for each piece", url: "/music/"}
 invite: "What are you exploring?"
 invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
 invite_button: "Write to me on LinkedIn"

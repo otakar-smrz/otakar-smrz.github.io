@@ -4,7 +4,7 @@
 
 Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, in this order. [Otakar, 2026-12-29]
 
-- `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28]
+- `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28] It leads to every other page "in an interesting manner": coaching, tongues and music each with a question from that page. [Otakar, 2026-12-30]
 - `/coaching/`: coaching, for possible clients. `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
 - `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29]
 - `/tongues/`: the seasons and riddles in Czech, Arabic, Korean and Farsi, moved here from the coaching page, which links to it. It ends with a hint to coaching, through the four answers, and to music, through the rediscovered word "zlopověstné". [Otakar, 2026-12-29]

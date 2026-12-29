@@ -9,7 +9,6 @@ Remove an item once it is settled, and record the answer where it belongs.
 - Corrections to the Arabic. A native speaker should read the Farsi and Korean.
 - The website link on the GitHub profile pointed to an old SourceForge address.
 
-- Links on the music page that Otakar will check from a laptop: the dictionary entry, IMSLP, SME, and the exact page with the chords of Stáří on pisnicky-akordy.cz.
 - Music: the pieces in preparation, and what Otakar noticed while learning each piece.
 
 
