@@ -17,16 +17,16 @@ groups:
       - id: eleanor-rigby
         title: "Eleanor Rigby"
         by: "The Beatles, strings by George Martin"
-        question: "Which instruments do the Beatles play here?"
-        answer: "None, they only sing. Everything else is a string octet: four violins, two violas and two cellos. With the score in front of you, try to follow just one of them."
+        question: "How many chords does a song need?"
+        answer: "Here, two: E minor and C. The movement comes from the voices and from a string octet, and the Beatles themselves only sing. Two old modes give the song its colour: it opens in C Lydian, which is C major with an F sharp, and the verse is in E Dorian, which is E minor with a C sharp. Can you hear where those notes shine through?"
         listen: {text: "A careful transcription of the string octet, to read along", url: "https://www.youtube.com/watch?v=FcIkVMWPJuU"}
         more: {text: "How the strings were recorded, on The Beatles Bible", url: "https://www.beatlesbible.com/1966/04/28/recording-eleanor-rigby/"}
       - id: balada
         title: "Balada o poľných vtákoch"
         lang: sk
         by: "Miro Žbirka, words by Kamil Peteraj"
-        question: "How many chords does a song need?"
-        answer: "This ballad of the field birds manages with about six. The video shows them, so you can try them along with it."
+        question: "How can something so simple move us so much?"
+        answer: "This ballad of the field birds is plain, pure and clear on purpose, like its words. The music is so essential that it sounds almost basic, and yet the effect surprises me."
         listen: {text: "A piano version where you can see the chords", url: "https://www.youtube.com/watch?v=bhvluOUkC3E"}
         more: {text: "Words and chords, in Slovak", url: "https://pisnicky-akordy.cz/miroslav-zbirka/balada-o-polnych-vtakoch"}
   - instrument: "On the piano"

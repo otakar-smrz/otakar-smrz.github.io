@@ -40,3 +40,7 @@ Today: agentic AI, knowledge graphs, coaching and music. Languages are part of t
 ## Music
 
 Otakar plays the digital button accordion: Boléro by Ravel, Eleanor Rigby by the Beatles, Balada o poľných vtákoch by Žbirka. On the piano: Stáří by Hapka. Other pieces are in preparation. Not a recognised musician, and prefers no labels. [Otakar, 2026-12-29]
+
+On Balada o poľných vtákoch: "it is intentionally plain, pure, clear. Fits the lyrics and surprises with the emotional effect with so essential, almost basic-sounding, music." [Otakar, 2026-12-29]
+
+Eleanor Rigby is built on two chords, E minor and C, and none of the Beatles play an instrument on it. It exemplifies the modes E Dorian (verse melody) and C Lydian (opening). [Otakar, 2026-12-29] [Wikipedia, 2026-12-29]
