@@ -3,8 +3,8 @@ name: "Otakar Smrž"
 description: "Coaching with Otakar Smrž, in English or Czech, in Prague or online. Koučování česky nebo anglicky, v Praze nebo online."
 share_description: "Coaching with Otakar Smrž, in English or Czech, in Prague or online."
 contact_url: "https://www.linkedin.com/in/otakarsmrz"
-# The page about the coach training at QED GROUP; the name becomes a link once this is filled in
-training_url: ""
+# The page about the coach training at QED GROUP
+training_url: "https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani"
 # The address of the script behind the forms, from the steps in studio/inbox.md. It ends in /exec
 form_url: ""
 top_painting: {file: forest, alt: "Coarse painting of an autumn forest in indigo and orange: firs, birches and an oak beside a lake, with rocks to sit on"}
