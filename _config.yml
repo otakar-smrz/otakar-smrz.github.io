@@ -1,12 +1,18 @@
 # GitHub Pages builds this repository with Jekyll on every push to main.
-# Only index.html, coaching/, music/, tongues/, career/, coach/ (forwards to coaching/) and assets/ reach the website. Everything excluded here stays
-# in the repository, which is public, so it can still be read on GitHub.
+# Jekyll, GitHub and Claude Code need this file, .github/, .claude/ and CLAUDE.md at the top; the rest is in content/ and code/.
 url: "https://otakar-smrz.github.io"
+data_dir: content/words
+layouts_dir: code/layouts
+includes_dir: code/includes
+# Not on the website, but the repository is public, so it can still be read on GitHub.
 exclude:
   - CLAUDE.md
   - README.md
-  - LICENSE-CODE
-  - LICENSE-CONTENT
-  - knowledge/
-  - studio/
+  - LICENSE
+  - content/words/
+  - content/knowledge/
+  - code/LICENSE
+  - code/layouts/
+  - code/includes/
+  - code/studio/
   - node_modules/
