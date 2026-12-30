@@ -21,11 +21,11 @@ The first is the headline of the page, turned towards the visitor.
 ## Practical
 
 - In English or Czech, in Prague or online.
-- Contact is through LinkedIn.
+- Contact is through the form on `/coaching/`, or LinkedIn. The form asks for name, email, language and place; what it is about is optional. [Otakar asked for simple forms, 2026-12-30]
 - Price, length and number of sessions: not decided for the page. See `open.md`.
 
 ## Enquiries and clients
 
-Nothing about them belongs in this repository. A private Google Sheet was suggested for follow-up: name, source, interest, stage, last contact, next step, next date.
+Nothing about them belongs in this repository. The forms send them to Otakar's private Google Sheet, where they are followed up. `studio/inbox.gs` holds the code and the columns, never the data.
 
 No prices on the page. [Otakar, 2026-12-29]

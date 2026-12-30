@@ -1,0 +1,45 @@
+# The two forms. Coaching is in English and Czech, side by side; the other one is in English, like the pages that lead to it.
+# "value" is what arrives in the Google Sheet. Rules for wording: knowledge/voice.md
+coaching:
+  name: {en: "Your name", cs: "Vaše jméno"}
+  email: {en: "Your email", cs: "Váš e-mail"}
+  choices:
+    - field: language
+      title: {en: "We talk in", cs: "Mluvit budeme"}
+      options:
+        - {value: "English", en: "English"}
+        - {value: "Czech", cs: "Česky"}
+    - field: where
+      title: {en: "We meet", cs: "Potkáme se"}
+      options:
+        - {value: "Online", en: "Online"}
+        - {value: "Prague", en: "In Prague", cs: "V Praze"}
+        - {value: "Either", en: "Either", cs: "Obojí"}
+  message: {en: "What would you like to talk about? One sentence is enough, or leave it empty.", cs: "O čem byste chtěli mluvit? Stačí jedna věta, nebo nechte pole prázdné."}
+  send: {en: "Send", cs: "Odeslat"}
+  private: {en: "Only I read what you write. It is kept in my private Google Sheet, and I delete it if you ask.", cs: "Co napíšete, čtu jen já. Ukládá se to do mé soukromé tabulky Google a na požádání to smažu."}
+  done: {en: "Thank you! I will write to you by email.", cs: "Děkuji! Ozvu se vám e-mailem."}
+  failed: {en: "Sorry, this did not go through. Your words are still here. Please try again, or write to me on LinkedIn.", cs: "Omlouvám se, odeslání se nepovedlo. Váš text tu zůstal. Zkuste to prosím znovu, nebo mi napište na LinkedIn."}
+  other: {en: "Or find me on LinkedIn", cs: "Nebo mě najdete na LinkedIn"}
+write:
+  name: {en: "Your name"}
+  email: {en: "Your email, if you would like an answer"}
+  choices:
+    - field: interest
+      title: {en: "It is about"}
+      options:
+        - {value: "Collaboration", en: "Working together"}
+        - {value: "Music", en: "Music"}
+        - {value: "Languages", en: "Languages"}
+        - {value: "Website", en: "This website"}
+        - {value: "Other", en: "Something else"}
+  message: {en: "Your message"}
+  send: {en: "Send"}
+  private: {en: "Only I read what you write. It is kept in my private Google Sheet, and I delete it if you ask."}
+  done: {en: "Thank you! Your message has arrived."}
+  failed: {en: "Sorry, this did not go through. Your words are still here. Please try again, or write to me on LinkedIn."}
+  other: {en: "Or find me on LinkedIn"}
+page:
+  title: "Write to me"
+  lead: "An idea to try together, a piece of music, a word you wonder about, or something here that looks weird."
+  coaching: "For coaching, there is a form of its own"

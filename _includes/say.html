@@ -1,0 +1,1 @@
+{% if include.t.en %}{{ include.t.en }}{% endif %}{% if include.t.en and include.t.cs %}{{ include.between | default: " · " }}{% endif %}{% if include.t.cs %}<span lang="cs">{{ include.t.cs }}</span>{% endif %}

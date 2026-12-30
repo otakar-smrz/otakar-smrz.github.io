@@ -10,7 +10,7 @@ const server = http.createServer((q, s) => {
 (async () => {
   fs.mkdirSync(out, { recursive: true }); await new Promise(r => server.listen(0, r));
   const b = await chromium.launch(); let failed = false;
-  for (const [page, url] of [['home', '/'], ['coaching', '/coaching/'], ['music', '/music/'], ['tongues', '/tongues/'], ['career', '/career/']]) for (const [size, width, colorScheme] of [['desktop', 1280, 'light'], ['phone', 390, 'light'], ['phone-dark', 390, 'dark']]) {
+  for (const [page, url] of [['home', '/'], ['coaching', '/coaching/'], ['music', '/music/'], ['tongues', '/tongues/'], ['career', '/career/'], ['write', '/write/']]) for (const [size, width, colorScheme] of [['desktop', 1280, 'light'], ['phone', 390, 'light'], ['phone-dark', 390, 'dark']]) {
     const name = `${page}-${size}`, p = await b.newPage({ viewport: { width, height: 844 }, colorScheme, deviceScaleFactor: 1 });
     p.on('pageerror', e => { failed = true; console.error(e.message); });
     await p.goto(`http://localhost:${server.address().port}${url}`);

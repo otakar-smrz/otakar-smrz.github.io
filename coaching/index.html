@@ -27,6 +27,6 @@ title: Coaching
 <section class="band end" id="talk">
   <h2>{{ en.talk_title }} <span lang="cs">{{ cs.talk_title }}</span></h2>
   <p>{{ en.talk_where }}<br><span lang="cs">{{ cs.talk_where }}</span></p>
-  <a class="button" href="{{ site_.contact_url }}">{{ site_.contact_label }}</a>
+  {% include form.html form="coaching" %}
 </section>
 </main>

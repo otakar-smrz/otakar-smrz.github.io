@@ -9,6 +9,9 @@ Each page has one purpose, its own address and its own scenery. [2026-12-28] The
 - `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29] Just a handful of pieces on one page, no subpages for now. [Otakar, 2026-12-30]
 - `/tongues/`: the seasons and riddles in Czech, Arabic, Korean and Farsi, moved here from the coaching page, which links to it. It ends with a hint to coaching, through the four answers, and to music, through the rediscovered word "zlopověstné". [Otakar, 2026-12-29]
 - `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
+- `/write/`: a simple form for collaboration, comments and everything else but coaching, reached from the invitations and not from the menu. [2026-12-30]
+- Forms: "customize the look and feel of the forms to resemble or match my website's style". [Otakar, 2026-12-30] So they are part of the page, not embedded Google Forms. Fields have the shape of the question bubbles.
+- Spam: a hidden field, the time taken, the number of links and an hourly limit. No captcha, because it would load a script from another site. Doubtful messages are kept in the sheet and marked, without an email.
 - `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
 
 One page with room to breathe, painted scenes and rounded shapes. It should inspire fantasy and feel like a quiet place to sit and talk.

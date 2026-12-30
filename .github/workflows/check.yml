@@ -19,6 +19,7 @@ jobs:
           node-version: 22
       - run: node studio/check.mjs
       - run: npm install --no-save --no-package-lock playwright && npx playwright install --with-deps chromium
+      - run: node studio/forms.cjs
       - run: node studio/screenshots.cjs screenshots
       - uses: actions/upload-artifact@v7
         if: always()
