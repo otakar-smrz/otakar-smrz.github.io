@@ -3,7 +3,6 @@
 definition: "Společná cesta ke změně, kterou hledáte"
 title: "Koučování"
 or: "nebo"
-questions_title: "S takovými otázkami koučování pracuje"
 questions:
   - "O čem přemýšlím pořád dokola?"
   - "Kdo by mi s tím mohl pomoct?"
@@ -13,8 +12,9 @@ questions:
   - "Kdy už to konečně vyřeším?"
   - "Co vlastně chci a potřebuju změnit?"
 about:
+  - "S takovými otázkami koučování pracuje. Jsem v akreditovaném výcviku v QED GROUP a v jeho rámci hledám nové klienty."
   - "Nepotřebuji znát váš obor ani váš příběh. Naslouchám a citlivě se ptám, důvěrně a bez posuzování. Vy nacházíte vlastní cestu a rozhodujete se sami za sebe."
-  - "Jsem Otakar. Vedl jsem různorodé inovační týmy a podporoval druhé v jejich seberozvoji. V rámci akreditovaného výcviku v QED GROUP hledám nové klienty."
+  - "Jsem Otakar. Vedl jsem různorodé inovační týmy a podporoval druhé v jejich seberozvoji. Koučování znám i z vlastní zkušenosti."
 riddles: "Nebo začněte hádankou"
 talk_title: "Těším se na vás!"
 talk_where: "Česky nebo anglicky, v Praze nebo online."

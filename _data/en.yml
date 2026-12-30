@@ -3,7 +3,6 @@
 definition: "A creative partnership for the change you seek"
 title: "Coaching"
 or: "or"
-questions_title: "These are the questions coaching works with"
 questions:
   - "What keeps going round in my head?"
   - "Who could help me with that?"
@@ -13,8 +12,9 @@ questions:
   - "When will I finally sort this out?"
   - "What do I actually want and need to change?"
 about:
+  - "These are the questions coaching works with. I am in accredited coach training at QED GROUP, and I am looking for new clients as part of it."
   - "I do not need to know your field or your story. I listen and ask thoughtfully, in confidence and without judgment. You find your own way and make your own decisions."
-  - "I'm Otakar. I have led diverse innovation teams and supported others in their own growth. I am looking for new clients as part of my accredited coach training at QED GROUP."
+  - "I'm Otakar. I have led diverse innovation teams and supported others in their own growth. I know coaching from personal experience, too."
 riddles: "Or start with a riddle"
 talk_title: "Happy to talk!"
 talk_where: "In English or Czech, in Prague or online."

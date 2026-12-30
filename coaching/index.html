@@ -15,7 +15,6 @@ title: Coaching
 <main>
 <section class="band both">
 {% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article lang="{{ code }}">
-    <h2>{{ t.questions_title }}</h2>
     <ul class="asks">
 {% for q in t.questions %}      <li>{{ q }}</li>
 {% endfor %}    </ul>
