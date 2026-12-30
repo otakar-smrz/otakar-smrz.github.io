@@ -21,6 +21,7 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 | `knowledge/coaching.md` | The offer: for whom, how, what it is not |
 | `knowledge/voice.md` | How the page speaks, in each language |
 | `knowledge/design.md` | The look, the paintings, what was tried and rejected |
+| `knowledge/quotes.md` | Otakar's own words, quoted exactly in Markdown quotes. Add telling ones; never private matters, employers, or remarks about other people |
 | `knowledge/open.md` | Unanswered questions, and ideas for later |
 | `_data/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, and `site` for links and pictures |
 | `index.html`, `coaching/`, `music/`, `tongues/`, `career/`, `_layouts/`, `_includes/`, `assets/` | Layout, style, fonts and finished paintings |

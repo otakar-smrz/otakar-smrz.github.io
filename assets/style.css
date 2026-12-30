@@ -92,3 +92,7 @@ details p{margin-top:.5em}
 .aside{max-width:none;margin:0;padding:clamp(28px,4vw,56px) 24px clamp(48px,6vw,84px);text-align:center;font-weight:700}
 .more-links{list-style:none;margin:.2em 0 0;padding:0;display:grid;gap:.45em;line-height:1.4}
 .more-links a{font-weight:700;text-decoration-thickness:2px;text-decoration-color:#ffa500}
+/* Plain information at the end of the first page */
+.made h2{font-size:21px;letter-spacing:0}
+.verse.made p{font-size:17px;line-height:1.55;max-width:44em}
+.verse.made p a{text-decoration-thickness:2px}

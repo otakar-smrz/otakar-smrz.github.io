@@ -5,6 +5,8 @@ url: "https://otakar-smrz.github.io"
 exclude:
   - CLAUDE.md
   - README.md
+  - LICENSE-CODE
+  - LICENSE-CONTENT
   - knowledge/
   - studio/
   - node_modules/

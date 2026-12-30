@@ -25,3 +25,7 @@ invite: "What are you exploring?"
 invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
 invite_button: "Write to me on LinkedIn"
 portrait_alt: "Otakar Smrž, smiling"
+# At the bottom: how the site is made, and the licences. The same is in README.md
+made_title: "How this website is made"
+made: "This is my creative website, as well as a modern technology experiment. It is genuinely mine, created with fitting tools like Claude Code and GitHub. The <a href='https://github.com/otakar-smrz/otakar-smrz.github.io'>source code</a> is open, and so is the story of how it was made. If something sounds unauthentic or looks weird, please <a href='https://www.linkedin.com/in/otakarsmrz'>contact me</a>, and I can improve it."
+rights: "© 2026 Otakar Smrž. The words and pictures are under the Creative Commons licence <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>Attribution, NonCommercial, ShareAlike 4.0</a> (CC BY-NC-SA 4.0). The code is under the <a href='https://github.com/otakar-smrz/otakar-smrz.github.io/blob/main/LICENSE-CODE'>MIT License</a>."

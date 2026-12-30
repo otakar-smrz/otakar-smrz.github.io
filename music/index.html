@@ -21,7 +21,7 @@ description: "A few pieces of music, each with a question to listen with."
     <p class="ask">{{ p.question }}</p>
     <p><a href="{{ p.listen.url }}">{{ p.listen.text }}</a> on YouTube</p>
 {% if p.original %}    <p><a href="{{ p.original.url }}">{{ p.original.text }}</a> on YouTube</p>
-{% endif %}    <details><summary>{{ m.answer_label }}</summary><p>{{ p.answer }}</p>{% if p.note %}<p>{{ p.note }}</p>{% endif %}<ul class="more-links">{% for r in p.more %}<li><a href="{{ r.url }}">{{ r.text }}</a></li>{% endfor %}</ul></details>
+{% endif %}    <details><summary>{{ m.answer_label }}</summary><p>{{ p.answer }}</p>{% for n in p.notes %}<p>{{ n }}</p>{% endfor %}<ul class="more-links">{% for r in p.more %}<li><a href="{{ r.url }}">{{ r.text }}</a></li>{% endfor %}</ul></details>
   </article>
 {% endfor %}</section>
 {% endfor %}{% include lines.html name="open" height="380" %}
