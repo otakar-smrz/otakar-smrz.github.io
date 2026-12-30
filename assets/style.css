@@ -123,11 +123,10 @@ details p{margin-top:.5em}
 @media(prefers-color-scheme:dark){.form{--on:#d9c2ee;--on-text:#211030}}
 /* Coaching in one language at a time; coaching.js sets data-lang */
 [data-lang=en] main [lang=cs]:not(.keep),[data-lang=cs] main [lang=en]:not(.keep),[data-lang=en] .say .define[lang=cs],[data-lang=cs] .say .define[lang=en],[data-lang] main .between{display:none}
-.say h1{font-size:clamp(17px,5.5vw,46px);line-height:1.2;margin-bottom:.6em}
-.say h1 .define{display:flex;align-items:center;width:fit-content;margin:0 auto .3em;padding:.16em;border-radius:99px;background:#eadff3;white-space:nowrap}
-.say h1 b{padding:.3em .7em;border-radius:99px;background:#ffa500;font-weight:800}
-.say h1 a{padding:.3em .75em .3em .5em;border-radius:99px;color:var(--dusk);font-weight:600;text-decoration:none}
-.say h1 a:hover{color:#5b2a8c;text-decoration:underline}
-.say p.define{font-size:clamp(20px,2.8vw,32px);font-weight:600;line-height:1.3;max-width:none;margin-bottom:.5em}
+.say h1{font-size:clamp(34px,5.6vw,72px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:13em;margin:0 auto .4em}
+.pill{display:flex;align-items:center;width:fit-content;margin:0 auto .45em;padding:.16em;border-radius:99px;background:#eadff3;font-size:clamp(17px,5.5vw,60px);line-height:1.2;letter-spacing:-.01em;white-space:nowrap}
+.pill b{padding:.26em .65em;border-radius:99px;background:#ffa500;font-weight:800}
+.pill a{padding:.26em .7em .26em .45em;border-radius:99px;color:var(--dusk);font-weight:600;text-decoration:none}
+.pill a:hover{color:#5b2a8c;text-decoration:underline}
 [data-lang] .both{display:block}
 [data-lang] .both article{max-width:680px;margin:0 auto}

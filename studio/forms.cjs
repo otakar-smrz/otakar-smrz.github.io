@@ -54,9 +54,9 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   // One language at a time, and the switch between them
   const seen = (p, t) => p.getByText(t, { exact: true }).first().isVisible();
   const l = await open('/coaching/#cs'); assert(await seen(l, 'Vaše jméno')); assert(!await seen(l, 'Your name')); assert(await l.isChecked('[value=Czech]'));
-  const title = async () => (await l.innerText('h1')).trim().replace(/\s+/g, ' ');
-  assert.equal(await title(), 'Koučování or coaching?'); await l.click('h1 a:visible');
-  assert.equal(await title(), 'Coaching nebo koučování?'); assert(await seen(l, 'Your name')); assert(!await seen(l, 'Vaše jméno')); assert(await l.isChecked('[value=English]')); assert.equal(await l.locator('p.define:visible').count(), 1);
+  const title = async () => (await l.locator('.pill:visible').innerText()).trim().replace(/\s+/g, ' ');
+  assert.equal(await title(), 'Koučování or coaching?'); await l.click('.pill a:visible');
+  assert.equal(await title(), 'Coaching nebo koučování?'); assert(await seen(l, 'Your name')); assert(!await seen(l, 'Vaše jméno')); assert(await l.isChecked('[value=English]')); assert.equal(await l.locator('h1:visible').count(), 1);
   await l.keyboard.press('Enter'); assert.equal(await title(), 'Koučování or coaching?');
   const w = await open('/write/?about=music');
   await w.fill('[name=name]', 'Sam'); await w.fill('[name=message]', 'Hello\nthere'); await w.click('.form button'); await w.waitForSelector('.done');
