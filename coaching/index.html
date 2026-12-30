@@ -7,8 +7,10 @@ title: Coaching
   <nav>{% include menu.html %}</nav>
   <script src="/assets/coaching.js?v={{ site.time | date: '%s' }}"></script>
   <div class="say">
-    <h1><span lang="en">{{ en.question }}</span> <span lang="cs">{{ cs.question }}</span></h1>
-    <p class="switch"><a id="en" href="#en" lang="en">{{ en.button }}</a> <a id="cs" href="#cs" lang="cs">{{ cs.button }}</a></p>
+    <h1>
+      <span class="define" lang="en"><b>{{ en.title }}</b> <a id="cs" href="#cs" lang="cs">{{ cs.or }} <u>{{ cs.title }}</u>?</a></span>
+      <span class="define" lang="cs"><b>{{ cs.title }}</b> <a id="en" href="#en" lang="en">{{ en.or }} <u>{{ en.title }}</u>?</a></span>
+    </h1>
     <p class="define" lang="en">{{ en.definition }}</p>
     <p class="define" lang="cs">{{ cs.definition }}</p>
   </div>

@@ -1,7 +1,8 @@
 # English text of the page. Rules for wording: knowledge/voice.md
-question: "Which language do you think in?"
+# The title is the switch between the languages: "Coaching nebo Koučování?" in English, "Koučování or Coaching?" in Czech
 definition: "A creative partnership for the change you seek"
-button: "Coaching"
+title: "Coaching"
+or: "or"
 questions_title: "These are the questions coaching works with"
 questions:
   - "What keeps going round in my head?"

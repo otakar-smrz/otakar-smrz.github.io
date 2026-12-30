@@ -3,7 +3,6 @@
 const root=document.documentElement;
 const choose=l=>{
   root.dataset.lang=root.lang=l;
-  for(const a of document.querySelectorAll('.switch a'))a.toggleAttribute('aria-current',a.hash==='#'+l);
   const r=document.querySelector(`[name=language][value=${l==='cs'?'Czech':'English'}]`);if(r)r.checked=true;
 };
 const named=()=>/^#(en|cs)$/.test(location.hash)&&location.hash.slice(1);
@@ -11,7 +10,9 @@ const first=named()||(/^(cs|sk)/i.test(navigator.language)?'cs':'en');
 choose(first);
 addEventListener('DOMContentLoaded',()=>{
   choose(first);
-  for(const a of document.querySelectorAll('.switch a'))a.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'',a.hash);choose(a.hash.slice(1))});
+  // The title is the switch: tapping the other language swaps the two words
+  const links=[...document.querySelectorAll('h1 a')];
+  for(const a of links)a.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'',a.hash);choose(a.hash.slice(1));links.find(x=>x!==a).focus({preventScroll:true})});
 });
 addEventListener('hashchange',()=>named()&&choose(named()));
 }

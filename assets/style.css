@@ -123,12 +123,11 @@ details p{margin-top:.5em}
 @media(prefers-color-scheme:dark){.form{--on:#d9c2ee;--on-text:#211030}}
 /* Coaching in one language at a time; coaching.js sets data-lang */
 [data-lang=en] main [lang=cs]:not(.keep),[data-lang=cs] main [lang=en]:not(.keep),[data-lang=en] .define[lang=cs],[data-lang=cs] .define[lang=en],[data-lang] main .between{display:none}
-.say h1{font-size:clamp(25px,3.6vw,42px);margin-bottom:.7em}
-.say h1 span{display:block}
-.say h1 [lang=cs]{color:var(--lake)}
-.say .switch{display:flex;width:fit-content;max-width:none;margin:0 auto 22px;padding:6px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #cdb6e2;font-weight:800}
-.switch a{padding:10px clamp(20px,3vw,34px);border-radius:99px;color:#5b2a8c;text-decoration:none;scroll-margin-top:500px}
-.switch [aria-current]{background:#5b2a8c;color:#fff}
-.say .define{font-size:clamp(23px,2.8vw,32px);font-weight:600;line-height:1.3;max-width:none;margin-bottom:.5em}
+.say h1{font-size:clamp(20px,6.9vw,64px);font-weight:400;letter-spacing:-.015em;margin-bottom:.45em}
+.say h1 b{font-weight:800}
+.say h1 a{color:var(--lake);text-decoration:none;white-space:nowrap}
+.say h1 u{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ffa500;text-underline-offset:.16em}
+.say h1 a:hover u{text-decoration-thickness:6px}
+.say p.define{font-size:clamp(20px,2.8vw,32px);font-weight:600;line-height:1.3;max-width:none;margin-bottom:.5em}
 [data-lang] .both{display:block}
 [data-lang] .both article{max-width:680px;margin:0 auto}

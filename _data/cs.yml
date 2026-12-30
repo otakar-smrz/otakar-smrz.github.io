@@ -1,7 +1,8 @@
 # Czech text of the page (vy). Rules for wording: knowledge/voice.md
-question: "V jakém jazyce přemýšlíte?"
+# The title is the switch between the languages: "Coaching nebo Koučování?" in English, "Koučování or Coaching?" in Czech
 definition: "Společná cesta ke změně, kterou hledáte"
-button: "Koučování"
+title: "Koučování"
+or: "nebo"
 questions_title: "S takovými otázkami koučování pracuje"
 questions:
   - "O čem přemýšlím pořád dokola?"
