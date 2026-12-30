@@ -21,4 +21,4 @@ Steps:
 2. Run `node code/studio/paint.cjs name` for that scene only, and look at the result. Expect two or three rounds: check for shapes that read as something else, cut-off edges and hard steps.
 3. Large scenes are 2400 by 1200 or 900, small ones 960 by 720. Keep a file under about 400 KB.
 4. Look at it in the page, on a phone width too, where the sides are cropped.
-5. Update the alternative text in `content/words/` and the table in `content/knowledge/design.md`. If `forest` changes, make a new `content/images/preview.jpg` of 1200 by 600 pixels.
+5. Update the alternative text in `content/words/` and the table in `content/knowledge/design.md`. If `forest` changes, paint `forest-dark` too, and make a new `content/images/preview.jpg` of 1200 by 600 pixels.

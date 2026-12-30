@@ -15,7 +15,7 @@ One page with room to breathe, painted scenes and rounded shapes. It should insp
 
 ## Colours and type
 
-- Indigo `#4b0082` and orange `#ffa500`, from the ElixirFM and Encode Arabic logos, with their lighter and darker tints. Warm cream sky `#fff1dc`.
+- Indigo `#4b0082` and orange `#ffa500`, from the ElixirFM and Encode Arabic logos, with their lighter and darker tints. The skies are warm cream `#fff1dc`, except on `/coaching/`.
 - A little olive green, blossom pink or maple red is fine where a season needs it.
 - Nunito for Latin, Vazirmatn for Arabic script, and the device's own font for Korean.
 - Light and dark versions. Should work on older iPhones too, so check browser support before using new CSS.
@@ -72,3 +72,5 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 ## The repository
 
 Two folders, `content/` and `code/`, so that the folder decides the licence and nothing has to be listed file by file. Only `code/` is MIT, everything else is CC BY-SA 4.0. [Otakar, 2026-12-30]
+
+The top of `/coaching/` has the colour of the page, like the other pages, and the menu starts on the left. The sky of the forest is the page itself, so there is a light and a dark version. [Otakar, 2026-12-30]

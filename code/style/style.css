@@ -2,7 +2,7 @@
 @font-face{font-family:Nunito;src:url(../fonts/nunito-latin-ext.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
 @font-face{font-family:Nunito;src:url(../fonts/nunito-latin.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 @font-face{font-family:Vazirmatn;src:url(../fonts/vazirmatn-arabic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
-:root{color-scheme:light;--sky:#fff1dc;--dusk:#35184f;--lake:#5b2a8c;--page:#fffdf9;--ink:#35184f;--leaf:#ffe7c2;--lilac:#eadff3;--link:#5b2a8c}
+:root{color-scheme:light;--dusk:#35184f;--lake:#5b2a8c;--page:#fffdf9;--ink:#35184f;--leaf:#ffe7c2;--lilac:#eadff3;--link:#5b2a8c}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--page:#211030;--ink:#f6ecfa;--leaf:#4a2f1f;--lilac:#3d2356;--link:#d9c2ee}}
 :root[data-theme=dark]{color-scheme:dark;--page:#211030;--ink:#f6ecfa;--leaf:#4a2f1f;--lilac:#3d2356;--link:#d9c2ee}
 *{box-sizing:border-box;min-width:0}
@@ -15,14 +15,14 @@ p{margin:0 0 1em;max-width:56ch}
 a{color:var(--link);text-underline-offset:.25em}
 a:focus-visible{outline:3px solid var(--lake);outline-offset:4px;border-radius:8px}
 .button{display:inline-block;background:var(--lake);color:#fff;font-weight:700;text-decoration:none;padding:13px 30px;border-radius:99px}
-.hero{background:var(--sky);color:var(--dusk);text-align:center}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;justify-content:space-between;align-items:center;padding:12px max(6vw,20px);font-weight:700}
+.hero{text-align:center}
+nav{text-align:left;display:flex;flex-wrap:wrap;gap:0 24px;justify-content:space-between;align-items:center;padding:12px max(6vw,20px);font-weight:700}
 nav div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 20px}
 nav a{color:var(--link);padding:8px 0;text-decoration:none}
 nav a:hover{text-decoration:underline}
 .hero .say{position:relative;z-index:1;padding:clamp(20px,3vw,40px) 20px 0}
 .say p{text-wrap:balance;margin-inline:auto;max-width:44ch;font-size:clamp(19px,1.8vw,22px);line-height:1.5}
-.hero img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%;margin-top:-8px;-webkit-mask:linear-gradient(transparent,#000 3%);mask:linear-gradient(transparent,#000 3%)}
+.hero img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%}
 .both{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:64px clamp(32px,6vw,80px)}
 .asks{list-style:none;margin:28px 0 36px;padding:0;display:grid;gap:12px;justify-items:start}
 .asks li{background:var(--leaf);border-radius:26px 26px 26px 6px;padding:14px 24px;line-height:1.4}
@@ -44,14 +44,13 @@ nav a:hover{text-decoration:underline}
 .end p{margin-inline:auto}
 .end .button{background:#fff;color:#4b0082}
 .end a:focus-visible{outline-color:#fff}
-.say .cs{font-size:clamp(23px,3vw,34px);font-weight:600;line-height:1.25;max-width:none;margin:-.2em auto .8em;color:var(--lake)}
+.say .cs{font-size:clamp(23px,3vw,34px);font-weight:600;line-height:1.25;max-width:none;margin:-.2em auto .8em;color:var(--link)}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:600px){nav{font-size:16px}nav div{gap:0 15px}}
 @media(max-width:600px){.more article{grid-template-columns:1fr}}
 .menu{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 22px}
 .menu .who{margin-right:6px;font-weight:800}
 .menu [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ffa500}
-.hero nav a{color:var(--lake)}
 /* The sheet: text between painted lines */
 .open nav{color:var(--ink)}
 .verse{padding:clamp(20px,3vw,44px) max(6vw,20px);margin-left:clamp(0px,9vw,150px)}
@@ -76,7 +75,7 @@ picture.open img{object-position:88% 50%}
 dl{margin:0;display:grid;gap:20px}
 dt{font-weight:700;font-size:23px}
 dd{margin:0}
-@media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}.end .button,.hero .button{background:#fff;color:#4b0082}}
+@media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}.end .button{background:#fff;color:#4b0082}}
 /* Music: a question first, the answer on a tap */
 .pieces{display:grid;gap:clamp(40px,5vw,68px)}
 .pieces h2{margin:0}

@@ -11,7 +11,7 @@ title: Coaching
     <p class="cs" lang="cs">{{ cs.headline }}</p>
     <a class="button" href="#talk">{{ en.button }} · <span lang="cs">{{ cs.button }}</span></a>
   </div>
-  <img src="/content/images/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}">
+  <picture><source srcset="/content/images/paintings/{{ site_.top_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}"></picture>
 </header>
 <main>
 <section class="band both">
