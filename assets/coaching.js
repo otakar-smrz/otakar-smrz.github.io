@@ -11,8 +11,6 @@ const first=named()||(/^(cs|sk)/i.test(navigator.language)?'cs':'en');
 choose(first);
 addEventListener('DOMContentLoaded',()=>{
   choose(first);
-  // The buttons at the top lead to the text; the switch stays where the reader is
-  for(const a of document.querySelectorAll('.say .button'))a.addEventListener('click',()=>choose(a.hash.slice(1)));
   for(const a of document.querySelectorAll('.switch a'))a.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'',a.hash);choose(a.hash.slice(1))});
 });
 addEventListener('hashchange',()=>named()&&choose(named()));
