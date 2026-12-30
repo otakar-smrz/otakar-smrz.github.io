@@ -19,7 +19,7 @@ parts:
     link: {text: "Four tongues, four riddles", url: "/tongues/"}
   - lines: {name: buttons, height: 460}
     title: "Listening closely"
-    text: "How many chords does a song need? I play the button accordion and the piano, and I like to find out what is hidden in a piece. Sometimes it is a door bell, or a thunder."
+    text: "How many chords does a song need? I play the button accordion and the piano. As I try to play a piece, or listen to it closely again and again, I start noticing more: a door bell, a thunder, or the roar of elephants."
     link: {text: "Music, with a question for each piece", url: "/music/"}
 invite: "What are you exploring?"
 invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
