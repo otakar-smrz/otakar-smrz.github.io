@@ -2,7 +2,7 @@
 
 This repository is the source code of my website, https://otakar-smrz.github.io. It is my creative website, as well as a modern technology experiment, and it is genuinely mine, created with fitting tools like Claude Code and GitHub. If something sounds unauthentic or looks weird, please [contact me](https://www.linkedin.com/in/otakarsmrz), and I can improve the wording here or on the website.
 
-© 2026 Otakar Smrž. The words and pictures are under the Creative Commons licence [Attribution, NonCommercial, ShareAlike 4.0](LICENSE-CONTENT) (CC BY-NC-SA 4.0). The code is under the [MIT License](LICENSE-CODE). Quotations from songs and other works belong to their authors.
+© 2026 Otakar Smrž. The concepts and images are under the Creative Commons licence [Attribution, NonCommercial, ShareAlike 4.0](LICENSE-CONTENT) (CC BY-NC-SA 4.0). The code is under the [MIT License](LICENSE-CODE). Quotations from songs and other works belong to their authors.
 
 ## How it is made
 
