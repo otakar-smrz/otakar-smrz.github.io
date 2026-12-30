@@ -5,7 +5,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 ## Waiting for Otakar
 
 - The address of the script behind the forms (`form_url` in `_data/site.yml`), after the steps in `studio/inbox.md`. Until then, do not publish the forms.
-- The number of trainers in the coach training: Otakar says five, the course page names four.
+- Otakar's coaching profile, an overview of the approach: to be provided later, for this site or as a link to a separate page. [Otakar, 2026-12-30]
 - The Czech names of the courses on `/coaching/`: they are described by topic in `_data/cs.yml`, except "Respektovat a být respektován".
 - Otakar's own Czech for `/coaching/`, dictated, to replace the translated text below the headline.
 - The wording of the forms (`_data/forms.yml`), in both languages, and the promise to delete messages when asked.
