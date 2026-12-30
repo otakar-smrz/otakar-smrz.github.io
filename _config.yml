@@ -8,10 +8,10 @@ includes_dir: code/includes
 exclude:
   - CLAUDE.md
   - README.md
-  - LICENSE
+  - LICENSE.md
   - content/words/
   - content/knowledge/
-  - code/LICENSE
+  - code/LICENSE.md
   - code/layouts/
   - code/includes/
   - code/studio/
