@@ -1,0 +1,34 @@
+---
+permalink: /music/
+layout: default
+title: Music
+share_title: "Otakar Smrž: listening to music"
+description: "A few pieces of music, each with a question to listen with."
+---
+{% assign m = site.data.music %}<header class="open">
+  <nav>{% include menu.html %}</nav>
+  <div class="verse">
+    <h1>{{ m.title }}</h1>
+    <p>{{ m.lead }}</p>
+  </div>
+  {% include lines.html name="crescendo" height="560" %}
+</header>
+<main>
+{% for g in m.groups %}{% unless forloop.first %}{% include lines.html name="buttons" height="460" %}
+{% endunless %}<section class="verse pieces">
+  <h2>{{ g.instrument }}</h2>
+{% for p in g.pieces %}  <article class="piece" id="{{ p.id }}">
+    <h3><span{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</span> <small>{{ p.by }}</small></h3>
+    <p class="ask">{{ p.question }}</p>
+    <p><a href="{{ p.listen.url }}">{{ p.listen.text }}</a> on YouTube</p>
+{% if p.original %}    <p><a href="{{ p.original.url }}">{{ p.original.text }}</a> on YouTube</p>
+{% endif %}    <details><summary>{{ m.answer_label }}</summary><p>{{ p.answer }}</p>{% for n in p.notes %}<p>{{ n }}</p>{% endfor %}<ul class="more-links">{% for r in p.more %}<li><a href="{{ r.url }}">{{ r.text }}</a></li>{% endfor %}</ul></details>
+  </article>
+{% endfor %}</section>
+{% endfor %}{% include lines.html name="open" height="380" %}
+<section class="verse">
+  <h2>{{ m.invite }}</h2>
+  <p>{{ m.invite_text }}</p>
+  <a class="button" href="/write/?about=music">{{ m.invite_button }}</a>
+</section>
+</main>

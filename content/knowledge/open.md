@@ -1,0 +1,24 @@
+# Open questions and ideas
+
+Remove an item once it is settled, and record the answer where it belongs.
+
+## Waiting for Otakar
+
+- The address of the script behind the forms (`form_url` in `content/words/site.yml`), after the steps in `code/studio/inbox.md`. Until then, do not publish the forms.
+- Otakar's coaching profile, an overview of the approach: to be provided later, for this site or as a link to a separate page. [Otakar, 2026-12-30]
+- The Czech names of the courses on `/coaching/`: they are described by topic in `content/words/cs.yml`, except "Respektovat a být respektován".
+- Otakar's own Czech for `/coaching/`, dictated, to replace the translated text below the headline.
+- The wording of the forms (`content/words/forms.yml`), in both languages, and the promise to delete messages when asked.
+- Does the Czech wording sound right? The questions and the promise were translated from the English post.
+- Corrections to the Arabic. A native speaker should read the Farsi and Korean.
+- The website link on the GitHub profile pointed to an old SourceForge address.
+
+- Music: the pieces in preparation, and what Otakar noticed while learning each piece.
+
+
+## Ideas
+
+- An own domain name.
+- Further pages, each with its own scenery: a mountain stream, a misty meadow, a winter forest.
+- Notes: short posts. The first could grow out of a LinkedIn post.
+- A profile README on GitHub that leads to this site.

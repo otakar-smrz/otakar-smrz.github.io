@@ -5,9 +5,9 @@ description: Create or change the paintings on the website, which are drawn by c
 
 # Paint
 
-Read `knowledge/design.md` first, above all the list of what was rejected.
+Read `content/knowledge/design.md` first, above all the list of what was rejected.
 
-`studio/paintings.html` draws every scene on its own canvas. Its main tools:
+`code/studio/paintings.html` draws every scene on its own canvas. Its main tools:
 
 - `st(x, y, length, angle, width, colour, alpha)`: one broad, dry brush mark. Everything is built from these.
 - `fill(colours, x0, y0, x1, y1, count, angle, lengths, widths)`: an area of marks
@@ -17,8 +17,8 @@ Read `knowledge/design.md` first, above all the list of what was rejected.
 
 Steps:
 
-1. Change the scene, or add one with a new canvas and list it in `scenes` in `studio/paint.cjs`.
-2. Run `node studio/paint.cjs name` for that scene only, and look at the result. Expect two or three rounds: check for shapes that read as something else, cut-off edges and hard steps.
+1. Change the scene, or add one with a new canvas and list it in `scenes` in `code/studio/paint.cjs`.
+2. Run `node code/studio/paint.cjs name` for that scene only, and look at the result. Expect two or three rounds: check for shapes that read as something else, cut-off edges and hard steps.
 3. Large scenes are 2400 by 1200 or 900, small ones 960 by 720. Keep a file under about 400 KB.
 4. Look at it in the page, on a phone width too, where the sides are cropped.
-5. Update the alternative text in `_data/` and the table in `knowledge/design.md`. If `forest` changes, make a new `assets/preview.jpg` of 1200 by 600 pixels.
+5. Update the alternative text in `content/words/` and the table in `content/knowledge/design.md`. If `forest` changes, paint `forest-dark` too, and make a new `content/images/preview.jpg` of 1200 by 600 pixels.

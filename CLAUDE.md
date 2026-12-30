@@ -16,24 +16,25 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 
 | Path | What it is |
 |---|---|
-| `knowledge/` | The source of truth. Read the relevant file before you change any wording |
-| `knowledge/facts.md` | Facts about Otakar, each with its source |
-| `knowledge/coaching.md` | The offer: for whom, how, what it is not |
-| `knowledge/voice.md` | How the page speaks, in each language |
-| `knowledge/design.md` | The look, the paintings, what was tried and rejected |
-| `knowledge/quotes.md` | Otakar's own words, quoted exactly in Markdown quotes. Add telling ones; never private matters, employers, or remarks about other people |
-| `knowledge/open.md` | Unanswered questions, and ideas for later |
-| `_data/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, `forms`, and `site` for links and pictures |
-| `index.html`, `coaching/`, `music/`, `tongues/`, `career/`, `write/`, `_layouts/`, `_includes/`, `assets/` | Layout, style, fonts and finished paintings |
-| `studio/` | Tools: build, checks, screenshots, painting code, and the script behind the forms (`inbox.gs`, set up as in `inbox.md`) |
+| `content/knowledge/` | The source of truth. Read the relevant file before you change any wording |
+| `content/knowledge/facts.md` | Facts about Otakar, each with its source |
+| `content/knowledge/coaching.md` | The offer: for whom, how, what it is not |
+| `content/knowledge/voice.md` | How the page speaks, in each language |
+| `content/knowledge/design.md` | The look, the paintings, what was tried and rejected |
+| `content/knowledge/quotes.md` | Otakar's own words, quoted exactly in Markdown quotes. Add telling ones; never private matters, employers, or remarks about other people |
+| `content/knowledge/open.md` | Unanswered questions, and ideas for later |
+| `content/words/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, `forms`, and `site` for links and pictures |
+| `content/images/` | Finished paintings, drawn lines, icon and link preview |
+| `code/pages/`, `code/layouts/`, `code/includes/`, `code/style/`, `code/fonts/` | Pages, layout, style and fonts. Each page sets its address with `permalink` |
+| `code/studio/` | Tools: build, checks, screenshots, painting code, and the script behind the forms (`inbox.gs`, set up as in `inbox.md`) |
 
-Only `index.html`, `coaching/`, `music/`, `tongues/`, `career/`, `write/`, `coach/` and `assets/` are served as the website. `coach/` only forwards to `coaching/`, the address before 2026-12-29; keep it. When you add a file or folder at the top level, add it to `exclude` in `_config.yml` unless it belongs on the site.
+The folder decides the licence: `code/` is MIT, everything else is CC BY-SA 4.0. Put new texts and images in `content/`, new code in `code/`, and nothing new at the top level. Folders that should not be on the website go into `exclude` in `_config.yml`. `code/pages/coach.html` only forwards to `/coaching/`, the address before 2026-12-29; keep it.
 
 ## How a change happens
 
-1. **Knowledge first.** Put a new fact, preference or decision in `knowledge/`, with its source and date. Correct what it replaces; do not keep both.
-2. **Then the page.** Change `_data/` to match. A fact that belongs only in the knowledge stays there; the page is deliberately short.
-3. **Build and check:** `studio/build.sh`, then `node studio/screenshots.cjs /tmp/shots`, and look at the pictures.
+1. **Knowledge first.** Put a new fact, preference or decision in `content/knowledge/`, with its source and date. Correct what it replaces; do not keep both.
+2. **Then the page.** Change `content/words/` to match. A fact that belongs only in the knowledge stays there; the page is deliberately short.
+3. **Build and check:** `code/studio/build.sh`, then `node code/studio/screenshots.cjs /tmp/shots`, and look at the pictures.
 4. **Publish** by pushing to `main`: GitHub Pages builds and serves it within a minute or two. The "Check site" workflow runs beside it and does not hold back a faulty page, so run the checks first.
 
 Push small changes Otakar has asked for straight to `main`. For a new design, a new page, or wording you invented, show it first and publish after a yes. Use a branch for longer experiments.

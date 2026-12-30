@@ -1,0 +1,17 @@
+{% assign f = site.data.forms[include.form] %}<form class="form" method="post" data-to="{{ site.data.site.form_url }}">
+  <input type="hidden" name="form" value="{{ include.form }}">
+  <label>{% include say.html t=f.name %}<input name="name" autocomplete="name" maxlength="100" required></label>
+  <label>{% include say.html t=f.email %}<input name="email" type="email" autocomplete="email" maxlength="200"{% if include.form == "coaching" %} required{% endif %}></label>
+{% for c in f.choices %}  <fieldset>
+    <legend>{% include say.html t=c.title %}</legend>
+{% for o in c.options %}    <label class="pick"><input type="radio" name="{{ c.field }}" value="{{ o.value }}" required><span>{% include say.html t=o %}</span></label>
+{% endfor %}  </fieldset>
+{% endfor %}  <label>{% include say.html t=f.message between="<br>" %}<textarea name="message" rows="5" maxlength="4000"{% unless include.form == "coaching" %} required{% endunless %}></textarea></label>
+  <label class="trap" aria-hidden="true">Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label>
+  <button class="button" disabled>{% include say.html t=f.send %}</button>
+  <p class="failed" role="alert" hidden>{% include say.html t=f.failed between="<br>" %}</p>
+  <p class="small">{% include say.html t=f.private between="<br>" %}</p>
+</form>
+<p class="done" tabindex="-1" hidden>{% include say.html t=f.done between="<br>" %}</p>
+<p class="else"><a href="{{ site.data.site.contact_url }}">{% include say.html t=f.other %}</a></p>
+<script src="/code/style/form.js?v={{ site.time | date: '%s' }}" defer></script>

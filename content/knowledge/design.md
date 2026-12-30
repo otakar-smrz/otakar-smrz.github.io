@@ -1,0 +1,80 @@
+# The look
+
+## Pages
+
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, in this order. [Otakar, 2026-12-29]
+
+- `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28] It leads to every other page "in an interesting manner": coaching, tongues and music each with a question from that page. At the bottom it says how the site is made and under which licences, "for complete transparency as well as inspiration", the same as `README.md`. [Otakar, 2026-12-30]
+- `/coaching/`: coaching, for possible clients. One language at a time, and the title begins with a pill, which is the switch: "**Coaching** nebo koučování?", or "**Koučování** or coaching?" after a tap, each time inviting in the other language, in lower case. The pill is lilac, with the chosen word in orange. "The pill is the name for the thing I wanted!" The definition follows as the second part of the same title, as large as on the other pages: the pill "is just an interactive part of the title". Then the content in that language: the question bubbles first, without a heading, then a paragraph that opens with "These are the questions", the training after it, and leadership, courses and books last. Tried before: two buttons, a separate English / Česky switch (confusing), and a question above a switch. The device's language comes first, and `#en` and `#cs` are links to each. [Otakar, 2026-12-30] `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
+- `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29] Just a handful of pieces on one page, no subpages for now. [Otakar, 2026-12-30]
+- `/tongues/`: the seasons and riddles in Czech, Arabic, Korean and Farsi, moved here from the coaching page, which links to it. It ends with a hint to coaching, through the four answers, and to music, through the rediscovered word "zlopověstné". [Otakar, 2026-12-29]
+- `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
+- `/write/`: a simple form for collaboration, comments and everything else but coaching, reached from the invitations and not from the menu. [2026-12-30]
+- No dev version of the website: new designs are shown as pictures and previews from a branch. [Otakar, 2026-12-30]
+- Forms: "customize the look and feel of the forms to resemble or match my website's style". [Otakar, 2026-12-30] So they are part of the page, not embedded Google Forms. Fields have the shape of the question bubbles.
+- Spam: a hidden field, the time taken, the number of links and an hourly limit. No captcha, because it would load a script from another site. Doubtful messages are kept in the sheet and marked, without an email.
+- `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
+
+One page with room to breathe, painted scenes and rounded shapes. It should inspire fantasy and feel like a quiet place to sit and talk.
+
+## Colours and type
+
+- Indigo `#4b0082` and orange `#ffa500`, from the ElixirFM and Encode Arabic logos, with their lighter and darker tints. The skies are warm cream `#fff1dc`, except on `/coaching/`.
+- A little olive green, blossom pink or maple red is fine where a season needs it.
+- Nunito for Latin, Vazirmatn for Arabic script, and the device's own font for Korean.
+- Light and dark versions. Should work on older iPhones too, so check browser support before using new CSS.
+
+## Paintings
+
+Coarse, impressionistic brush strokes; few, large, slightly untidy shapes; leaves in both tints. All are drawn by code in `code/studio/paintings.html`.
+
+| File | Scene | Status |
+|---|---|---|
+| `forest` | Wild mixed forest by a lake: firs, birches, an oak, angular rocks | "The top painting is great!" Do not change without being asked |
+| `desert` | Arabic, **summer**: a starry night over dunes, with rocks in the distance. The tower houses of Sanaa and a courtyard with an olive tree came before it | Published |
+| `temple` | Korean, **autumn**: a small temple below a granite wall on a wooded ridge, shaped after photos of Ulsanbawi in Seoraksan; maple leaves, pine | Published |
+| `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published. A poet's shrine and Damavand, "fine" [Otakar, 2026-12-28] |
+| `ruin` | Czech, **winter**: a castle ruin on two rocks, after Trosky, with firs and a rowan with orange berries. A cottage and a chapel were tried first and left out | Published |
+
+
+The order is Czech, Arabic, Korean, Farsi. The picture stands where reading begins: right for Arabic and Farsi, left for Korean and Czech.
+
+Inspiration: Sérusier's *The Talisman*, Tom Thomson's *The Jack Pine*, Klimt's birch and beech forests, Kandinsky's Murnau landscapes, Slavíček's birches.
+
+## Tried and rejected [Otakar, 2026-12-28]
+
+- Flat, sharp geometry with a large logo and a career story: "too sharp", and too much about Otakar.
+- Two armchairs by a window: replaced by nature.
+- A symmetrical, realistic lake view: too tidy, not coarse enough.
+- A single round tree with a sun and smooth boulders: "more like an orchard", no sun necessary, rocks rather than boulders.
+- A birch wood with rocks: the rocks did not fit there.
+- The birch wood in the middle of the coaching page: it "makes little sense" there. Its code is still in `code/studio/paintings.html`.
+- A photo in a perfect circle: "weird".
+
+## Portrait
+
+`content/images/lines/stamp.webp` is Otakar's photo turned into a coarse, imperfect stamp in indigo ink, printed straight on a stave, without any background. The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `code/studio/stamp.py` makes it. The photo itself is not in this repository.
+
+Tried before: drawn avatars, a painted forest around the photo, a toned photo, a circle, an ink blot ("too symmetrical and aura-like") and a wax seal ("too heavy and concrete, while a stamp is imperfectly printed"). [Otakar, 2026-12-28]
+
+## The five lines
+
+`/`, `/music/`, `/tongues/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `code/studio/lines.cjs` draws them from `code/studio/lines.html`, in a light and a dark version each.
+
+- `hills`: the stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
+- `together`: separate lines join into one stave
+- `graph`: lines meet in knots, like a knowledge graph
+- `untangle`: a tangle comes out as calm lines, for coaching
+- `letters`: a line learns to write, for languages
+- `stave`: a short stave, which `code/studio/stamp.py` joins with the portrait into `stamp`
+- `crescendo`: the lines and the notes grow, after Boléro
+- `buttons`: rows of accordion buttons on the stave
+- `open`: the lines end openly, for the invitation
+
+"Great idea and approach!" [Otakar, 2026-12-28]
+
+## The repository
+
+Two folders, `content/` and `code/`, so that the folder decides the licence and nothing has to be listed file by file. Only `code/` is MIT, everything else is CC BY-SA 4.0. [Otakar, 2026-12-30]
+
+The top of `/coaching/` has the colour of the page, like the other pages, and the menu starts on the left. The sky of the forest is the page itself, so there is a light and a dark version. [Otakar, 2026-12-30]

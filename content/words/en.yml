@@ -1,0 +1,32 @@
+# English text of the page. Rules for wording: content/knowledge/voice.md
+# The title begins with a pill, the switch between the languages: "Coaching nebo koučování?" in English, "Koučování or coaching?" in Czech
+definition: "A creative partnership for the change you seek"
+title: "Coaching"
+or: "or"
+questions:
+  - "What keeps going round in my head?"
+  - "Who could help me with that?"
+  - "What if they don't understand my situation?"
+  - "How different can their questions ever be from mine?"
+  - "How could I find my own answer?"
+  - "When will I finally sort this out?"
+  - "What do I actually want and need to change?"
+about:
+  - "These are the questions coaching works with. I do not need to know your field or your story. I listen and ask thoughtfully, in confidence and without judgment. You find your own way and make your own decisions."
+  - "I'm Otakar. I offer personal, career and executive coaching. I have led diverse innovation teams and supported others in their own growth, and I build on that experience and on earlier courses."
+  - "I am completing my coach training at QED GROUP, accredited by EMCC and the Czech Ministry of Education. We are a dozen peer coaches, with five coaches as trainers. We coach each other and learn from each other's experience. Supervision and self-reflection are part of it, and so are a case study and a personal profile as a coach."
+growth_title: "Leadership and growth"
+growth:
+  - "Since 2013, I have built teams from zero to more than ten people, and helped others grow into leaders. In many interviews, I looked for how people work with others as much as for what they know. I have led difficult conversations with mutual respect, and I have worked in the USA and Qatar, too."
+  - "I keep learning, and I want to use it in leading teams and developing business as well. These courses have shaped me:"
+courses:
+  - {what: "Situational Leadership and Motivation", who: "Michael Chytrý", year: 2013}
+  - {what: "Respecting and Being Respected", who: "Pavel Kopřiva and Tatjana Kopřivová", year: 2017}
+  - {what: "Executive Presence and Presentation", who: "Jeanne Trojan", year: 2018}
+  - {what: "Collaborating in Multicultural Environments", who: "Jiří Kula", year: 2019}
+  - {what: "Men's Balance", who: "Martin Jára and Michal Vybíral", year: 2022}
+  - {what: "Men's Journey for Fathers and Sons", who: "Ladislav Chvátal and Martin Galbavý", year: 2023}
+books: "So have books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté and others."
+riddles: "Or start with a riddle"
+talk_title: "Happy to talk!"
+talk_where: "In English or Czech, in Prague or online."

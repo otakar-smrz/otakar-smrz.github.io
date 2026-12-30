@@ -1,0 +1,38 @@
+---
+permalink: /coaching/
+layout: default
+title: Coaching
+# The text is in content/words/. This file only arranges it.
+---
+{% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="hero">
+  <nav>{% include menu.html %}</nav>
+  <script src="/code/style/coaching.js?v={{ site.time | date: '%s' }}"></script>
+  <div class="say">
+    <h1 class="define" lang="en"><span class="pill"><b>{{ en.title }}</b> <a id="cs" href="#cs" lang="cs">{{ cs.or }} {{ cs.title | downcase }}?</a></span> {{ en.definition }}</h1>
+    <h1 class="define" lang="cs"><span class="pill"><b>{{ cs.title }}</b> <a id="en" href="#en" lang="en">{{ en.or }} {{ en.title | downcase }}?</a></span> {{ cs.definition }}</h1>
+  </div>
+  <picture><source srcset="/content/images/paintings/{{ site_.top_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}"></picture>
+</header>
+<main>
+{% if site_.training_url != "" %}{% capture qed %}<a href="{{ site_.training_url }}">QED&nbsp;GROUP</a>{% endcapture %}{% else %}{% assign qed = "QED&nbsp;GROUP" %}{% endif %}<section class="band both">
+{% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article lang="{{ code }}">
+    <ul class="asks">
+{% for q in t.questions %}      <li>{{ q }}</li>
+{% endfor %}    </ul>
+{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", qed }}</p>
+{% endfor %}    <h2>{{ t.growth_title }}</h2>
+{% for p in t.growth %}    <p>{{ p }}</p>
+{% endfor %}    <ul class="courses">
+{% for c in t.courses %}      <li><b>{{ c.what }}</b><br>{{ c.who }}, {{ c.year }}</li>
+{% endfor %}    </ul>
+    <p>{{ t.books }}</p>
+  </article>
+{% endfor %}</section>
+{% include lines.html name="untangle" height="560" %}
+<p class="aside"><a href="/tongues/" lang="en">{{ en.riddles }}</a><span class="between"><br></span><a href="/tongues/" lang="cs">{{ cs.riddles }}</a></p>
+<section class="band end" id="talk">
+  <h2><span lang="en">{{ en.talk_title }}</span> <span lang="cs">{{ cs.talk_title }}</span></h2>
+  <p><span lang="en">{{ en.talk_where }}</span><span class="between"><br></span><span lang="cs">{{ cs.talk_where }}</span></p>
+  {% include form.html form="coaching" %}
+</section>
+</main>

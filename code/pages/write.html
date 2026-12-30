@@ -1,0 +1,21 @@
+---
+permalink: /write/
+layout: default
+title: Write to me
+share_title: "Write to Otakar Smrž"
+description: "An idea to try together, a piece of music, or a comment on this website."
+---
+{% assign w = site.data.forms.page %}<header class="open">
+  <nav>{% include menu.html %}</nav>
+  <div class="verse">
+    <h1>{{ w.title }}</h1>
+    <p>{{ w.lead }}</p>
+    <p><a href="/coaching/#talk">{{ w.coaching }}</a></p>
+  </div>
+  {% include lines.html name="letters" height="460" %}
+</header>
+<main>
+<section class="verse">
+  {% include form.html form="write" %}
+</section>
+</main>

@@ -17,10 +17,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node studio/check.mjs
+      - run: node code/studio/check.mjs
       - run: npm install --no-save --no-package-lock playwright && npx playwright install --with-deps chromium
-      - run: node studio/forms.cjs
-      - run: node studio/screenshots.cjs screenshots
+      - run: node code/studio/forms.cjs
+      - run: node code/studio/screenshots.cjs screenshots
       - uses: actions/upload-artifact@v7
         if: always()
         with:
