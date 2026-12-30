@@ -9,7 +9,7 @@ The visitor should feel met by an approachable, empathetic coach and leader who 
 
 ## English
 
-First person, "you". Coaching may be called coaching.
+First person, "you". Coaching may be called coaching. No professional terms such as "Balint group": say what happens there. [Otakar, 2026-12-30]
 
 ## Czech
 

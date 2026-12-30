@@ -13,12 +13,12 @@ title: Coaching
   <img src="/assets/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}">
 </header>
 <main>
-<section class="band both">
+{% if site_.training_url != "" %}{% capture qed %}<a href="{{ site_.training_url }}">QED&nbsp;GROUP</a>{% endcapture %}{% else %}{% assign qed = "QED&nbsp;GROUP" %}{% endif %}<section class="band both">
 {% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article lang="{{ code }}">
     <ul class="asks">
 {% for q in t.questions %}      <li>{{ q }}</li>
 {% endfor %}    </ul>
-{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", "QED&nbsp;GROUP" }}</p>
+{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", qed }}</p>
 {% endfor %}    <h2>{{ t.growth_title }}</h2>
 {% for p in t.growth %}    <p>{{ p }}</p>
 {% endfor %}    <ul class="courses">
