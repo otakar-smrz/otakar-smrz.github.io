@@ -1,8 +1,9 @@
 # Czech text of the page (vy). Rules for wording: knowledge/voice.md
-headline: "O čem přemýšlíte pořád dokola?"
-button: "Promluvme si"
+headline: "Tvůrčí partnerství pro změnu, kterou chcete"
+button: "Koučování"
 questions_title: "S takovými otázkami koučování pracuje"
 questions:
+  - "O čem přemýšlím pořád dokola?"
   - "Kdo by mi s tím mohl pomoct?"
   - "Co když moji situaci nepochopí?"
   - "V čem by se jejich otázky mohly lišit od mých?"

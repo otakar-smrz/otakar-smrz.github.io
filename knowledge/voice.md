@@ -13,7 +13,7 @@ First person, "you". Coaching may be called coaching.
 
 ## Czech
 
-Formal *vy*, lower case. Natural spoken Czech, as in "O čem přemýšlíte pořád dokola?" (chosen by Otakar, 2026-12-28). Written for Czech readers, not translated word for word. Teams are *různorodé*, not *rozmanité*. [Otakar, 2026-12-28]
+Formal *vy*, lower case. Natural spoken Czech, as in "O čem přemýšlíte pořád dokola?" (chosen by Otakar, 2026-12-28). Written for Czech readers, not translated word for word: "I need to sound authentic in Czech but also want English speakers to reach out." The Czech need not mirror the English. [Otakar, 2026-12-30] Teams are *různorodé*, not *rozmanité*. [Otakar, 2026-12-28]
 
 ## Arabic, Korean, Farsi
 

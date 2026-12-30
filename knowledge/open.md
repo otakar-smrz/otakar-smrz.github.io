@@ -5,6 +5,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 ## Waiting for Otakar
 
 - The address of the script behind the forms (`form_url` in `_data/site.yml`), after the steps in `studio/inbox.md`. Until then, do not publish the forms.
+- The headline of `/coaching/` in both languages. Otakar's own Czech for the page, dictated, to replace the translated text.
 - The wording of the forms (`_data/forms.yml`), in both languages, and the promise to delete messages when asked.
 - Does the Czech wording sound right? The questions and the promise were translated from the English post.
 - Corrections to the Arabic. A native speaker should read the Farsi and Korean.

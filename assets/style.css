@@ -122,3 +122,16 @@ details p{margin-top:.5em}
 .end .form{--field:#fff;--text:#35184f;--on:#ffa500;--on-text:#35184f;margin:36px auto 0}
 .end .else a{color:#fff}
 @media(prefers-color-scheme:dark){.form{--on:#d9c2ee;--on-text:#211030}}
+/* Coaching in one language at a time; coaching.js sets data-lang */
+[data-lang=en] main [lang=cs]:not(.keep),[data-lang=cs] main [lang=en]:not(.keep),[data-lang] main .between{display:none}
+.choose{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 auto}
+.choose .button{min-width:9.5em}
+.switch{display:none}
+[data-lang] .switch{display:flex;position:sticky;top:12px;z-index:2;width:fit-content;margin:20px max(6vw,20px) -64px auto;padding:4px;border-radius:99px;background:var(--lilac);font-size:16px;font-weight:700}
+.switch a{padding:6px 16px;border-radius:99px;color:var(--ink);text-decoration:none}
+.switch [aria-current]{background:#ffa500;color:#35184f}
+[data-lang] .both{display:block}
+[data-lang] .both article{max-width:680px;margin:0 auto;scroll-margin-top:84px}
+/* On a narrow screen the switch would cover the text, so it stands above it */
+@media(max-width:1000px){[data-lang] .switch{position:static;margin:32px auto -12px}[data-lang] .both article{scroll-margin-top:110px}}
+@media(max-width:600px){.choose .button{min-width:0;padding-inline:24px}}

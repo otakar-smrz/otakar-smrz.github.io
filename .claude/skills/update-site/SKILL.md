@@ -10,7 +10,7 @@ description: Record new facts, wishes or corrections from Otakar and carry them 
    - **private** (see CLAUDE.md): do not record it, and say so
    - **a fact, wish or decision**: put it in the right file in `knowledge/` with source and date, and remove what it replaces
    - **an answer to an open question**: also delete the question from `knowledge/open.md`
-3. Change the page if it should change. Words are in `_data/`. If the meaning changes in English, change Czech too, and the other way round. Every greeting sentence needs its `en` translation.
+3. Change the page if it should change. Words are in `_data/`. If a fact or a promise changes in English, change Czech too, and the other way round; questions, examples and tone may differ. Every greeting sentence needs its `en` translation.
 4. Run `studio/build.sh` and `node studio/screenshots.cjs /tmp/shots`. Look at the desktop, phone and dark pictures, and correct what is wrong.
 5. Commit the knowledge and the page together, with a message that says what changed for the reader. Push to `main` if Otakar asked for the change; show it first if you invented wording or changed the design.
 6. After a push, look at the workflow runs "pages build and deployment" and "Check site". Report that it is live only when the first has succeeded. Its log must show the commit you pushed and a Jekyll build step: never add a `.nojekyll` file, because GitHub would then serve the raw templates.

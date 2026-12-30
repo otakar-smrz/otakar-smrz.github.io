@@ -46,5 +46,5 @@ The skills `update-site` and `paint` give the details.
 - No grand statements or slogans.
 - Never invent testimonials, qualifications, results, prices or promises. Otakar is in training as a coach, and the page says so.
 - Coaching is in English and Czech only. The Arabic, Korean and Farsi texts are greetings and must say this.
-- A change of meaning in English or Czech is made in both.
+- On `/coaching/`, visitors see one language at a time. Facts and promises are the same in English and Czech; questions, examples and tone may differ.
 - Use no tracking, cookies, or fonts and scripts from other sites.
