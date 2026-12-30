@@ -1,27 +1,27 @@
 // Fills in the forms of the built page and passes them to inbox.gs, with stand-ins for the Google services: node studio/forms.cjs
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
 const root = path.join(__dirname, '../_site'), to = 'https://script.google.com/macros/s/test/exec', site = 'https://site.test';
-const google = () => {
-  const rows = [], mails = [], cache = {}, props = {};
+const google = (inSheet = true) => {
+  let made = 0; const rows = [], mails = [], cache = {}, props = {};
   const range = { setValues: v => (rows.push(...v), range), setFontWeight: () => range, setBackground: () => range, setDataValidation: () => range, getValues: () => [rows[0]] };
   const tab = { getRange: () => range, setFrozenRows() {}, getMaxRows: () => 1000, getLastColumn: () => rows[0].length, appendRow: r => rows.push(r) };
-  const book = { getId: () => 'id', getSheetByName: () => rows.length ? tab : null, insertSheet: () => tab }, rule = { requireValueInList: () => rule, build() {} };
-  const box = vm.createContext({ console,
-    SpreadsheetApp: { getActiveSpreadsheet: () => book, openById: id => (assert.equal(id, 'id'), book), newDataValidation: () => rule, flush() {} },
+  const book = { getId: () => 'id', getUrl: () => 'url', getSheetByName: () => rows.length ? tab : null, insertSheet: () => tab }, rule = { requireValueInList: () => rule, build() {} };
+  const box = vm.createContext({ console: { log() {}, error: console.error },
+    SpreadsheetApp: { getActiveSpreadsheet: () => inSheet ? book : null, create: () => { made++; return book; }, openById: id => (assert.equal(id, 'id'), book), newDataValidation: () => rule, flush() {} },
     PropertiesService: { getScriptProperties: () => ({ setProperty: (k, v) => { props[k] = v; }, getProperty: k => props[k] }) },
     CacheService: { getScriptCache: () => ({ get: k => cache[k] ?? null, put: (k, v) => { cache[k] = v; } }) },
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     ContentService: { MimeType: { JSON: 1 }, createTextOutput: t => ({ setMimeType: () => t }) },
     Session: { getEffectiveUser: () => ({ getEmail: () => 'owner' }) }, MailApp: { sendEmail: m => mails.push(m) } });
   vm.runInContext(fs.readFileSync(path.join(__dirname, 'inbox.gs'), 'utf8'), box);
-  box.setup();
+  box.setup(); box.setup(); assert.equal(made, inSheet ? 0 : 1); assert.equal(rows.length, 1);
   return { rows, mails, post: parameter => JSON.parse(box.doPost({ parameter })).ok, last: () => Object.fromEntries(rows[0].map((h, i) => [h, rows.at(-1)[i]])) };
 };
 const at = '@', visitor = 'visitor' + at + 'example.org';
 
-// The script alone
+// The script alone, outside a Sheet
 {
-  const g = google(), good = { form: 'write', name: 'A', email: visitor, interest: 'Music', message: '=1+1', seconds: '20' };
+  const g = google(false), good = { form: 'write', name: 'A', email: visitor, interest: 'Music', message: '=1+1', seconds: '20' };
   assert(g.post(good)); assert.equal(g.last().Message, "'=1+1"); assert.equal(g.last().Stage, 'New'); assert.equal(g.mails[0].replyTo, visitor);
   for (const bad of [{ form: 'x' }, { name: '' }, { email: 'no' }, { email: visitor + ',' + visitor }, { message: ' ' }, { form: 'coaching', email: '' }]) assert(!g.post({ ...good, ...bad }), JSON.stringify(bad));
   for (const odd of [{ fax: '1' }, { seconds: '1' }, { seconds: '' }, { message: 'http://a http://b http://c' }, { name: 'www.a' }]) { assert(g.post({ ...good, ...odd })); assert.equal(g.last().Stage, 'Spam?', JSON.stringify(odd)); }

@@ -1,10 +1,10 @@
 # Connecting the forms to a Google Sheet
 
-About ten minutes, once, on a computer: the script editor hardly works on a phone. Never commit the Sheet's address or anything in it. The script's address is public by nature: it can only add messages, not read them.
+About ten minutes, once. A computer is easier; on a phone, use the browser and ask it for the desktop website. Never commit the Sheet's address or anything in it. The script's address is public by nature: it can only add messages, not read them.
 
-1. Create a new Google Sheet, for example "Website inbox", and do not share it.
-2. In the Sheet, open **Extensions > Apps Script**. Replace the code there with all of [`inbox.gs`](inbox.gs) and save.
-3. Choose `setup` next to **Run** and press **Run**. Google asks for permission to use your Sheets and to send email as you. Because it is your own script, Google warns that it is not verified: **Advanced > Go to … > Allow**. The Sheet now has a tab "Inbox".
+1. Open https://script.google.com in the browser, signed in to the Google account that should receive the messages, and press **New project**.
+2. Replace the code there with all of [`inbox.gs`](inbox.gs) and save. GitHub has a button that copies the whole file.
+3. Choose `setup` next to **Run** and press **Run**. Google asks for permission to use your Sheets and to send email as you. Because it is your own script, Google warns that it is not verified: **Advanced > Go to … > Allow**. Your Google Drive now has a new Sheet, "Website inbox", with a tab "Inbox". Do not share it.
 4. **Deploy > New deployment**, type **Web app**. Execute as: **Me**. Who has access: **Anyone**. Press **Deploy**.
 5. Copy the web app address, which ends in `/exec`, into `form_url` in `_data/site.yml`, or give it to Claude.
 6. Send one message through each form, and check that it arrives in the Sheet and by email.

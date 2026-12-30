@@ -1,13 +1,15 @@
-// Receives the website's forms and adds each message to this Google Sheet.
-// It lives in the Sheet (Extensions > Apps Script). How to set it up: studio/inbox.md
+// Receives the website's forms and adds each message to a private Google Sheet.
+// It lives at script.google.com, or in the Sheet itself (Extensions > Apps Script). How to set it up: studio/inbox.md
 const TAB = 'Inbox', PER_HOUR = 30;
 const COLUMNS = ['Received', 'Source', 'Name', 'Email', 'Interest', 'Language', 'Where', 'Message', 'Stage', 'Last contact', 'Next step', 'Next date', 'Notes'];
 const STAGES = ['New', 'In touch', 'Agreed', 'Closed', 'Spam?'];
 
-// Run this once by hand. It prepares the tab and asks for the permissions.
+// Run this once by hand. It creates the Sheet, unless the script is already in one, and asks for the permissions.
 function setup() {
-  const book = SpreadsheetApp.getActiveSpreadsheet();
-  PropertiesService.getScriptProperties().setProperty('book', book.getId());
+  const store = PropertiesService.getScriptProperties(), known = store.getProperty('book');
+  const book = known ? SpreadsheetApp.openById(known) : SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.create('Website inbox');
+  store.setProperty('book', book.getId());
+  console.log(book.getUrl());
   if (book.getSheetByName(TAB)) return;
   const tab = book.insertSheet(TAB, 0);
   tab.getRange(1, 1, 1, COLUMNS.length).setValues([COLUMNS]).setFontWeight('bold').setBackground('#eadff3');
