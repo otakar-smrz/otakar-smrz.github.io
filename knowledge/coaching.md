@@ -10,7 +10,7 @@ People with a personal or professional challenge. The LinkedIn service names lif
 
 > What keeps going round in my head? Who could help me with that? What if they don't understand my situation? How different can their questions ever be from mine? How could I find my own answer? When will I finally sort this out? And what do I actually want and need to change?
 
-They all stand in the list on the page. The first was the headline until Otakar noticed that it only repeats the list. The headline now names the offer, after Otakar's idea "creative partnership powering you for change". [Otakar, 2026-12-30]
+They all stand in the list on the page. The first was the headline until Otakar noticed that it only repeats the list. The headline now names the offer: "A creative partnership for the change you seek" and "Společná cesta ke změně, kterou hledáte", both in Otakar's wording. [Otakar, 2026-12-30]
 
 ## How it works
 
