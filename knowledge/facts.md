@@ -10,6 +10,15 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
 - Affiliated with Džám-e Džam Language Institute, dzamedzam.eu. [GitHub and Google Scholar profiles, 2026-12]
 
+## Leadership and growth
+
+Given by Otakar for the coaching page. [Otakar, 2026-12-30]
+
+- Since 2013: has built teams from zero to more than ten people, interviewed many for hard and soft skills, grown leaders, led difficult conversations with mutual respect, set team visions and met product roadmaps. Worked in the USA and Qatar.
+- The course at QED GROUP has 104 hours and is accredited by EMCC; from 2026. Otakar wants to apply the skills in enterprise leadership and business development too.
+- Courses: Michael Chytrý, Situational Leadership & Motivation (2013); Pavel Kopřiva and Tatjana Kopřivová, Respecting and Being Respected (2017); Jeanne Trojan, Executive Presence & Presentation (2018); Jiří Kula, Collaborating in Multicultural Environments (2019); Martin Jára and Michal Vybíral, Men's Balance (2022); Ladislav Chvátal and Martin Galbavý, Men's Journey for Fathers and Sons (2023).
+- Books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté and others.
+
 ## Languages
 
 - Czech and English: coaches in both. [LinkedIn post]

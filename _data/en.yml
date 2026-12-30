@@ -12,9 +12,20 @@ questions:
   - "When will I finally sort this out?"
   - "What do I actually want and need to change?"
 about:
-  - "These are the questions coaching works with. I am in accredited coach training at QED GROUP, and I am looking for new clients as part of it."
-  - "I do not need to know your field or your story. I listen and ask thoughtfully, in confidence and without judgment. You find your own way and make your own decisions."
-  - "I'm Otakar. I have led diverse innovation teams and supported others in their own growth. I know coaching from personal experience, too."
+  - "These are the questions coaching works with. I do not need to know your field or your story. I listen and ask thoughtfully, in confidence and without judgment. You find your own way and make your own decisions."
+  - "I'm Otakar. I have led diverse innovation teams and supported others in their own growth. I am looking for new clients as part of my coach training at QED GROUP, a 104-hour course accredited by EMCC."
+growth_title: "Leadership and growth"
+growth:
+  - "Since 2013, I have built teams from zero to more than ten people, and helped others grow into leaders. In many interviews, I looked for how people work with others as much as for what they know. I have led difficult conversations with mutual respect, and I have worked in the USA and Qatar, too."
+  - "I keep learning, and I want to use it in leading teams and developing business as well. These courses have shaped me:"
+courses:
+  - {what: "Situational Leadership and Motivation", who: "Michael Chytrý", year: 2013}
+  - {what: "Respecting and Being Respected", who: "Pavel Kopřiva and Tatjana Kopřivová", year: 2017}
+  - {what: "Executive Presence and Presentation", who: "Jeanne Trojan", year: 2018}
+  - {what: "Collaborating in Multicultural Environments", who: "Jiří Kula", year: 2019}
+  - {what: "Men's Balance", who: "Martin Jára and Michal Vybíral", year: 2022}
+  - {what: "Men's Journey for Fathers and Sons", who: "Ladislav Chvátal and Martin Galbavý", year: 2023}
+books: "So have books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté and others."
 riddles: "Or start with a riddle"
 talk_title: "Happy to talk!"
 talk_where: "In English or Czech, in Prague or online."

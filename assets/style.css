@@ -131,3 +131,6 @@ details p{margin-top:.5em}
 [data-lang] .both{display:block}
 [data-lang] .both article{max-width:680px;margin:0 auto}
 .both .asks{margin-top:0}
+.both h2{margin-top:1.4em}
+.courses{list-style:none;margin:0 0 1.2em;padding:0;display:grid;gap:14px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));font-size:17px;line-height:1.45}
+.courses li{padding-left:16px;border-left:3px solid #ffa500}

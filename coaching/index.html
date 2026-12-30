@@ -19,7 +19,13 @@ title: Coaching
 {% for q in t.questions %}      <li>{{ q }}</li>
 {% endfor %}    </ul>
 {% for p in t.about %}    <p>{{ p | replace: "QED GROUP", "QED&nbsp;GROUP" }}</p>
-{% endfor %}  </article>
+{% endfor %}    <h2>{{ t.growth_title }}</h2>
+{% for p in t.growth %}    <p>{{ p }}</p>
+{% endfor %}    <ul class="courses">
+{% for c in t.courses %}      <li><b>{{ c.what }}</b><br>{{ c.who }}, {{ c.year }}</li>
+{% endfor %}    </ul>
+    <p>{{ t.books }}</p>
+  </article>
 {% endfor %}</section>
 {% include lines.html name="untangle" height="560" %}
 <p class="aside"><a href="/tongues/" lang="en">{{ en.riddles }}</a><span class="between"><br></span><a href="/tongues/" lang="cs">{{ cs.riddles }}</a></p>

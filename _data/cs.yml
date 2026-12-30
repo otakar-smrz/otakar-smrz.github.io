@@ -12,9 +12,20 @@ questions:
   - "Kdy už to konečně vyřeším?"
   - "Co vlastně chci a potřebuju změnit?"
 about:
-  - "S takovými otázkami koučování pracuje. Jsem v akreditovaném výcviku v QED GROUP a v jeho rámci hledám nové klienty."
-  - "Nepotřebuji znát váš obor ani váš příběh. Naslouchám a citlivě se ptám, důvěrně a bez posuzování. Vy nacházíte vlastní cestu a rozhodujete se sami za sebe."
-  - "Jsem Otakar. Vedl jsem různorodé inovační týmy a podporoval druhé v jejich seberozvoji. Koučování znám i z vlastní zkušenosti."
+  - "S takovými otázkami koučování pracuje. Nepotřebuji znát váš obor ani váš příběh. Naslouchám a citlivě se ptám, důvěrně a bez posuzování. Vy nacházíte vlastní cestu a rozhodujete se sami za sebe."
+  - "Jsem Otakar. Vedl jsem různorodé inovační týmy a podporoval druhé v jejich seberozvoji. Nové klienty hledám v rámci koučovacího výcviku v QED GROUP, který má 104 hodin a akreditaci EMCC."
+growth_title: "Vedení a růst"
+growth:
+  - "Od roku 2013 jsem budoval týmy od nuly po více než deset lidí a pomáhal druhým vyrůst v lídry. Na mnoha pohovorech mě zajímalo nejen to, co lidé umějí, ale i to, jak spolupracují s ostatními. Vedl jsem i náročné rozhovory, a to se vzájemným respektem. Pracoval jsem také v USA a v Kataru."
+  - "Stále se učím a chci to využít i ve vedení týmů a v rozvoji byznysu. Tyto kurzy mě ovlivnily:"
+courses:
+  - {what: "Situační vedení a motivace", who: "Michael Chytrý", year: 2013}
+  - {what: "Respektovat a být respektován", who: "Pavel Kopřiva a Tatjana Kopřivová", year: 2017}
+  - {what: "Vystupování a prezentace pro lídry", who: "Jeanne Trojan", year: 2018}
+  - {what: "Spolupráce v multikulturním prostředí", who: "Jiří Kula", year: 2019}
+  - {what: "Mužská rovnováha", who: "Martin Jára a Michal Vybíral", year: 2022}
+  - {what: "Mužská cesta pro otce a syny", who: "Ladislav Chvátal a Martin Galbavý", year: 2023}
+books: "A také knihy a přednášky, jejichž autory jsou Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté a další."
 riddles: "Nebo začněte hádankou"
 talk_title: "Těším se na vás!"
 talk_where: "Česky nebo anglicky, v Praze nebo online."
