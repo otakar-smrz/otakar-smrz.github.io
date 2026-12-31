@@ -11,7 +11,7 @@ Each page has one purpose, its own address and its own scenery. [2026-12-28] The
 - `/career/`: stories of collaborations and explorations, then projects, then an invitation. No timeline. No grand headline: "No pathetic statements please." [Otakar, 2026-12-28]
 - `/write/`: a simple form for collaboration, comments and everything else but coaching, reached from the invitations and not from the menu. [2026-12-30]
 - No dev version of the website: new designs are shown as pictures and previews from a branch. [Otakar, 2026-12-30]
-- Forms: "customize the look and feel of the forms to resemble or match my website's style". [Otakar, 2026-12-30] So they are part of the page, not embedded Google Forms. Fields have the shape of the question bubbles. The note about privacy has the normal size and is part of a thank you. [Otakar, 2026-12-31]
+- Forms: "customize the look and feel of the forms to resemble or match my website's style". [Otakar, 2026-12-30] So they are part of the page, not embedded Google Forms. Fields have the shape of the question bubbles. No choices to click. The note has the normal size and is a thank you: only Otakar reads the message, and replies soon. It does not mention Google Sheets or deleting. [Otakar, 2026-12-31]
 - Spam: a hidden field, the time taken, the number of links and an hourly limit. No captcha, because it would load a script from another site. Doubtful messages are kept in the sheet and marked, without an email.
 - `/notes/`: blog-like posts, added when the first one is written. Jekyll turns each file in `_posts/` into a page.
 

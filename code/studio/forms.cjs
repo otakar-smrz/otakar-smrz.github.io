@@ -22,8 +22,10 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
 // The script alone, outside a Sheet
 {
   const g = google(false), good = { form: 'write', name: 'A', email: visitor, interest: 'Music', message: '=1+1', seconds: '20' };
-  assert(g.post(good)); assert.equal(g.last().Message, "'=1+1"); assert.equal(g.last().Stage, 'New'); assert.equal(g.mails[0].replyTo, visitor);
-  for (const bad of [{ form: 'x' }, { name: '' }, { email: 'no' }, { email: visitor + ',' + visitor }, { message: ' ' }, { form: 'coaching', email: '' }]) assert(!g.post({ ...good, ...bad }), JSON.stringify(bad));
+  assert(g.post(good)); assert.equal(g.last().Message, "'=1+1"); assert.equal(g.last().Stage, 'New'); assert.equal(g.mails[0].replyTo, visitor); assert(/not verified/.test(g.mails[0].body)); assert(!g.mails[0].htmlBody);
+  for (const bad of [{ form: 'x' }, { name: '' }, { email: 'no' }, { email: visitor + ',' + visitor }, { message: ' ' }, { form: 'coaching', email: '' }, { form: 'coaching', message: '' }]) assert(!g.post({ ...good, ...bad }), JSON.stringify(bad));
+  for (const run of ['=IMPORTXML(A1)', '+1', '-1', '@a', "'=1"]) { assert(g.post({ ...good, name: run, interest: run })); assert.equal(g.last().Interest, "'" + run); assert(g.last().Name.startsWith("'")); }
+  assert(g.post({ ...good, name: 'A\r\nBcc: x' })); assert(!/[\r\n]/.test(g.mails.at(-1).subject)); g.mails.length = 1;
   for (const odd of [{ fax: '1' }, { seconds: '1' }, { seconds: '' }, { message: 'http://a http://b http://c' }, { name: 'www.a' }]) { assert(g.post({ ...good, ...odd })); assert.equal(g.last().Stage, 'Spam?', JSON.stringify(odd)); }
   assert.equal(g.mails.length, 1);
   for (let i = 0; i < 25; i++) assert(g.post({ ...good, fax: '1' }));
@@ -47,11 +49,11 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   };
   const c = await open('/coaching/');
   await c.click('.form button'); assert.equal(g.rows.length, 1, 'an empty form was sent');
-  await c.fill('[name=name]', 'Jana'); await c.fill('[name=email]', visitor); await c.click('[value=Prague]');
+  await c.fill('[name=name]', 'Jana'); await c.fill('[name=email]', visitor); 
   await c.click('.form button'); assert.equal(g.rows.length, 1, 'a message without words was sent'); await c.fill('[name=message]', 'Change');
   down = true; await c.click('.form button'); await c.waitForSelector('.failed'); assert.equal(await c.inputValue('[name=name]'), 'Jana');
   down = false; await c.click('.form button'); await c.waitForSelector('.done');
-  let r = g.last(); assert.deepEqual([r.Name, r.Language, r.Where, r.Interest, r.Stage], ["'Jana", "'English", "'Prague", "'Coaching", 'New']);
+  let r = g.last(); assert.deepEqual([r.Name, r.Language, r.Interest, r.Stage], ["'Jana", "'English", "'Coaching", 'New']);
   // One language at a time, and the switch between them
   const seen = (p, t) => p.getByText(t, { exact: true }).first().isVisible();
   const l = await open('/coaching/#cs'); assert(await seen(l, 'Vaše jméno')); assert(!await seen(l, 'Your name')); assert.equal(await l.inputValue('[name=language]'), 'Czech');

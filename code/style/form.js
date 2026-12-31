@@ -1,9 +1,9 @@
 // Sends a form to the script behind Otakar's private Google Sheet (code/studio/inbox.gs)
 for(const form of document.querySelectorAll('.form')){
   const button=form.querySelector('button'),failed=form.querySelector('.failed'),opened=Date.now();
-  // A link such as /write/?about=music chooses the topic in advance
-  const about=new URLSearchParams(location.search).get('about');
-  for(const r of form.querySelectorAll('[name=interest]'))if(r.value.toLowerCase()===about)r.checked=true;
+  // A link such as /write/?about=music tells what the message is about, so that nobody has to choose
+  const about=new URLSearchParams(location.search).get('about'),interest=form.querySelector('[name=interest]');
+  if(interest)interest.value={collaboration:'Collaboration',music:'Music',website:'Website'}[about]||'';
   button.disabled=false;
   form.addEventListener('submit',async e=>{
     e.preventDefault();
