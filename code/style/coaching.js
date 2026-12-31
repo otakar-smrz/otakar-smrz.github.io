@@ -3,7 +3,7 @@
 const root=document.documentElement;
 const choose=l=>{
   root.dataset.lang=root.lang=l;
-  const r=document.querySelector(`[name=language][value=${l==='cs'?'Czech':'English'}]`);if(r)r.checked=true;
+  const r=document.querySelector('[name=language]');if(r)r.value=l==='cs'?'Czech':'English';
 };
 const named=()=>/^#(en|cs)$/.test(location.hash)&&location.hash.slice(1);
 const first=named()||(/^(cs|sk)/i.test(navigator.language)?'cs':'en');

@@ -113,7 +113,7 @@ details p{margin-top:.5em}
 .form .button{justify-self:start;border:0;font:inherit;font-weight:700;cursor:pointer}
 .form .button:disabled{opacity:.6;cursor:default}
 .form .button:focus-visible{outline:3px solid #ffa500;outline-offset:4px}
-.form p,.verse .form p{margin:0;max-width:none;font-size:17px;line-height:1.5}
+.form p,.verse .form p{margin:0;max-width:none;font-size:inherit;line-height:1.55}
 .form .failed{padding:14px 22px;border-radius:20px;background:var(--lilac);color:var(--ink);font-weight:700}
 .done{font-size:clamp(23px,2.6vw,32px);font-weight:700;outline:none}
 .else{margin-top:28px}
