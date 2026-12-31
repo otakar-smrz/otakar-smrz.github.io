@@ -15,6 +15,8 @@ Read `content/knowledge/design.md` first, above all the list of what was rejecte
 - `fir`, `trunk`, `leaves`, `rock`, `birch`, `cyp`, `maple`, `arch`: ready motifs. Some are declared inside the scene that first uses them.
 - `start(canvas, seed)` and `small(id, seed)` begin a scene. Each has its own seed, so a change to one leaves the others as they were.
 
+The stars of `desert` and `desert-orion` are real: `code/studio/sky.cjs` calculates them into `skies.js`. The land below is the same in both.
+
 Steps:
 
 1. Change the scene, or add one with a new canvas and list it in `scenes` in `code/studio/paint.cjs`.

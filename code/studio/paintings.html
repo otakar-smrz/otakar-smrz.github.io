@@ -1,4 +1,4 @@
-<canvas id=c width=2400 height=1200></canvas><canvas id=d width=2400 height=900></canvas><script>{
+<canvas id=c width=2400 height=1200></canvas><canvas id=d width=2400 height=900></canvas><script src="skies.js"></script><script>{
 let g,W,H,s;const R=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296},r=(a,b)=>a+(b-a)*R(),pick=a=>a[R()*a.length|0];
 const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
 const start=(el,seed)=>{g=el.getContext('2d');W=el.width;H=el.height;s=seed};
@@ -77,10 +77,12 @@ const el=(x,y,a,b,c)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,a,b,0,0,7);g.fi
 // Arabic: a summer night in the desert, stars over dunes and far rocks
 small('ar',23);g.fillStyle='#2e0a52';g.fillRect(0,0,W,H);
 for(let i=0;i<150;i++){const y=r(-20,470),v=y/450;st(r(-20,W+20),y,r(180,380),-.1+r(-.12,.12),r(36,70),pick(v<.3?['#2e0a52','#260746','#3a0c68']:v<.6?['#3a0c68','#4b0082','#47127a']:v<.82?['#5b2a8c','#6d3d9c','#7440a3']:['#8f5a9c','#a9688f','#c98a86']),.85,8)}
-// milky way, then stars
-for(let i=0;i<70;i++){const u=R(),o=r(-1,1);st(250+u*640+o*46,400-u*430+o*52,r(60,150),-.6+r(-.15,.15),r(14,34),pick(['#7440a3','#8f6bb8','#5b2a8c','#a98acb']),.34*(1-Math.abs(o)*.6),8)}
-for(let i=0;i<230;i++){const band=i<110,u=R(),x=band?250+u*640+r(-70,70):r(0,W),y=band?400-u*430+r(-70,70):r(0,390),z=R()**3*3.4+1.1;g.globalAlpha=r(.65,1)*(y>330?.6:1);el(x,y,z,z,pick(['#fffaf0','#ffe7c2','#fffaf0','#e6daf0','#ffd27a']));g.globalAlpha=1}
-for(const [x,y,z] of [[118,92,17],[300,190,12],[452,66,14],[640,232,11],[838,120,18],[208,300,9],[905,268,10]]){for(const a of [0,1.57])st(x,y,z*2.1,a+.12,3.6,'#ffe7c2',.95,3);el(x,y,z*.27,z*.27,'#fffaf0')}
+// the real sky from skies.js: Milky Way, brushed lines of the figures, then stars. #desert-orion paints the other one
+const orion=location.hash=='#desert-orion',sky=SKIES[orion?'desert-orion':'desert'],MW=sky.milkyway;
+for(let i=0;i<110;i++){const u=R()*(MW.length-1.001),k=u|0,[a,b]=[MW[k],MW[k+1]],t=u-k,o=r(-1,1),A=Math.atan2(b[1]-a[1],b[0]-a[0]);st(a[0]+(b[0]-a[0])*t-Math.sin(A)*o*62,a[1]+(b[1]-a[1])*t+Math.cos(A)*o*62,r(60,150),A+r(-.15,.15),r(14,34),pick(['#7440a3','#8f6bb8','#5b2a8c','#a98acb']),(orion?.24:.34)*(1-Math.abs(o)*.6),8)}
+for(const [a,b,c,d] of sky.lines){const l=Math.hypot(c-a,d-b),A=Math.atan2(d-b,c-a),n=Math.ceil((l-16)/46);for(let i=0;i<n;i++){const t=(8+(l-16)*(i+.5)/n)/l;st(a+(c-a)*t,b+(d-b)*t,(l-16)/n-3,A,3,'#d9c2ec',.42,3)}}
+for(const [x,y,m,c,on] of sky.stars){const z=Math.max(1,(on?5.6:4.6)-m*(on?.75:.7)),h=['#fffaf0','#ffe7c2','#ffb95a'][c];if(m<1.4){for(const a of [0,1.57])st(x,y,(on?44:30)-m*7,a+.12,4,h,.95,3);el(x,y,5.4,5.4,h)}else{g.globalAlpha=on?1:r(.55,.9)*(y>330?.7:1);el(x,y,z,z,h);g.globalAlpha=1}}
+s=3445667051;// the land stays the same under any sky
 // far rocks, weathered towers
 const N1=['#7440a3','#8f5a9c','#6d3d9c'],N2=['#3a0c68','#47127a','#2e0a52'];
 for(const [x,y,w] of [[70,352,190],[248,392,120],[742,336,210],[905,372,170],[600,404,100]])crag([[x-w*.62,500],[x-w*.5,y+44],[x-w*.36,y+6],[x-w*.12,y+3],[x-w*.06,y+20],[x+w*.05,y-3],[x+w*.3,y+5],[x+w*.42,y+36],[x+w*.6,500]],N1,N2,x-w*.1,1);

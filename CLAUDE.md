@@ -21,6 +21,7 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 | `content/knowledge/coaching.md` | The offer: for whom, how, what it is not |
 | `content/knowledge/voice.md` | How the page speaks, in each language |
 | `content/knowledge/design.md` | The look, the paintings, what was tried and rejected |
+| `content/knowledge/stars.md` | The star names in the desert paintings, their meanings and stories |
 | `content/knowledge/quotes.md` | Otakar's own words, quoted exactly in Markdown quotes. Add telling ones; never private matters, employers, or remarks about other people |
 | `content/knowledge/open.md` | Unanswered questions, and ideas for later |
 | `content/words/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, `forms`, and `site` for links and pictures |
