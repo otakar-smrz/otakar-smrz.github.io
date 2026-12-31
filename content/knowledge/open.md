@@ -9,7 +9,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 - The Czech names of the courses on `/coaching/`: they are described by topic in `content/words/cs.yml`, except "Respektovat a být respektován".
 - Otakar's own Czech for `/coaching/`, dictated, to replace the translated text below the headline.
 - The wording of the forms (`content/words/forms.yml`), in both languages.
-- A short privacy notice, which European rules may require for a form that collects names and emails: who keeps them, why, where and for how long.
+- The privacy text under the forms (`content/words/forms.yml`): is a year after the last contact right for deleting messages? Not legally checked.
 - Does the Czech wording sound right? The questions and the promise were translated from the English post.
 - Corrections to the Arabic. A native speaker should read the Farsi and Korean.
 - The website link on the GitHub profile pointed to an old SourceForge address.

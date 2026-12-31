@@ -22,3 +22,7 @@ page:
   title: "Write to me"
   lead: "An idea to try together, a piece of music, a word you wonder about, or something here that looks weird."
   coaching: "For coaching, there is a form of its own"
+# Opens from a word under both forms. European rules (GDPR) ask for who, what, why, where, how long, and the visitor's rights
+privacy:
+  word: {en: "Privacy", cs: "Soukromí"}
+  text: {en: "I, Otakar Smrž in Prague, keep your name, email and message only to answer you and to agree with you on what comes next. Google stores them for me, and GitHub, which runs this website, may log your IP address. I use no cookies and no tracking. I delete messages at most a year after our last contact, or sooner if you ask. You can also ask what I keep about you, and have it corrected. If something seems wrong, you can turn to the Czech Office for Personal Data Protection.", cs: "Vaše jméno, e-mail a zprávu uchovávám já, Otakar Smrž z Prahy, jen abych vám mohl odpovědět a domluvit se s vámi na dalším. Ukládá je pro mě Google. GitHub, na kterém tyto stránky běží, může zaznamenat vaši IP adresu. Nepoužívám cookies ani vás nesleduji. Zprávy mažu nejpozději rok po našem posledním kontaktu, nebo dříve, když o to požádáte. Můžete se také zeptat, co o vás uchovávám, a nechat to opravit. Kdyby se vám něco nezdálo, můžete se obrátit na Úřad pro ochranu osobních údajů."}

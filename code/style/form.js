@@ -19,3 +19,11 @@ for(const form of document.querySelectorAll('.form')){
     form.hidden=true;done.hidden=false;done.focus();
   });
 }
+// The privacy bubble opens under a mouse too; a tap, Enter or Escape works everywhere
+for(const d of document.querySelectorAll('.privacy')){
+  d.firstElementChild.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')d.open=true});
+  d.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')d.open=false});
+  d.firstElementChild.addEventListener('click',e=>{if(d.matches(':hover')&&matchMedia('(hover:hover)').matches&&e.detail)e.preventDefault()});
+  addEventListener('keydown',e=>{if(e.key==='Escape')d.open=false});
+  addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+}

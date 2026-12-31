@@ -64,5 +64,9 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   const w = await open('/write/?about=music');
   await w.fill('[name=name]', 'Sam'); await w.fill('[name=message]', 'Hello\nthere'); await w.click('.form button'); await w.waitForSelector('.done');
   r = g.last(); assert.deepEqual([r.Interest, r.Message, r.Stage], ["'Music", "'Hello\nthere", 'New']); assert.equal(g.mails.length, 2);
+  // The privacy text opens on hover, and on a tap where there is no mouse
+  const v = await open('/write/'), note = v.locator('.privacy p');
+  assert(!await note.isVisible()); await v.hover('.privacy summary'); assert(await note.isVisible()); await v.mouse.move(0, 0); await note.waitFor({ state: 'hidden' });
+  await v.focus('.privacy summary'); await v.keyboard.press('Enter'); assert(await note.isVisible()); await v.keyboard.press('Escape'); assert(!await note.isVisible());
   await b.close(); console.log('The forms work.');
 })().catch(e => { console.error(e); process.exit(1); });
