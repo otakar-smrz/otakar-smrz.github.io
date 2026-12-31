@@ -32,7 +32,7 @@ list:
     name: "العربية"
     dir: rtl
     painting: desert
-    alt: "Painting of a summer night in the desert, with many stars above dunes and distant rocks"
+    alt: "Painting of a summer night in the desert: the constellations of Altair, Vega and Deneb, joined by thin lines, and the Milky Way above dunes and distant rocks"
     riddle:
       - text: "ما الشيء الذي كلما أعطيت منه زاد؟"
         en: "What grows, the more of it you give away?"
