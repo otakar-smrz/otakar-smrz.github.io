@@ -4,7 +4,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 ## Waiting for Otakar
 
-- The address of the script behind the forms (`form_url` in `content/words/site.yml`), after the steps in `code/studio/inbox.md`. Until then, do not publish the forms.
+- One real test message through each form, once they are on the website: does it arrive in the Sheet and by email?
 - Otakar's coaching profile, an overview of the approach: to be provided later, for this site or as a link to a separate page. [Otakar, 2026-12-30]
 - The Czech names of the courses on `/coaching/`: they are described by topic in `content/words/cs.yml`, except "Respektovat a být respektován".
 - Otakar's own Czech for `/coaching/`, dictated, to replace the translated text below the headline.
