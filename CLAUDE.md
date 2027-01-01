@@ -6,7 +6,7 @@ This repository holds what is known about Otakar Smrž and the coaching offer, a
 
 Everything here, history included, can be read by anyone, even what the website does not show. Never commit:
 
-- Otakar's email, phone, address or full CV
+- Otakar's email, phone, address, where Otakar lives, or full CV
 - anything about clients or people who get in touch, even without names
 - unpublished matters about employers, family or money
 
@@ -46,7 +46,7 @@ The skills `update-site` and `paint` give the details.
 
 - `/` says modestly who Otakar is and leads to the other pages. `/coaching/` is about the visitor. `/tongues/` has the riddles in Czech, Arabic, Korean and Farsi. `/music/` gives the visitor a question to listen with. Career and projects belong on `/career/`. `/write/` is the form for everything but coaching, whose form is on `/coaching/`.
 - No grand statements or slogans.
-- Never invent testimonials, qualifications, results, prices or promises. Otakar is in training as a coach, and the page says so.
+- Never invent testimonials, qualifications, results, prices, promises or commitments in Otakar's name. Otakar is in training as a coach, and the page says so.
 - Coaching is in English and Czech only. The Arabic, Korean and Farsi texts are greetings and must say this.
 - On `/coaching/`, visitors see one language at a time. Facts and promises are the same in English and Czech; questions, examples and tone may differ.
 - Use no tracking, cookies, or fonts and scripts from other sites.

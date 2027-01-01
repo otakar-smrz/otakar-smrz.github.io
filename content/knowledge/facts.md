@@ -4,7 +4,7 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 
 ## Now
 
-- Otakar Smrž, Ph.D., lives in Prague. [GitHub profile, 2026-12]
+- Otakar Smrž, Ph.D. [GitHub profile, 2026-12]
 - Offers personal, career and executive coaching, while completing the requirements of an accredited coach training at QED GROUP: https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani [Otakar, 2026-12-30]
 - Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]

@@ -124,8 +124,3 @@ details p{margin-top:.5em}
 .both h2{margin-top:1.4em}
 .courses{list-style:none;margin:0 0 1.2em;padding:0;display:grid;gap:14px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));font-size:17px;line-height:1.45}
 .courses li{padding-left:16px;border-left:3px solid #ffa500}
-/* A word under the form that opens a bubble above it */
-.privacy{position:relative;margin-top:-10px}
-.privacy summary{list-style:none;padding:4px 0;color:inherit;font-weight:600;text-decoration:underline dotted;text-decoration-color:#ffa500;text-decoration-thickness:3px;text-underline-offset:.25em}
-.privacy summary::-webkit-details-marker{display:none}
-.form .privacy p{position:absolute;bottom:100%;left:0;z-index:3;width:min(520px,100%);padding:18px 24px;border-radius:26px 26px 26px 6px;background:#fff1dc;color:#35184f;font-size:17px;line-height:1.5;box-shadow:0 0 0 1px #cdb6e2}

@@ -9,12 +9,6 @@
   <button class="button" disabled>{% include say.html t=f.send %}</button>
   <p class="failed" role="alert" hidden>{% include say.html t=f.failed between="<br>" %}</p>
   <p>{% include say.html t=f.private between="<br>" %}</p>
-{% assign v = site.data.forms.privacy %}  <details class="privacy">
-{% if include.form == "coaching" %}    <summary>{% include say.html t=v.word %}</summary>
-    <p>{% include say.html t=v.text between="<br>" %}</p>
-{% else %}    <summary>{{ v.word.en }}</summary>
-    <p>{{ v.text.en }}</p>
-{% endif %}  </details>
 </form>
 <p class="done" tabindex="-1" hidden>{% include say.html t=f.done between="<br>" %}</p>
 <p class="else"><a href="{{ site.data.site.contact_url }}">{% include say.html t=f.other %}</a></p>
