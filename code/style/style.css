@@ -58,7 +58,7 @@ article.verse h2{margin-top:1em}
 .lines{display:block}
 /* The logo in full scale on the first page */
 .welcome .mark img{width:min(86vw,520px);height:auto;margin:0 auto 20px}
-@media(min-width:900px){.welcome{display:grid;grid-template-columns:1fr 38vw;align-items:center}.welcome nav{grid-column:1/-1}.welcome .verse{padding-right:0}.welcome h1{font-size:clamp(46px,7.4vw,124px)}.welcome .mark img{width:100%;max-width:640px;margin:0}}
+@media(min-width:900px){.welcome{display:grid;grid-template-columns:1fr 38vw}.welcome nav{grid-column:1/-1}.welcome .verse{padding-right:0}.welcome .mark{align-self:center}.welcome .mark img{width:100%;max-width:640px;margin:0}}
 .lines img{display:block;width:100%;height:clamp(190px,24vw,430px);object-fit:cover;object-position:38% 50%}
 .hills img{height:clamp(250px,31vw,600px);margin-top:-2vw;object-position:62% 50%}
 .open img{height:clamp(130px,16vw,280px)}

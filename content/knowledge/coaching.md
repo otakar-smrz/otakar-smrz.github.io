@@ -4,7 +4,7 @@ In Otakar's own published words where possible. [LinkedIn post and services page
 
 ## For whom
 
-People with a personal or professional challenge. Personal, career and executive coaching. The page offers it and does not look for clients for the training. [Otakar, 2026-12-30] Otakar does not need to know their field or their story.
+People with a personal or professional challenge. Personal, career, and executive coaching. The page offers it and does not look for clients for the training. [Otakar, 2026-12-30] Otakar does not need to know their field or their story.
 
 ## The questions people carry
 
@@ -16,13 +16,13 @@ They all stand in the list on the page. The first was the headline until Otakar 
 
 - Otakar listens and asks thoughtfully, in confidence and without judgment. Confidence applies to every client, whatever the training includes. [Otakar, 2026-12-30]
 - Clients find their own way and make their own decisions.
-- A coach is not a trainer, an adviser or a mentor. The coach listens and looks for the way forward together with the client.
+- A coach is not a trainer, an adviser, or a mentor. The coach listens and looks for the way forward together with the client.
 
 ## Practical
 
 - In English or Czech, in Prague or online. Prague is the professional meeting place. [Otakar, 2027-01-01]
-- Contact is through `/contact/`, or LinkedIn. The coaching page invites there twice, with Coaching switched on: by a question as a heading above the part about Otakar, and by "Let's talk" / "Promluvme si" at the end. The form asks for name, email and a message, all of them needed. [Otakar, 2027-01-01]
-- Price, length and number of sessions: not decided for the page. See `open.md`.
+- Contact is through `/contact/`, or LinkedIn. The coaching page invites there twice, with Coaching switched on: by a question as a heading above the part about Otakar, and by "Let's talk" / "Promluvme si" at the end. The form asks for name, email, and a message, all of them needed. [Otakar, 2027-01-01]
+- Price, length, and number of sessions: not decided for the page. See `open.md`.
 
 ## Enquiries and clients
 

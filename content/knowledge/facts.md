@@ -5,7 +5,7 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 ## Now
 
 - Otakar Smrž, Ph.D. [GitHub profile, 2026-12]
-- Offers personal, career and executive coaching, while completing the requirements of an accredited coach training at QED GROUP: https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani [Otakar, 2026-12-30]
+- Offers personal, career, and executive coaching, while completing the requirements of an accredited coach training at QED GROUP: https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani [Otakar, 2026-12-30]
 - Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
 - Affiliated with Džám-e Džam Language Institute, dzamedzam.eu. [GitHub and Google Scholar profiles, 2026-12]
@@ -15,10 +15,10 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 Given by Otakar for the coaching page. [Otakar, 2026-12-30]
 
 - Has led multicultural and multidisciplinary teams, and worked in academia and business; has led negotiations. [Otakar, 2027-01-01]
-- Since 2013 (the year is not for the page [Otakar, 2027-01-01]): has built teams from zero to more than ten people, interviewed many for hard and soft skills, grown leaders, led difficult conversations with mutual respect, set team visions and met product roadmaps. Worked in the USA and Qatar.
-- The course at QED GROUP is accredited by EMCC and the Czech Ministry of Education (MŠMT), and prepares for the second level of coach accreditation; from 2026. Its guarantor is Radvan Bahbouh. [Course page, seen 2026-12-30] Twelve people, on the page "a dozen peer coaches" and "desítka", without a number; five trainers who are coaches, one of them not named on the course page [Otakar, 2026-12-30]; mutual coaching, group consultations over cases, supervision, self-reflection, a case study and a personal profile as a coach. It has 104 hours, which matters less than the rest and is not on the page. Otakar wants to apply the skills in enterprise leadership and business development too.
+- Since 2013 (the year is not for the page [Otakar, 2027-01-01]): has built teams from zero to more than ten people, interviewed many for hard and soft skills, grown leaders, led difficult conversations with mutual respect, set team visions, and met product roadmaps. Worked in the USA and Qatar.
+- The course at QED GROUP is accredited by EMCC and the Czech Ministry of Education (MŠMT), and prepares for the second level of coach accreditation; from 2026. Its guarantor is Radvan Bahbouh. [Course page, seen 2026-12-30] Twelve people, on the page "a dozen peer coaches" and "desítka", without a number; five trainers who are coaches, one of them not named on the course page [Otakar, 2026-12-30]; mutual coaching, group consultations over cases, supervision, self-reflection, a case study, and a personal profile as a coach. It has 104 hours, which matters less than the rest and is not on the page. Otakar wants to apply the skills in enterprise leadership and business development too.
 - Courses: Michael Chytrý, Situational Leadership & Motivation (2013); Pavel Kopřiva and Tatjana Kopřivová, Respecting and Being Respected (2017); Jeanne Trojan, Executive Presence & Presentation (2018); Jiří Kula, Collaborating in Multicultural Environments (2019); Martin Jára and Michal Vybíral, Men's Balance (2022); Ladislav Chvátal and Martin Galbavý, Men's Journey for Fathers and Sons (2023).
-- Books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté and others.
+- Books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté, and others.
 
 ## Languages
 
@@ -45,7 +45,7 @@ Given by Otakar for the coaching page. [Otakar, 2026-12-30]
 
 The timeline stays on LinkedIn. `/career/` tells stories of collaborations instead; those are what Otakar values most, together with future engagements. [Otakar, 2026-12-28] No employer names on the site or in this repository. The full CV was given for reference only and must not be published.
 
-Today: agentic AI, knowledge graphs, coaching and music. Languages are part of the interests and projects; Arabic was long ago, so it is not highlighted up front. [Otakar, 2026-12-28]
+Today: agentic AI, knowledge graphs, coaching, and music. Languages are part of the interests and projects; Arabic was long ago, so it is not highlighted up front. [Otakar, 2026-12-28]
 
 ## Music
 
@@ -59,4 +59,4 @@ For Boléro, Otakar uses the full score IMSLP878040, listed there under Brandon 
 
 Boléro, known since childhood: Otakar imagined an oriental caravan coming and entering a medieval fortress or city through the walled gates, maybe because of the 1982 television series Marco Polo. The final trombone fanfares sounded like elephants. On music in general: "I start noticing more as I try to play, or listen repeatedly and closely." No picture of this fantasy on the page. [Otakar, 2026-12-30]
 
-The true story of Boléro: clockwork, machines and lullabies, from the origins of Ravel's parents. His father was an engineer, his mother Basque. Elephants and the Pyrenees might point to Hannibal. [Otakar, after Classics Explained, 2026-12-30]
+The true story of Boléro: clockwork, machines, and lullabies, from the origins of Ravel's parents. His father was an engineer, his mother Basque. Elephants and the Pyrenees might point to Hannibal. [Otakar, after Classics Explained, 2026-12-30]

@@ -1,12 +1,13 @@
 # The first page. Between the painted lines there is one short piece of the story each.
-hello: "Hello, I'm Otakar"
+hello: "Hello, I'm"
+first_name: "Otakar"
 # The golden dot after the surname opens into ", Ph.D." when tapped, and closes again
 surname: "Smrž"
 degree: "Ph.D."
-intro: "My days are made of—time permitting—AI agents, knowledge graphs, coaching and music. What I value most is exploring things with other people."
+intro: "My days are made of—time permitting—AI agents, knowledge graphs, coaching, and music. What I value most is exploring things with other people."
 parts:
   - title: "Making things together"
-    text: "I lead teams, and I still like to build. We start with the problem somebody really has, try ideas early and grow the good ones into products."
+    text: "I lead teams, and I still like to build. We start with the problem somebody really has, try ideas early, and grow the good ones into products."
     link: {text: "Stories of working together", url: "/career/"}
   - lines: {name: graph, height: 540}
     title: "Connecting what we know"
@@ -18,14 +19,14 @@ parts:
     link: {text: "Coaching, in English or Czech", url: "/coaching/"}
   - lines: {name: letters, height: 460}
     title: "Languages, for the joy of it"
-    text: "What disappears when you call its name? I like to learn how languages work and play. This riddle is in Korean, and there is one in Czech, Arabic and Farsi too."
+    text: "What disappears when you call its name? I like to learn how languages work and play. This riddle is in Korean, and there is one in Czech, Arabic, and Farsi too."
     link: {text: "Four tongues, four riddles", url: "/tongues/"}
   - lines: {name: buttons, height: 460}
     title: "Listening closely"
-    text: "How many chords does a song need? I play the button accordion and the piano. As I try to play a piece or listen to it closely again and again, I start noticing more: a door bell, a thunder or the roar of elephants."
+    text: "How many chords does a song need? I play the button accordion and the piano. As I try to play a piece or listen to it closely again and again, I start noticing more: a door bell, a thunder, or the roar of elephants."
     link: {text: "Music, with a question for each piece", url: "/music/"}
 invite: "What are you exploring?"
-invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
+invite_text: "If you have a challenge, an idea, or just a question, I would like to hear about it."
 invite_button: "Write to me"
 # At the bottom: how the site is made, as in README.md, and the licences, as in LICENSE.md
 made_title: "How this website is made"

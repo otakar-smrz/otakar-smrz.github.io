@@ -5,7 +5,7 @@ hint: "Hover over a sentence or tap it to read it in English."
 # After the riddles: how they lead to the other pages
 after:
   - title: "Four answers in one conversation"
-    text: "An echo, knowledge that grows when you share it, silence and your name. In coaching, you can meet all four."
+    text: "An echo, knowledge that grows when you share it, silence, and your name. In coaching, you can meet all four."
     link: {text: "About the coaching", url: "/coaching/"}
   - title: "A word found in a song"
     text: "In a Czech song I play, the frowning sky is a <i lang='cs'>zlopověstné</i> sign. I took the word for an invention until I found it in a dictionary."
@@ -15,7 +15,7 @@ list:
     name: "Česky"
     dir: ltr
     painting: ruin
-    alt: "Painting of a snowy hillside in winter, with a castle ruin on two rocks, firs and a rowan with orange berries"
+    alt: "Painting of a snowy hillside in winter, with a castle ruin on two rocks, firs, and a rowan with orange berries"
     riddle:
       - text: "Kdo umí všechny jazyky, ale nikdy nepromluví první?"
         en: "Who knows every language but never speaks first?"
@@ -32,7 +32,7 @@ list:
     name: "العربية"
     dir: rtl
     painting: desert
-    alt: "Painting of a summer night in the desert: the constellations of Altair, Vega and Deneb, joined by thin lines, and the Milky Way above dunes and distant rocks"
+    alt: "Painting of a summer night in the desert: the constellations of Altair, Vega, and Deneb, joined by thin lines, and the Milky Way above dunes and distant rocks"
     riddle:
       - text: "ما الشيء الذي كلما أعطيت منه زاد؟"
         en: "What grows the more of it you give away?"
@@ -70,7 +70,7 @@ list:
     name: "فارسی"
     dir: rtl
     painting: garden
-    alt: "Painting of a Persian garden in spring, with almond blossom, tulips, cypresses, a water channel and a snowy mountain"
+    alt: "Painting of a Persian garden in spring, with almond blossom, tulips, cypresses, a water channel, and a snowy mountain"
     riddle:
       - text: "آن چیست که مال شماست، ولی دیگران بیشتر از آن استفاده می‌کنند؟"
         en: "What is it that belongs to you, but others use it more?"

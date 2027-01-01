@@ -6,7 +6,7 @@ This repository is the source code of my website, https://otakar-smrz.github.io.
 
 ## How it is made
 
-I talk with Claude Code, it proposes texts, pictures and code, and I correct, choose and approve. What I said is quoted word for word in [In Otakar's own words](content/knowledge/quotes.md), so you can compare it with the result. For example:
+I talk with Claude Code, it proposes texts, pictures, and code, and I correct, choose, and approve. What I said is quoted word for word in [In Otakar's own words](content/knowledge/quotes.md), so you can compare it with the result. For example:
 
 > Even the making of the site is part of my presentation as to how I work technically and approach open collaborations.
 
@@ -15,7 +15,7 @@ I talk with Claude Code, it proposes texts, pictures and code, and I correct, ch
 **`content/`**: concepts and images
 - `words/`: the texts of the website
 - `images/`: the paintings and the drawn lines
-- `knowledge/`: the facts, the coaching offer, the voice, the design, my own words and the open questions
+- `knowledge/`: the facts, the coaching offer, the voice, the design, my own words, and the open questions
 
 **`code/`**: how it is put together
 - `pages/`, `layouts/`, `includes/`, `style/`: the pages and their look

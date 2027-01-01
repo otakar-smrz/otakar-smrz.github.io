@@ -18,7 +18,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 ## Ideas
 
-- The stars as an interesting topic on the website, anytime later; how to present it is open. [Otakar, 2027-01-01] Material is in `stars.md`. Ideas: tap a star to read its Arabic name, meaning and story; follow one night in the desert: the triangle rises at dusk, and before dawn it sets while Orion rises; follow the Milky Way as one arch. It fits the Arabic riddle, whose answer is knowledge that grows when you give it away. `code/studio/skies.js` has the place of each named star.
+- The stars as an interesting topic on the website, anytime later; how to present it is open. [Otakar, 2027-01-01] Material is in `stars.md`. Ideas: tap a star to read its Arabic name, meaning, and story; follow one night in the desert: the triangle rises at dusk, and before dawn it sets while Orion rises; follow the Milky Way as one arch. It fits the Arabic riddle, whose answer is knowledge that grows when you give it away. `code/studio/skies.js` has the place of each named star.
 
 - An own domain name.
 - Further pages, each with its own scenery: a mountain stream, a misty meadow, a winter forest.
