@@ -8,7 +8,7 @@ Otakar's sign, `content/images/sign.png` and `sign-dark.png`, is for other uses,
 
 Tried for the menu before: a single orange note ("a bit large"), the note on one line, and pieces of `crescendo`, `buttons` and `open`. The full name is in the greeting on `/`. [Otakar, 2027-01-01]
 
-In that greeting, the dot after "Otakar Smrž" is golden. Whoever notices and taps it sees ", Ph.D." with a golden comma, and another tap brings the dot back. "How this website is made" has the same letters as the rest, since "it is part of the interesting content"; only the licences are smaller. [Otakar, 2027-01-01]
+In that greeting, the dot after "Otakar Smrž" is golden. Whoever notices and taps it sees ", Ph.D." with a golden comma, and another tap brings the dot back. "How this website is made" has the same letters as the rest, since "it is part of the interesting content". So have the licences, which close the page like a tagline. [Otakar, 2027-01-01]
 
 The chosen language holds on every page that has two, and for the next visit. The browser alone remembers it, without a cookie. The topics on `/contact/` stay in one row on every screen. [Otakar, 2027-01-01]
 

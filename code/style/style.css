@@ -91,9 +91,6 @@ summary:focus-visible{outline:3px solid var(--link);outline-offset:4px;border-ra
 details p{margin-top:.5em}
 .more-links{list-style:none;margin:.2em 0 0;padding:0;display:grid;gap:.45em;line-height:1.4}
 .more-links a{font-weight:700;text-decoration-thickness:2px;text-decoration-color:#ffa500}
-/* Plain information at the end of the first page */
-.verse.made .rights{font-size:17px;line-height:1.55;max-width:44em}
-.made .rights a{text-decoration-thickness:2px}
 /* The golden dot after the name, which hides the degree */
 .name{white-space:nowrap}
 .dot{all:unset;cursor:pointer;color:#ffa500;padding:.1em .35em;margin:-.1em -.35em}
