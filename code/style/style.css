@@ -48,10 +48,10 @@ nav a:hover{text-decoration:underline}
 @media(max-width:600px){nav{font-size:16px}nav div{gap:0 15px}}
 @media(max-width:600px){.more article{grid-template-columns:1fr}}
 .menu{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 22px}
-/* Home is a small piece of the drawing of handwriting on a stave */
+/* Home is Otakar's sign, handwriting on a stave */
 .menu .who{align-self:center;padding:2px 8px;margin:0 -4px 0 -8px}
 .menu a{flex:none}
-.menu .home img{width:40px;height:42px;margin:0}
+.menu .home img{width:42px;height:42px;margin:0}
 .menu [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ffa500}
 /* The sheet: text between painted lines */
 .open nav{color:var(--ink)}
@@ -141,5 +141,5 @@ details p{margin-top:.5em}
 .go{font-weight:700}
 .go a{text-decoration-thickness:3px;text-decoration-color:#ffa500}
 .end h2{margin-bottom:.8em}
-@media(max-width:600px){nav{font-size:clamp(13px,4vw,16px)}.menu{gap:0 2.4vw;flex-wrap:nowrap}nav{padding-inline:max(4.5vw,12px)}.menu .home img{width:31px;height:32px}}
-@media(max-width:350px){.menu .home img{width:27px;height:28px}.menu{gap:0 1.8vw}}
+@media(max-width:600px){nav{font-size:clamp(13px,4vw,16px)}.menu{gap:0 2.4vw;flex-wrap:nowrap}nav{padding-inline:max(4.5vw,12px)}.menu .home img{width:32px;height:32px}}
+@media(max-width:350px){.menu .home img{width:28px;height:28px}.menu{gap:0 1.8vw}}

@@ -53,5 +53,11 @@ const scenes={
  open:[380,83,()=>{const end=[1500,1780,1640,1930,1420];for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(end[i]+60);return[x,110+i*42+Math.sin(x/420+1)*22-smooth(1000,2000,x)*(3-i)*16]}),18,ink());note(2090,170,34)}]};
 // a short stave, on which the portrait is stamped (code/studio/stamp.py joins them)
 scenes.stave=[1000,97,()=>{for(let i=0;i<5;i++){const a=r(0,60),b=[1330,1420,1370,1290,1400][i];brush(run(t=>{const x=a+t*(b-a);return[x,470+i*78+Math.sin(x/260+.4)*26-(x/1400)*70]},800),17,ink())}},1440];
-window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
+// Otakar's sign: handwriting on a stave in a square of 300 units, with two notes as its dots. Small for the menu, large for other uses
+const sign=px=>[px,9,()=>{g.scale(px/300,px/300);
+  for(let i=0;i<5;i++){const a=r(8,24),b=r(276,293);brush(run(t=>{const x=a+t*(b-a);return[x,116+i*37-(x-150)*.06+Math.sin(x/70+.5)*3]},500),10,soft())}
+  brush(run(t=>{const u=-.44+t*2.06,c=Math.cos(u*TAU),f=smooth(.15,.85,u),h=150-66*f,up=c>0?c*h:c*40;return[98+u*100-Math.sin(u*TAU)*54*(.72+.28*h/150)+up*.2,214-u*6-up]},1000),20,ink());
+  note(120,32,16);note(170,28,16)},px];
+scenes.home=sign(160);scenes.sign=sign(1200);
+window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return name==='sign'?c.toDataURL('image/png'):c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
 </script>
