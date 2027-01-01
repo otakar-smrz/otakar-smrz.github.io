@@ -20,7 +20,7 @@ groups:
         more:
           - {text: "The true story: classical music meets the machine, by Classics Explained", url: "https://www.youtube.com/watch?v=1tSvt8vPihc"}
           - {text: "The score I use, on IMSLP: open Brandon Amaro, 2023", url: "https://imslp.org/wiki/Bol%C3%A9ro,_M.81_(Ravel,_Maurice)"}
-          - {text: "Leonard Bernstein: What Is Orchestration?, a Young People's Concert", url: "https://www.youtube.com/watch?v=tV1gbZhz10w"}
+          - {text: "Leonard Bernstein and Boléro, from the Young People's Concert What Is Orchestration?", url: "https://youtu.be/MhcqyiUwwY0?t=2612"}
           - {text: "The script of that concert, with Boléro", url: "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/what-is-orchestration"}
       - id: eleanor-rigby
         title: "Eleanor Rigby"
