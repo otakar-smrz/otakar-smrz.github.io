@@ -26,9 +26,10 @@ groups:
         title: "Eleanor Rigby"
         by: "The Beatles, strings by George Martin"
         question: "How many chords does a song need?"
-        answer: "Here, two: E minor and C. The movement comes from the voices and from a string octet, and the Beatles themselves only sing. Two old modes give the song its colour: it opens in C Lydian, which is C major with an F sharp, and the verse turns to E Dorian, which is E minor with a C sharp."
+        answer: "Here, two: E minor and C. The movement comes from the voices and from a string octet, and the Beatles themselves only sing. Two old modes give the song its colour: it opens in <a href='https://apps.musedlab.org/aqwertyon/theory/C-4-lydian'>C Lydian</a>, which is C major with an F sharp, and the verse turns to <a href='https://apps.musedlab.org/aqwertyon/theory/E-4-dorian'>E Dorian</a>, which is E minor with a C sharp."
         listen: {text: "A careful transcription of the string octet, to read along", url: "https://www.youtube.com/watch?v=FcIkVMWPJuU"}
         more:
+          - {text: "The chords and the melody, on Hooktheory", url: "https://www.hooktheory.com/theorytab/view/the-beatles/eleanor-rigby"}
           - {text: "Ethan Hein about Eleanor Rigby", url: "https://www.ethanhein.com/wp/2020/eleanor-rigby/"}
           - {text: "David Bennett: How The Beatles use Modes", url: "https://www.youtube.com/watch?v=zY6mtCK9OF4"}
       - id: balada
