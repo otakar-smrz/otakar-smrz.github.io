@@ -4,17 +4,19 @@
 const fs = require('fs'), path = require('path'), dir = process.argv[2];
 const read = f => JSON.parse(fs.readFileSync(path.join(dir, f))).features, S = read('stars.6.json'), L = read('constellations.lines.json');
 const q = Math.PI / 180, sin = x => Math.sin(x * q), cos = x => Math.cos(x * q);
-const lat = 24, alt0 = 22, k = 10.2, horizon = 522, y0 = horizon - 2 * k * Math.tan(alt0 * q / 2) / q; // latitude, middle of the view in degrees, pixels per degree, height of the horizon in the picture
+const lat = 24, horizon = 522; // latitude, height of the horizon in the picture
 const triangle = { figures: ['Cyg', 'Lyr', 'Aql'], names: { Vega: 91262, Sheliak: 92420, Sulafat: 93194, Deneb: 102098, Sadr: 100453, Altair: 97649, Tarazed: 97278, Alshain: 98036 } };
 const orion = { figures: ['Ori', 'Tau'], names: { Betelgeuse: 27989, Rigel: 24436, Bellatrix: 25336, Saiph: 27366, Alnitak: 26727, Alnilam: 26311, Mintaka: 25930, Aldebaran: 21421, Alcyone: 17702 } };
-// lst: sidereal time in hours; az: direction of view, 90 is east; cx: where that direction is in the picture
+// One real night, 2 to 3 August 2026: the triangle rises at dusk; before dawn it sets while Orion rises.
+// lst: sidereal time in hours; az: direction of view, 90 is east; cx: where that direction is in the picture; alt0: middle of the view in degrees; k: pixels per degree
 const views = {
-  desert: { lst: .8, az: 292, cx: 470, ...triangle }, // facing west, late August, about 2:40
-  'desert-east': { lst: 15.1, az: 66, cx: 470, ...triangle }, // facing east, midsummer, about 21:10
-  'desert-orion': { lst: .6, az: 92, cx: 470, ...orion }, // facing east, late August, about 2:30
+  'desert-east': { lst: 16.35, az: 76, cx: 480, alt0: 30, k: 7.9, ...triangle }, // facing east, about 19:40
+  desert: { lst: .5, az: 289, cx: 480, alt0: 22, k: 10.2, ...triangle }, // facing west, about 3:45
+  'desert-orion': { lst: .5, az: 92, cx: 470, alt0: 22, k: 10.2, ...orion }, // turned around, the same minute
 };
 const out = {};
 for (const [name, v] of Object.entries(views)) {
+  const { alt0, k } = v, y0 = horizon - 2 * k * Math.tan(alt0 * q / 2) / q;
   const proj = ([ra, de]) => {
     const H = v.lst * 15 - ra, al = Math.asin(sin(de) * sin(lat) + cos(de) * cos(lat) * cos(H)) / q;
     const dz = Math.atan2(-cos(de) * sin(H), sin(de) * cos(lat) - cos(de) * sin(lat) * cos(H)) / q - v.az, c = sin(alt0) * sin(al) + cos(alt0) * cos(al) * cos(dz), z = k * 2 / (1 + c) / q;

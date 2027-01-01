@@ -32,8 +32,8 @@ Coarse, impressionistic brush strokes; few, large, slightly untidy shapes; leave
 |---|---|---|
 | `forest` | Wild mixed forest by a lake: firs, birches, an oak, angular rocks | "The top painting is great!" Do not change without being asked |
 | `desert` | Arabic, **summer**: a starry night over dunes, with rocks in the distance. "The desert is great." The sky is real: Altair, Vega and Deneb with their constellations, see `stars.md` [Otakar, 2026-12-31]. Repainted with lower land, because there was "a bit too little sky left for the Swan or the Taurus" [Otakar, 2027-01-01]. The tower houses of Sanaa and a courtyard with an olive tree came before it | Published |
-| `desert-east` | Facing east on a midsummer evening: the Summer Triangle rises over another land, with a table mountain and one lone rock | Proposed 2027-01-01, not on the page |
-| `desert-orion` | The same land facing east, late in August: Orion and the whole of Taurus | Proposed 2027-01-01, not on the page |
+| `desert-east` | The same night at dusk, facing east: the Summer Triangle rises over another land, with a table mountain and one lone rock | Kept for later, not on the page [2027-01-01] |
+| `desert-orion` | The eastern land before dawn: Orion and the whole of Taurus have risen | Kept for later, not on the page [2027-01-01] |
 | `temple` | Korean, **autumn**: a small temple below a granite wall on a wooded ridge, shaped after photos of Ulsanbawi in Seoraksan; maple leaves, pine | Published |
 | `garden` | Farsi, **spring**: almond blossom, tulips, cypresses, a water channel, a snowy mountain | Published. A poet's shrine and Damavand, "fine" [Otakar, 2026-12-28] |
 | `ruin` | Czech, **winter**: a castle ruin on two rocks, after Trosky, with firs and a rowan with orange berries. A cottage and a chapel were tried first and left out | Published |
