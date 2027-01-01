@@ -2,7 +2,7 @@
 
 ## Pages
 
-Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29]
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29] Otakar's full name in the menu "eats up space" [Otakar, 2027-01-01], so an orange note, like those in the drawings, leads home, and the name is in the greeting on `/`. (Proposed, to be confirmed.)
 
 - `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28] It leads to every other page "in an interesting manner": coaching, tongues and music each with a question from that page. At the bottom it says how the site is made and under which licences, "for complete transparency as well as inspiration". `README.md` says the same about the making, and only refers to `LICENSE.md`. [Otakar, 2026-12-30]
 - `/coaching/`: coaching, for possible clients. One language at a time, and the title begins with a pill, which is the switch: "**Coaching** nebo koučování?", or "**Koučování** or coaching?" after a tap, each time inviting in the other language, in lower case. The pill is lilac, with the chosen word in orange. "The pill is the name for the thing I wanted!" The definition follows as the second part of the same title, as large as on the other pages: the pill "is just an interactive part of the title". Then the content in that language: the question bubbles first, without a heading, then a paragraph that opens with "These are the questions", the training after it, and leadership, courses and books last. Tried before: two buttons, a separate English / Česky switch (confusing), and a question above a switch. The device's language comes first, and `#en` and `#cs` are links to each. [Otakar, 2026-12-30] `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
@@ -55,7 +55,7 @@ Inspiration: Sérusier's *The Talisman*, Tom Thomson's *The Jack Pine*, Klimt's 
 
 ## Portrait
 
-`content/images/lines/stamp.webp` is Otakar's photo turned into a coarse, imperfect stamp in indigo ink, printed straight on a stave, without any background. The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `code/studio/stamp.py` makes it. The photo itself is not in this repository.
+`content/images/lines/stamp.webp` is Otakar's photo turned into a coarse, imperfect stamp in indigo ink, printed straight on a stave, without any background. The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `code/studio/stamp.py` makes it. The photo itself is not in this repository. It stands below the form on `/contact/`, "as it is personal", and no longer on `/`. [Otakar, 2027-01-01]
 
 Tried before: drawn avatars, a painted forest around the photo, a toned photo, a circle, an ink blot ("too symmetrical and aura-like") and a wax seal ("too heavy and concrete, while a stamp is imperfectly printed"). [Otakar, 2026-12-28]
 

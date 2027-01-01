@@ -20,13 +20,10 @@ description: "AI agents, knowledge graphs, coaching and music. And exploring thi
 {% if p.link %}  <p><a href="{{ p.link.url }}">{{ p.link.text }}</a></p>
 {% endif %}</section>
 {% endfor %}{% include lines.html name="open" height="380" %}
-<section class="verse invite">
-  {% include lines.html name="stamp" width="1440" height="1000" alt=h.portrait_alt %}
-  <div>
-    <h2>{{ h.invite }}</h2>
-    <p>{{ h.invite_text }}</p>
-    <a class="button" href="/contact/">{{ h.invite_button }}</a>
-  </div>
+<section class="verse">
+  <h2>{{ h.invite }}</h2>
+  <p>{{ h.invite_text }}</p>
+  <a class="button" href="/contact/">{{ h.invite_button }}</a>
 </section>
 </main>
 <footer class="verse made">

@@ -1,5 +1,5 @@
 # The first page. Between the painted lines there is one short piece of the story each.
-hello: "Hello, I'm Otakar."
+hello: "Hello, I'm Otakar Smrž."
 intro: "My days are made of AI agents, knowledge graphs, coaching and music. What I value most is exploring things with other people."
 parts:
   - title: "Making things together"
@@ -24,7 +24,6 @@ parts:
 invite: "What are you exploring?"
 invite_text: "If you have a challenge, an idea or just a question, I would like to hear about it."
 invite_button: "Write to me"
-portrait_alt: "Otakar Smrž, smiling"
 # At the bottom: how the site is made, as in README.md, and the licences, as in LICENSE.md
 made_title: "How this website is made"
 made: "This is my creative website, as well as a modern technology experiment. It is genuinely mine, created with fitting tools like Claude Code and GitHub. The <a href='https://github.com/otakar-smrz/otakar-smrz.github.io'>source code</a> is open, and so is the story of how it was made. If something sounds unauthentic or looks weird, please <a href='/contact/?why=Feedback'>contact me</a>, and I can improve it."

@@ -21,3 +21,4 @@ private: {en: "Thank you for writing! Only I read your message, and I will reply
 done: {en: "Thank you! I will write to you by email.", cs: "Děkuji! Ozvu se vám e-mailem."}
 failed: {en: "Sorry, this did not go through. Your words are still here. Please try again, or write to me on LinkedIn.", cs: "Omlouvám se, odeslání se nepovedlo. Váš text tu zůstal. Zkuste to prosím znovu, nebo mi napište na LinkedIn."}
 other: {en: "Or find me on LinkedIn", cs: "Nebo mě najdete na LinkedIn"}
+portrait_alt: "Otakar Smrž, smiling"

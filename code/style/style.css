@@ -48,7 +48,11 @@ nav a:hover{text-decoration:underline}
 @media(max-width:600px){nav{font-size:16px}nav div{gap:0 15px}}
 @media(max-width:600px){.more article{grid-template-columns:1fr}}
 .menu{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 22px}
-.menu .who{margin-right:6px;font-weight:800}
+/* Home is an orange note, like the notes in the drawings */
+.menu .who{align-self:center;padding:8px;margin:0 -4px 0 -8px}
+.menu a{flex:none}
+.who svg{display:block;width:26px;height:22px;fill:#ffa500}
+@media(prefers-reduced-motion:no-preference){.who svg{transition:transform .2s}.who:hover svg{transform:translateY(-4px)}}
 .menu [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#ffa500}
 /* The sheet: text between painted lines */
 .open nav{color:var(--ink)}
@@ -64,9 +68,7 @@ nav a:hover{text-decoration:underline}
 .open .hills img{height:clamp(250px,31vw,600px)}
 .open .together img{height:clamp(190px,20vw,360px)}
 picture.open img{object-position:88% 50%}
-.invite{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;padding-bottom:72px}
-.invite>div{flex:1 1 320px}
-.invite .stamp{flex:0 0 auto;width:clamp(310px,38vw,520px);margin-left:-28px}
+.stamp{width:clamp(280px,38vw,520px);max-width:100%;margin:32px 0 0 -28px}
 .stamp img{width:100%;height:auto}
 .verse:last-child{padding-bottom:80px}
 .story{padding-block:clamp(22px,2.6vw,36px)}
@@ -85,8 +87,6 @@ summary{cursor:pointer;color:var(--link);font-weight:700;padding:6px 0;width:fit
 summary::marker{color:#ffa500}
 summary:focus-visible{outline:3px solid var(--link);outline-offset:4px;border-radius:8px}
 details p{margin-top:.5em}
-/* On a phone, the name has a line of its own above the four pages */
-@media(max-width:600px){.menu .who{flex:0 0 100%;margin:0}.menu a{padding:5px 0}}
 .aside{max-width:none;margin:0;padding:clamp(28px,4vw,56px) 24px clamp(48px,6vw,84px);text-align:center;font-weight:700}
 .more-links{list-style:none;margin:.2em 0 0;padding:0;display:grid;gap:.45em;line-height:1.4}
 .more-links a{font-weight:700;text-decoration-thickness:2px;text-decoration-color:#ffa500}
@@ -137,4 +137,4 @@ details p{margin-top:.5em}
 .go{font-weight:700}
 .go a{text-decoration-thickness:3px;text-decoration-color:#ffa500}
 .end h2{margin-bottom:.8em}
-@media(max-width:600px){nav{font-size:clamp(14px,4vw,16px)}.menu{gap:0 2.5vw}}
+@media(max-width:600px){nav{font-size:clamp(13px,4vw,16px)}.menu{gap:0 2.4vw;flex-wrap:nowrap}nav{padding-inline:max(4.5vw,12px)}.who svg{width:22px;height:19px}}
