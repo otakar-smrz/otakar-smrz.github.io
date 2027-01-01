@@ -4,11 +4,11 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 ## Waiting for Otakar
 
-- One real test message through each form, once they are on the website: does it arrive in the Sheet and by email?
+- One real test message through the form on the website: does it arrive in the Sheet and by email?
 - Otakar's coaching profile, an overview of the approach: to be provided later, for this site or as a link to a separate page. [Otakar, 2026-12-30]
 - The Czech names of the courses on `/coaching/`: they are described by topic in `content/words/cs.yml`, except "Respektovat a být respektován".
 - Otakar's own Czech for `/coaching/`, dictated, to replace the translated text below the headline.
-- The wording of the forms (`content/words/forms.yml`), in both languages.
+- The wording of the contact page (`content/words/contact.yml`), in both languages.
 - Does the Czech wording sound right? The questions and the promise were translated from the English post.
 - Corrections to the Arabic. A native speaker should read the Farsi and Korean.
 - The website link on the GitHub profile pointed to an old SourceForge address.

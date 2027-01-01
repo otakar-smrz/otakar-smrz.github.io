@@ -7,7 +7,7 @@ About ten minutes, once. A computer is easier; on a phone, use the browser and a
 3. Choose `setup` next to **Run** and press **Run**. Google asks for permission to use your Sheets and to send email as you. Because it is your own script, Google warns that it is not verified: **Advanced > Go to … > Allow**. Your Google Drive now has a new Sheet, "Website inbox", with a tab "Inbox". Do not share it.
 4. **Deploy > New deployment**, type **Web app**. Execute as: **Me**. Who has access: **Anyone**. Press **Deploy**.
 5. Copy the web app address, which ends in `/exec`, into `form_url` in `content/words/site.yml`, or give it to Claude.
-6. Send one message through each form, and check that it arrives in the Sheet and by email.
+6. Send one message through the contact form, and check that it arrives in the Sheet and by email.
 
 After a change in `inbox.gs`, paste it again and use **Deploy > Manage deployments > Edit > New version**, so that the address stays the same.
 

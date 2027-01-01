@@ -1,0 +1,40 @@
+---
+permalink: /contact/
+layout: default
+title: Contact
+share_title: "Write to Otakar Smrž"
+description: "A change you seek, an idea to try together, a piece of music, or a comment on this website."
+---
+{% assign c = site.data.contact %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="open">
+  <nav>{% include menu.html %}</nav>
+  <script src="/code/style/language.js?v={{ site.time | date: '%s' }}"></script>
+  <div class="verse">
+    <h1 class="define" lang="en">{% include pill.html now=c.pill.en or=cs.or other=c.pill.cs to="cs" %} {{ c.title.en }}</h1>
+    <h1 class="define" lang="cs">{% include pill.html now=c.pill.cs or=en.or other=c.pill.en to="en" %} {{ c.title.cs }}</h1>
+    <p class="define" lang="en">{{ c.lead.en }}</p>
+    <p class="define" lang="cs">{{ c.lead.cs }}</p>
+  </div>
+  {% include lines.html name="letters" height="460" %}
+</header>
+<main>
+<section class="verse">
+  <form class="form" method="post" data-to="{{ site.data.site.form_url }}">
+    <input type="hidden" name="form" value="write">
+    <input type="hidden" name="language" value="">
+    <fieldset>
+      <legend>{% include say.html t=c.why %}</legend>
+{% for o in c.topics %}      <label class="pick"><input type="checkbox" name="why" value="{{ o.value }}"><span>{% include say.html t=o %}</span></label>
+{% endfor %}    </fieldset>
+    <label>{% include say.html t=c.name %}<input name="name" autocomplete="name" maxlength="100" required></label>
+    <label>{% include say.html t=c.email %}<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+    <label><span class="usual">{% include say.html t=c.message %}</span><span class="change">{% include say.html t=c.change between="<br>" %}</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+    <label class="trap" aria-hidden="true">Leave this empty<input name="fax" tabindex="-1" autocomplete="off"></label>
+    <button class="button" disabled>{% include say.html t=c.send %}</button>
+    <p class="failed" role="alert" hidden>{% include say.html t=c.failed between="<br>" %}</p>
+    <p>{% include say.html t=c.private between="<br>" %}</p>
+  </form>
+  <p class="done" tabindex="-1" hidden>{% include say.html t=c.done between="<br>" %}</p>
+  <p class="else"><a href="{{ site.data.site.contact_url }}">{% include say.html t=c.other %}</a></p>
+  <script src="/code/style/form.js?v={{ site.time | date: '%s' }}" defer></script>
+</section>
+</main>

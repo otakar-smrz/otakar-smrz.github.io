@@ -1,21 +1,20 @@
 ---
 permalink: /write/
-layout: default
-title: Write to me
-share_title: "Write to Otakar Smrž"
-description: "An idea to try together, a piece of music, or a comment on this website."
+layout: null
+# The contact page lived here for a day. Keep this file, so that shared links go on working.
 ---
-{% assign w = site.data.forms.page %}<header class="open">
-  <nav>{% include menu.html %}</nav>
-  <div class="verse">
-    <h1>{{ w.title }}</h1>
-    <p>{{ w.lead }}</p>
-    <p><a href="/coaching/#talk">{{ w.coaching }}</a></p>
-  </div>
-  {% include lines.html name="letters" height="460" %}
-</header>
-<main>
-<section class="verse">
-  {% include form.html form="write" %}
-</section>
-</main>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contact · {{ site.data.site.name }}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ site.url }}/contact/">
+<script>location.replace('/contact/' + location.search.replace('about=', 'why=') + location.hash)</script>
+<meta http-equiv="refresh" content="0; url=/contact/">
+</head>
+<body>
+<p><a href="/contact/">Contact has moved here</a></p>
+</body>
+</html>

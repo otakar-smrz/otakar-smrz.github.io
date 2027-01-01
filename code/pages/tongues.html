@@ -31,6 +31,12 @@ description: "Four languages, four seasons, four riddles. Tap a sentence to read
   <p>{{ a.text }}</p>
   <p><a href="{{ a.link.url }}">{{ a.link.text }}</a></p>
 </section>
-{% endfor %}</main>
+{% endfor %}{% include lines.html name="open" height="380" %}
+<section class="verse">
+  <h2>{{ g_.invite }}</h2>
+  <p>{{ g_.invite_text }}</p>
+  <a class="button" href="/contact/?why=Languages">{{ g_.invite_button }}</a>
+</section>
+</main>
 <div id="tip" role="tooltip" lang="en" hidden></div>
 <script src="/code/style/site.js?v={{ site.time | date: '%s' }}"></script>

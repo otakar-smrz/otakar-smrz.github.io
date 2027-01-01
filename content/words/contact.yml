@@ -1,0 +1,23 @@
+# The contact page, in English and Czech. Every invitation on the site leads here. Rules for wording: content/knowledge/voice.md
+# The title begins with a pill, as on the coaching page: "Contact nebo kontakt?" in English, "Kontakt or contact?" in Czech
+pill: {en: "Contact", cs: "Kontakt"}
+title: {en: "Write to me", cs: "Napište mi"}
+lead: {en: "A change you seek, an idea to try together, a piece of music, or a word you wonder about.", cs: "Změna, kterou hledáte, nápad, který můžeme zkusit spolu, skladba nebo slovo, které vám vrtá hlavou."}
+# A link such as /contact/?why=Music&why=Coaching switches these on. The values arrive in the Google Sheet
+why: {en: "What is it about?", cs: "Čeho se to týká?"}
+topics:
+  - {value: "Coaching", en: "Coaching", cs: "Koučování"}
+  - {value: "Collaboration", en: "Collaboration", cs: "Spolupráce"}
+  - {value: "Languages", en: "Languages", cs: "Jazyky"}
+  - {value: "Music", en: "Music", cs: "Hudba"}
+  - {value: "Website", en: "This website", cs: "Tyto stránky"}
+name: {en: "Your name", cs: "Vaše jméno"}
+email: {en: "Your email", cs: "Váš e-mail"}
+message: {en: "What is on your mind?", cs: "O čem přemýšlíte?"}
+# Asked instead while Coaching is switched on
+change: {en: "What change do you seek? One sentence is enough to start.", cs: "Jakou změnu hledáte? Pro začátek stačí jedna věta."}
+send: {en: "Send", cs: "Odeslat"}
+private: {en: "Thank you for writing! Only I read your message, and I will reply as soon as I can.", cs: "Děkuji za vaši zprávu! Čtu ji jen já a ozvu se vám co nejdříve."}
+done: {en: "Thank you! I will write to you by email.", cs: "Děkuji! Ozvu se vám e-mailem."}
+failed: {en: "Sorry, this did not go through. Your words are still here. Please try again, or write to me on LinkedIn.", cs: "Omlouvám se, odeslání se nepovedlo. Váš text tu zůstal. Zkuste to prosím znovu, nebo mi napište na LinkedIn."}
+other: {en: "Or find me on LinkedIn", cs: "Nebo mě najdete na LinkedIn"}

@@ -3,6 +3,10 @@
 definition: "Společná cesta ke změně, kterou hledáte"
 title: "Koučování"
 or: "nebo"
+# Three invitations to the contact page: under the title, after the training, and at the end
+talk: "Promluvme si"
+ask: "Jakou změnu hledáte? Pro začátek stačí jedna věta."
+write: "Napište mi"
 questions:
   - "O čem přemýšlím pořád dokola?"
   - "Kdo by mi s tím mohl pomoct?"

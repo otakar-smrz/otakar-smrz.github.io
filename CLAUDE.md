@@ -24,12 +24,12 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 | `content/knowledge/stars.md` | The star names in the desert paintings, their meanings and stories |
 | `content/knowledge/quotes.md` | Otakar's own words, quoted exactly in Markdown quotes. Add telling ones; never private matters, employers, or remarks about other people |
 | `content/knowledge/open.md` | Unanswered questions, and ideas for later |
-| `content/words/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, `forms`, and `site` for links and pictures |
+| `content/words/*.yml` | The words on the page: `home`, `en`, `cs`, `greetings`, `career`, `music`, `contact`, and `site` for links and pictures |
 | `content/images/` | Finished paintings, drawn lines, icon and link preview |
 | `code/pages/`, `code/layouts/`, `code/includes/`, `code/style/`, `code/fonts/` | Pages, layout, style and fonts. Each page sets its address with `permalink` |
 | `code/studio/` | Tools: build, checks, screenshots, painting code, and the script behind the forms (`inbox.gs`, set up as in `inbox.md`) |
 
-The folder decides the licence: `code/` is MIT, everything else is CC BY-SA 4.0. Put new texts and images in `content/`, new code in `code/`, and nothing new at the top level. Folders that should not be on the website go into `exclude` in `_config.yml`. `code/pages/coach.html` only forwards to `/coaching/`, the address before 2026-12-29; keep it.
+The folder decides the licence: `code/` is MIT, everything else is CC BY-SA 4.0. Put new texts and images in `content/`, new code in `code/`, and nothing new at the top level. Folders that should not be on the website go into `exclude` in `_config.yml`. `code/pages/coach.html` only forwards to `/coaching/`, the address before 2026-12-29, and `write.html` to `/contact/`; keep both.
 
 ## How a change happens
 
@@ -44,9 +44,9 @@ The skills `update-site` and `paint` give the details.
 
 ## Rules for the page
 
-- `/` says modestly who Otakar is and leads to the other pages. `/coaching/` is about the visitor. `/tongues/` has the riddles in Czech, Arabic, Korean and Farsi. `/music/` gives the visitor a question to listen with. Career and projects belong on `/career/`. `/write/` is the form for everything but coaching, whose form is on `/coaching/`.
+- `/` says modestly who Otakar is and leads to the other pages. `/coaching/` is about the visitor. `/tongues/` has the riddles in Czech, Arabic, Korean and Farsi. `/music/` gives the visitor a question to listen with. Career and projects belong on `/career/`. `/contact/` has the one form; every page ends with a button to it, such as `/contact/?why=Music`.
 - No grand statements or slogans.
 - Never invent testimonials, qualifications, results, prices, promises or commitments in Otakar's name. Otakar is in training as a coach, and the page says so.
 - Coaching is in English and Czech only. The Arabic, Korean and Farsi texts are greetings and must say this.
-- On `/coaching/`, visitors see one language at a time. Facts and promises are the same in English and Czech; questions, examples and tone may differ.
+- On `/coaching/` and `/contact/`, visitors see one language at a time. Facts and promises are the same in English and Czech; questions, examples and tone may differ.
 - Use no tracking, cookies, or fonts and scripts from other sites.

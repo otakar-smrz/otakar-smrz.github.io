@@ -23,7 +23,7 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
 {
   const g = google(false), good = { form: 'write', name: 'A', email: visitor, interest: 'Music', message: '=1+1', seconds: '20' };
   assert(g.post(good)); assert.equal(g.last().Message, "'=1+1"); assert.equal(g.last().Stage, 'New'); assert.equal(g.mails[0].replyTo, visitor); assert(/not verified/.test(g.mails[0].body)); assert(!g.mails[0].htmlBody);
-  for (const bad of [{ form: 'x' }, { name: '' }, { email: 'no' }, { email: visitor + ',' + visitor }, { message: ' ' }, { form: 'coaching', email: '' }, { form: 'coaching', message: '' }]) assert(!g.post({ ...good, ...bad }), JSON.stringify(bad));
+  for (const bad of [{ name: '' }, { email: 'no' }, { email: visitor + ',' + visitor }, { message: ' ' }]) assert(!g.post({ ...good, ...bad }), JSON.stringify(bad));
   for (const run of ['=IMPORTXML(A1)', '+1', '-1', '@a', "'=1"]) { assert(g.post({ ...good, name: run, interest: run })); assert.equal(g.last().Interest, "'" + run); assert(g.last().Name.startsWith("'")); }
   assert(g.post({ ...good, name: 'A\r\nBcc: x' })); assert(!/[\r\n]/.test(g.mails.at(-1).subject)); g.mails.length = 1;
   for (const odd of [{ fax: '1' }, { seconds: '1' }, { seconds: '' }, { message: 'http://a http://b http://c' }, { name: 'www.a' }]) { assert(g.post({ ...good, ...odd })); assert.equal(g.last().Stage, 'Spam?', JSON.stringify(odd)); }
@@ -44,25 +44,33 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
       const f = path.join(root, u.pathname.endsWith('/') ? u.pathname + 'index.html' : u.pathname);
       return u.origin === site && fs.existsSync(f) ? r.fulfill({ path: f }) : r.abort();
     });
-    await p.goto(site + url); await p.evaluate(t => { document.querySelector('.form').dataset.to = t; }, to); await p.clock.runFor(10000);
+    await p.goto(site + url); await p.evaluate(t => { const f = document.querySelector('.form'); if (f) f.dataset.to = t; }, to); await p.clock.runFor(10000);
     return p;
   };
-  const c = await open('/coaching/');
+  const on = p => p.evaluate(() => [...document.querySelectorAll('[name=why]:checked')].map(x => x.value).join());
+  const seen = (p, t) => p.getByText(t, { exact: true }).first().isVisible();
+  const c = await open('/contact/?why=Music&why=Coaching#en');
+  assert.equal(await on(c), 'Coaching,Music'); assert(await seen(c, 'What change do you seek? One sentence is enough to start.')); assert(!await seen(c, 'What is on your mind?'));
   await c.click('.form button'); assert.equal(g.rows.length, 1, 'an empty form was sent');
-  await c.fill('[name=name]', 'Jana'); await c.fill('[name=email]', visitor); 
-  await c.click('.form button'); assert.equal(g.rows.length, 1, 'a message without words was sent'); await c.fill('[name=message]', 'Change');
+  await c.fill('[name=name]', 'Jana'); await c.fill('[name=email]', visitor);
+  await c.click('.form button'); assert.equal(g.rows.length, 1, 'a message without words was sent'); await c.fill('[name=message]', 'Hello\nthere');
   down = true; await c.click('.form button'); await c.waitForSelector('.failed'); assert.equal(await c.inputValue('[name=name]'), 'Jana');
   down = false; await c.click('.form button'); await c.waitForSelector('.done');
-  let r = g.last(); assert.deepEqual([r.Name, r.Language, r.Interest, r.Stage], ["'Jana", "'English", "'Coaching", 'New']);
-  // One language at a time, and the switch between them
-  const seen = (p, t) => p.getByText(t, { exact: true }).first().isVisible();
-  const l = await open('/coaching/#cs'); assert(await seen(l, 'Vaše jméno')); assert(!await seen(l, 'Your name')); assert.equal(await l.inputValue('[name=language]'), 'Czech');
+  let r = g.last(); assert.deepEqual([r.Name, r.Language, r.Interest, r.Message, r.Stage], ["'Jana", "'English", "'Coaching, Music", "'Hello\nthere", 'New']);
+  // Topics can be switched off and on by hand, and unknown ones are ignored
+  const w = await open('/contact/?why=Nonsense&why=music#cs'); assert.equal(await on(w), 'Music'); assert(await seen(w, 'O čem přemýšlíte?'));
+  await w.click('[value=Music]'); await w.click('[value=Coaching]'); assert.equal(await on(w), 'Coaching'); assert(await seen(w, 'Jakou změnu hledáte? Pro začátek stačí jedna věta.'));
+  await w.click('[value=Coaching]'); await w.fill('[name=name]', 'Sam'); await w.fill('[name=email]', visitor); await w.fill('[name=message]', 'Ahoj'); await w.click('.form button'); await w.waitForSelector('.done');
+  r = g.last(); assert.deepEqual([r.Interest, r.Language, r.Stage], ['', "'Czech", 'New']); assert.equal(g.mails.length, 2);
+  // One language at a time, the switch between them, and the way from coaching to the form in the same language
+  const l = await open('/coaching/#cs');
   const title = async () => (await l.locator('.pill:visible').innerText()).trim().replace(/\s+/g, ' ');
   assert.equal(await title(), 'Koučování or coaching?'); await l.click('.pill a:visible');
-  assert.equal(await title(), 'Coaching nebo koučování?'); assert(await seen(l, 'Your name')); assert(!await seen(l, 'Vaše jméno')); assert.equal(await l.inputValue('[name=language]'), 'English'); assert.equal(await l.locator('h1:visible').count(), 1);
+  assert.equal(await title(), 'Coaching nebo koučování?'); assert.equal(await l.locator('h1:visible').count(), 1);
   await l.keyboard.press('Enter'); assert.equal(await title(), 'Koučování or coaching?');
-  const w = await open('/write/?about=music');
-  await w.fill('[name=name]', 'Sam'); await w.fill('[name=message]', 'Hello\nthere'); await w.click('.form button'); await w.waitForSelector('.done');
-  r = g.last(); assert.deepEqual([r.Interest, r.Message, r.Stage], ["'Music", "'Hello\nthere", 'New']); assert.equal(g.mails.length, 2);
-  await b.close(); console.log('The forms work.');
+  assert.equal(await l.locator('a[href^="/contact/?why="]:visible').count(), 3);
+  await l.click('.end .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
+  // The address before 2027-01-01
+  await l.goto(site + '/write/?about=music'); await l.waitForURL('**/contact/?why=music'); assert.equal(await on(l), 'Music');
+  await b.close(); console.log('The contact form works.');
 })().catch(e => { console.error(e); process.exit(1); });

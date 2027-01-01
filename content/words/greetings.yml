@@ -85,3 +85,6 @@ list:
         en: "I know a little Farsi."
       - text: "گفت‌وگوهای ما فقط به انگلیسی یا چکی است."
         en: "Our conversations are in English or Czech only."
+invite: "Which riddle do you like?"
+invite_text: "If you know a good one, in any language, tell me. I may not find the answer."
+invite_button: "Write to me"

@@ -6,10 +6,12 @@ title: Coaching
 ---
 {% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="hero">
   <nav>{% include menu.html %}</nav>
-  <script src="/code/style/coaching.js?v={{ site.time | date: '%s' }}"></script>
+  <script src="/code/style/language.js?v={{ site.time | date: '%s' }}"></script>
   <div class="say">
-    <h1 class="define" lang="en"><span class="pill"><b>{{ en.title }}</b> <a id="cs" href="#cs" lang="cs">{{ cs.or }} {{ cs.title | downcase }}?</a></span> {{ en.definition }}</h1>
-    <h1 class="define" lang="cs"><span class="pill"><b>{{ cs.title }}</b> <a id="en" href="#en" lang="en">{{ en.or }} {{ en.title | downcase }}?</a></span> {{ cs.definition }}</h1>
+    <h1 class="define" lang="en">{% include pill.html now=en.title or=cs.or other=cs.title to="cs" %} {{ en.definition }}</h1>
+    <h1 class="define" lang="cs">{% include pill.html now=cs.title or=en.or other=en.title to="en" %} {{ cs.definition }}</h1>
+    <p class="define" lang="en"><a class="button" href="/contact/?why=Coaching#en">{{ en.talk }}</a></p>
+    <p class="define" lang="cs"><a class="button" href="/contact/?why=Coaching#cs">{{ cs.talk }}</a></p>
   </div>
   <picture><source srcset="/content/images/paintings/{{ site_.top_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}"></picture>
 </header>
@@ -20,7 +22,8 @@ title: Coaching
 {% for q in t.questions %}      <li>{{ q }}</li>
 {% endfor %}    </ul>
 {% for p in t.about %}    <p>{{ p | replace: "QED GROUP", qed }}</p>
-{% endfor %}    <h2>{{ t.growth_title }}</h2>
+{% endfor %}    <p class="go"><a href="/contact/?why=Coaching#{{ code }}">{{ t.ask }}</a></p>
+    <h2>{{ t.growth_title }}</h2>
 {% for p in t.growth %}    <p>{{ p }}</p>
 {% endfor %}    <ul class="courses">
 {% for c in t.courses %}      <li><b>{{ c.what }}</b><br>{{ c.who }}, {{ c.year }}</li>
@@ -32,6 +35,7 @@ title: Coaching
 <p class="aside"><a href="/tongues/" lang="en">{{ en.riddles }}</a><span class="between"><br></span><a href="/tongues/" lang="cs">{{ cs.riddles }}</a></p>
 <section class="band end" id="talk">
   <h2><span lang="en">{{ en.talk_title }}</span> <span lang="cs">{{ cs.talk_title }}</span></h2>
-  {% include form.html form="coaching" %}
+  <a class="button" href="/contact/?why=Coaching#en" lang="en">{{ en.write }}</a>
+  <a class="button" href="/contact/?why=Coaching#cs" lang="cs">{{ cs.write }}</a>
 </section>
 </main>

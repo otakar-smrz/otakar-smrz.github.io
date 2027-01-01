@@ -1,4 +1,4 @@
-// Shows the coaching page in one language: the one in the address (#en, #cs), the one tapped, or the one of the device. Without this script both are shown.
+// Shows the coaching and contact pages in one language: the one in the address (#en, #cs), the one tapped, or the one of the device. Without this script both are shown.
 {
 const root=document.documentElement;
 const choose=l=>{

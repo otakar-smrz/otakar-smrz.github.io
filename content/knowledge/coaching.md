@@ -20,8 +20,8 @@ They all stand in the list on the page. The first was the headline until Otakar 
 
 ## Practical
 
-- In English or Czech, in Prague or online.
-- Contact is through the form on `/coaching/`, or LinkedIn. The form asks only for name, email and the change they seek, all of them needed. It follows the language of the page. Where to meet is agreed later. [Otakar, 2026-12-31]
+- In English or Czech, in Prague or online. Prague is the professional meeting place. [Otakar, 2027-01-01]
+- Contact is through `/contact/`, or LinkedIn. The coaching page invites there three times, with Coaching switched on. The form asks for name, email and a message, all of them needed. [Otakar, 2027-01-01]
 - Price, length and number of sessions: not decided for the page. See `open.md`.
 
 ## Enquiries and clients

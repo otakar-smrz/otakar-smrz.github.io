@@ -12,7 +12,7 @@ for (const page of pages) {
   if (/data-en=""/.test(html)) bad.push(`${page}: a sentence has no English translation`);
   if (/<(h1|h2|h3|p|li)[^>]*>\s*<\/\1>/.test(html)) bad.push(`${page}: an empty heading, paragraph or list item`);
 }
-for (const f of readdirSync('_site')) if (!['index.html', 'content', 'code', 'assets', 'coach', 'coaching', 'music', 'tongues', 'career', 'write'].includes(f)) bad.push(`"${f}" should not be on the website`);
+for (const f of readdirSync('_site')) if (!['index.html', 'content', 'code', 'assets', 'coach', 'coaching', 'music', 'tongues', 'career', 'contact', 'write'].includes(f)) bad.push(`"${f}" should not be on the website`);
 // GitHub adds assets/css/ from its default theme; nothing uses it
 for (const [d, ok] of [['content', ['images']], ['code', ['fonts', 'style']], ['assets', ['css']]]) if (existsSync(`_site/${d}`)) for (const f of readdirSync(`_site/${d}`)) if (!ok.includes(f)) bad.push(`"${d}/${f}" should not be on the website`);
 // Without an address the forms cannot send anything, so they must not be published

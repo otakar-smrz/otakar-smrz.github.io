@@ -1,4 +1,4 @@
-// Receives the website's forms and adds each message to a private Google Sheet.
+// Receives the website's contact form and adds each message to a private Google Sheet.
 // It lives at script.google.com, or in the Sheet itself (Extensions > Apps Script). How to set it up: code/studio/inbox.md
 // The email comes from Otakar's own address, so it has to say that a stranger wrote it
 const WARNING = 'Someone wrote this in a form on your website. The name and the address are not verified: be careful with links, attachments, and requests for money or passwords.\n\n';
@@ -23,16 +23,14 @@ function doPost(e) {
   const answer = ok => ContentService.createTextOutput(JSON.stringify({ ok })).setMimeType(ContentService.MimeType.JSON);
   const p = (e && e.parameter) || {}, get = (k, max) => String(p[k] || '').trim().slice(0, max);
   const line = (k, max) => get(k, max).replace(/\s+/g, ' ');
-  const coaching = p.form === 'coaching', name = line('name', 100), email = line('email', 200), message = get('message', 4000);
-  if (!coaching && p.form !== 'write' || !name) return answer(false);
-  if (email ? !/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email) : coaching) return answer(false);
-  if (!message) return answer(false);
+  const name = line('name', 100), email = line('email', 200), message = get('message', 4000);
+  if (!name || !message || email && !/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email)) return answer(false);
 
   const links = s => (s.match(/https?:|www\./gi) || []).length;
   const doubtful = !!p.fax || !(Number(p.seconds) >= 3) || links(message) > 2 || links(name) > 0;
   const record = {
-    Received: new Date(), Source: coaching ? 'Coaching form' : 'Write to me form', Name: name, Email: email,
-    Interest: coaching ? 'Coaching' : line('interest', 40), Language: line('language', 40),
+    Received: new Date(), Source: 'Website', Name: name, Email: email,
+    Interest: line('interest', 100), Language: line('language', 40),
     Message: message, Stage: doubtful ? 'Spam?' : 'New',
   };
 
