@@ -2,7 +2,7 @@
 # The title begins with a pill, as on the coaching page: "Contact nebo kontakt?" in English, "Kontakt or contact?" in Czech
 pill: {en: "Contact", cs: "Kontakt"}
 title: {en: "Write to me", cs: "Napište mi"}
-lead: {en: "A change you seek, an idea to try together, a piece of music, or a word you wonder about.", cs: "Změna, kterou hledáte, nápad, který můžeme zkusit spolu, skladba nebo slovo, které vám vrtá hlavou."}
+lead: {en: "A change you seek, an idea to try together, a piece of music or a word you wonder about.", cs: "Změna, kterou hledáte, nápad, který můžeme zkusit spolu, skladba nebo slova, co vám nejdou z hlavy."}
 # A link such as /contact/?why=Music&why=Coaching switches these on. The values arrive in the Google Sheet
 why: {en: "What is it about?", cs: "Čeho se to týká?"}
 topics:
@@ -10,7 +10,7 @@ topics:
   - {value: "Collaboration", en: "Collaboration", cs: "Spolupráce"}
   - {value: "Languages", en: "Languages", cs: "Jazyky"}
   - {value: "Music", en: "Music", cs: "Hudba"}
-  - {value: "Website", en: "This website", cs: "Tyto stránky"}
+  - {value: "Feedback", en: "Feedback", cs: "Připomínky"}
 name: {en: "Your name", cs: "Vaše jméno"}
 email: {en: "Your email", cs: "Váš e-mail"}
 message: {en: "What is on your mind?", cs: "O čem přemýšlíte?"}
