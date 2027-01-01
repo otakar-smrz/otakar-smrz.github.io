@@ -2,7 +2,11 @@
 
 ## Pages
 
-Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29] Otakar's full name in the menu "eats up space" [Otakar, 2027-01-01], so Otakar's sign leads home: handwriting on a stave, with two notes as its dots. Otakar found it by cropping a piece of `letters`, and asked to recreate it in a square, "as a signature maybe or logo for some use later". The letters lean and get smaller, and end in a tail. `home.webp` is for the menu, `content/images/sign.png` and `sign-dark.png` are large and without background. Tried before: a single orange note ("a bit large"), the note on one line, and pieces of `crescendo`, `untangle`, `buttons` and `open`. The full name is in the greeting on `/`. [Otakar, 2027-01-01]
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29] Otakar's full name in the menu "eats up space" [Otakar, 2027-01-01], so the logo leads home: a square piece of `untangle`, which Otakar cropped. "I like the golden line breaks down, and so does the top one." The golden line must not return on the right, which was "illogical"; its gold comes back as two notes at the top right. `home.webp` is for the menu, `content/images/logo.png` and `logo-dark.png` are large and without background. Smoother redrawings without the break were less liked.
+
+Otakar's sign, `content/images/sign.png` and `sign-dark.png`, is for other uses, "as a signature maybe": handwriting on a stave, with two notes as its dots, after a crop of `letters`.
+
+Tried for the menu before: a single orange note ("a bit large"), the note on one line, and pieces of `crescendo`, `buttons` and `open`. The full name is in the greeting on `/`. [Otakar, 2027-01-01]
 
 - `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28] It leads to every other page "in an interesting manner": coaching, tongues and music each with a question from that page. At the bottom it says how the site is made and under which licences, "for complete transparency as well as inspiration". `README.md` says the same about the making, and only refers to `LICENSE.md`. [Otakar, 2026-12-30]
 - `/coaching/`: coaching, for possible clients. One language at a time, and the title begins with a pill, which is the switch: "**Coaching** nebo koučování?", or "**Koučování** or coaching?" after a tap, each time inviting in the other language, in lower case. The pill is lilac, with the chosen word in orange. "The pill is the name for the thing I wanted!" The definition follows as the second part of the same title, as large as on the other pages: the pill "is just an interactive part of the title". Then the content in that language: the question bubbles first, without a heading, then a paragraph that opens with "These are the questions", the training after it, and leadership, courses and books last. Tried before: two buttons, a separate English / Česky switch (confusing), and a question above a switch. The device's language comes first, and `#en` and `#cs` are links to each. [Otakar, 2026-12-30] `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
@@ -71,7 +75,7 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 - `stave`: a short stave, which `code/studio/stamp.py` joins with the portrait into `stamp`
 - `crescendo`: the lines and the notes grow, after Boléro
 - `buttons`: rows of accordion buttons on the stave
-- `home` and `sign`: the sign in the menu, and large
+- `home` and `logo`: the logo in the menu, and large. `sign`: the signature, large
 - `open`: the lines end openly, for the invitation
 
 "Great idea and approach!" [Otakar, 2026-12-28]

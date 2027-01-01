@@ -48,7 +48,7 @@ nav a:hover{text-decoration:underline}
 @media(max-width:600px){nav{font-size:16px}nav div{gap:0 15px}}
 @media(max-width:600px){.more article{grid-template-columns:1fr}}
 .menu{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 22px}
-/* Home is Otakar's sign, handwriting on a stave */
+/* Home is the logo, a piece of the tangle on the coaching page */
 .menu .who{align-self:center;padding:2px 8px;margin:0 -4px 0 -8px}
 .menu a{flex:none}
 .menu .home img{width:42px;height:42px;margin:0}

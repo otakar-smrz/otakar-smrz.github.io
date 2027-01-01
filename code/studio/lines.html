@@ -17,6 +17,9 @@ function note(x,y,z){const c=gold,a=-.38;
   for(let i=0;i<9;i++)brushLocal(-z*1.3,(i/8-.5)*z*1.8,z*2.6,z*.3,i%3?c:deep());g.restore()}
 function brushLocal(x,y,l,w,c){g.strokeStyle=c;for(let i=0;i<5;i++){g.lineWidth=w/4;g.globalAlpha=r(.5,.95);g.beginPath();g.moveTo(x,y+(i/4-.5)*w);g.lineTo(x+l,y+(i/4-.5)*w+r(-2,2));g.stroke()}g.globalAlpha=1}
 const W=2400;const spline=(pts,n=1100)=>run(t=>{const u=t*(pts.length-1),i=Math.min(pts.length-2,Math.floor(u)),f=u-i,p=k=>pts[Math.max(0,Math.min(pts.length-1,k))],[a,b,c,d]=[p(i-1),p(i),p(i+1),p(i+2)];return[0,1].map(q=>.5*(2*b[q]+(c[q]-a[q])*f+(2*a[q]-5*b[q]+4*c[q]-d[q])*f*f+(3*b[q]-a[q]-3*c[q]+d[q])*f**3))},n);
+// the five threads of the tangle, which the logo shares
+const thread=i=>{const n=[2,3,2,3,4][i],s=i%2?-1:1,a=[0,.5,.25,.8,.4][i]*TAU,rx=[230,150,300,190,110][i],ry=[190,150,120,205,95][i];
+  return run(t=>{const m=Math.exp(-(((t-.37)/.15)**2)),e=smooth(.4,.68,t),q=a+s*TAU*(n+1.5)*smooth(.06,.7,t)*1.0;const x=-60+t*(W+120),y0=280+(i-2)*(44*e+26*(1-e))+(1-e)*Math.sin(t*9+i*2)*24;return[x+m*rx*Math.sin(q),y0+m*ry*Math.cos(q)]},1700)};
 const scenes={
  // the stave swells into hills
  hills:[760,11,()=>{const Y=(i,x)=>{const u=x/W,h=smooth(.12,.62,u);const hill=Math.sin(u*5.2-1.25)*150+Math.sin(u*10.5+.6+i*.32)*54;return 470+(i-2)*(30+h*52)-h*(hill+30)*(1-i*.17)};
@@ -32,8 +35,7 @@ const scenes={
    for(const q of [[12,1,3,5,8,11],[0,2,3,4,7,10],[13,2,5,6,7,9,11],[0,1,4,6,8,9,10],[13,2,3,6,9,10]])brush(spline(q.map(k=>n[k])),15,ink());
    for(const [k,z] of [[1,26],[2,32],[3,44],[4,28],[5,34],[6,48],[7,30],[8,28],[9,38]])note(...n[k],z)}],
  // a tangle that comes out as calm lines
- untangle:[560,51,()=>{for(let i=0;i<5;i++){const n=[2,3,2,3,4][i],s=i%2?-1:1,a=[0,.5,.25,.8,.4][i]*TAU,rx=[230,150,300,190,110][i],ry=[190,150,120,205,95][i];
-   brush(run(t=>{const m=Math.exp(-(((t-.37)/.15)**2)),e=smooth(.4,.68,t),q=a+s*TAU*(n+1.5)*smooth(.06,.7,t)*1.0;const x=-60+t*(W+120),y0=280+(i-2)*(44*e+26*(1-e))+(1-e)*Math.sin(t*9+i*2)*24;return[x+m*rx*Math.sin(q),y0+m*ry*Math.cos(q)]},1700),17,i===2?deep():ink())}
+ untangle:[560,51,()=>{for(let i=0;i<5;i++)brush(thread(i),17,i===2?deep():ink());
    note(1770,236,30);note(2050,324,30)}],
  // the lines learn to write
  letters:[460,67,()=>{for(let i=0;i<5;i++)brush(run(t=>{const x=-60+t*(W+120);return[x,150+i*42+Math.sin(t*5+1)*16]}),11,soft());
@@ -58,6 +60,11 @@ const sign=px=>[px,9,()=>{g.scale(px/300,px/300);
   for(let i=0;i<5;i++){const a=r(8,24),b=r(276,293);brush(run(t=>{const x=a+t*(b-a);return[x,116+i*37-(x-150)*.06+Math.sin(x/70+.5)*3]},500),10,soft())}
   brush(run(t=>{const u=-.44+t*2.06,c=Math.cos(u*TAU),f=smooth(.15,.85,u),h=150-66*f,up=c>0?c*h:c*40;return[98+u*100-Math.sin(u*TAU)*54*(.72+.28*h/150)+up*.2,214-u*6-up]},1000),20,ink());
   note(120,32,16);note(170,28,16)},px];
-scenes.home=sign(160);scenes.sign=sign(1200);
-window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return name==='sign'?c.toDataURL('image/png'):c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
+scenes.sign=sign(1200);
+// the logo: a square of the tangle from 292, 107. Each thread stops where it first leaves it, so the golden one does not come back; notes bring the gold back instead
+const logo=(px,w)=>[px,51,()=>{const Q=356,X=292,Y=107,Z=332;g.scale(px/Q,px/Q);g.translate(12-X,16-Y);
+  const at=[];for(let i=0;i<5;i++){const P=thread(i),inside=([x,y])=>x>X&&x<X+Z&&y>Y&&y<Y+Z,a=P.findIndex(inside);let b=a;while(inside(P[b]))b++;const T=at[i]=[];for(let k=a;k<b;k++)T.push(P[k],[(P[k][0]+P[k+1][0])/2,(P[k][1]+P[k+1][1])/2]);brush(T,w,i===2?deep():ink())}
+  for(const [i,x] of [[1,556],[3,586]]){let k=at[i].length-1;while(at[i][k][0]>x)k--;note(...at[i][k],18)}},px];
+scenes.home=logo(160,19);scenes.logo=logo(1200,17);
+window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return /^(sign|logo)$/.test(name)?c.toDataURL('image/png'):c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
 </script>
