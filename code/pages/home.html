@@ -7,7 +7,7 @@ description: "AI agents, knowledge graphs, coaching and music. And exploring thi
 {% assign h = site.data.home %}<header class="open">
   <nav>{% include menu.html %}</nav>
   <div class="verse">
-    <h1>{{ h.hello }}</h1>
+    <h1>{{ h.hello }} <span class="name">{{ h.surname }}<button class="dot" type="button" aria-expanded="false" aria-label="{{ h.degree }}" onclick="this.ariaExpanded=this.ariaExpanded!=='true'"><span>.</span><span>,&nbsp;<i>{{ h.degree }}</i></span></button></span></h1>
     <p>{{ h.intro }}</p>
   </div>
   {% include lines.html name="hills" height="760" %}
@@ -29,5 +29,5 @@ description: "AI agents, knowledge graphs, coaching and music. And exploring thi
 <footer class="verse made">
   <h2>{{ site.data.home.made_title }}</h2>
   <p>{{ site.data.home.made }}</p>
-  <p>{{ site.data.home.rights }}</p>
+  <p class="rights">{{ site.data.home.rights }}</p>
 </footer>

@@ -8,6 +8,10 @@ Otakar's sign, `content/images/sign.png` and `sign-dark.png`, is for other uses,
 
 Tried for the menu before: a single orange note ("a bit large"), the note on one line, and pieces of `crescendo`, `buttons` and `open`. The full name is in the greeting on `/`. [Otakar, 2027-01-01]
 
+In that greeting, the dot after "Otakar Smrž" is golden. Whoever notices and taps it sees ", Ph.D." with a golden comma, and another tap brings the dot back. "How this website is made" has the same letters as the rest, since "it is part of the interesting content"; only the licences are smaller. [Otakar, 2027-01-01]
+
+The chosen language holds on every page that has two, and for the next visit. The browser alone remembers it, without a cookie. The topics on `/contact/` stay in one row on every screen. [Otakar, 2027-01-01]
+
 - `/`: a personal welcome. Approachable, modest, unique, timeless; bold in form, not in words. The photo is small and never centred at the top. [Otakar, 2026-12-28] It leads to every other page "in an interesting manner": coaching, tongues and music each with a question from that page. At the bottom it says how the site is made and under which licences, "for complete transparency as well as inspiration". `README.md` says the same about the making, and only refers to `LICENSE.md`. [Otakar, 2026-12-30]
 - `/coaching/`: coaching, for possible clients. One language at a time, and the title begins with a pill, which is the switch: "**Coaching** nebo koučování?", or "**Koučování** or coaching?" after a tap, each time inviting in the other language, in lower case. The pill is lilac, with the chosen word in orange. "The pill is the name for the thing I wanted!" The definition follows as the second part of the same title, as large as on the other pages: the pill "is just an interactive part of the title". Then the content in that language: the question bubbles first, without a heading, then a paragraph that opens with "These are the questions", the training after it, and leadership, courses and books last. Tried before: two buttons, a separate English / Česky switch (confusing), and a question above a switch. The device's language comes first, and `#en` and `#cs` are links to each. [Otakar, 2026-12-30] `/coach/` forwards here: "a great feature to keep". [Otakar, 2026-12-29]
 - `/music/`: pieces Otakar plays, each with one question to listen with, like the riddles. It links to recordings by others on YouTube. "It should be useful and interesting, not just selfish." [Otakar, 2026-12-29] Just a handful of pieces on one page, no subpages for now. [Otakar, 2026-12-30]
@@ -59,7 +63,7 @@ Inspiration: Sérusier's *The Talisman*, Tom Thomson's *The Jack Pine*, Klimt's 
 
 ## Portrait
 
-`content/images/lines/stamp.webp` is Otakar's photo turned into a coarse, imperfect stamp in indigo ink, printed straight on a stave, without any background. The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `code/studio/stamp.py` makes it. The photo itself is not in this repository. It stands below the form on `/contact/`, "as it is personal", and no longer on `/`. It is small and beside the LinkedIn link, to which its stave lines lead: "the stave lines and myself 'linked in the stave' is funny". Large at the very bottom was "a bit too much". [Otakar, 2027-01-01]
+`content/images/lines/stamp.webp` is Otakar's photo painted in coarse strokes of indigo, straight on a loose stave with one golden line, without any background. "One of the lines can be golden, the stave need not be so regular, my 'stamp' can have coarser strokes." [Otakar, 2027-01-01] The lines stop at the outline of the face. The dark version prints the light parts, so that the face is no negative. `code/studio/stamp.py` takes the ink from the photo, and `code/studio/strokes.py` paints it, which works without the photo. The photo itself is not in this repository. It stands below the form on `/contact/`, "as it is personal", and no longer on `/`. It is small and beside the LinkedIn link, to which its stave lines lead: "the stave lines and myself 'linked in the stave' is funny". Large at the very bottom was "a bit too much". [Otakar, 2027-01-01]
 
 Tried before: drawn avatars, a painted forest around the photo, a toned photo, a circle, an ink blot ("too symmetrical and aura-like") and a wax seal ("too heavy and concrete, while a stamp is imperfectly printed"). [Otakar, 2026-12-28]
 
@@ -72,7 +76,7 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 - `graph`: lines meet in knots, like a knowledge graph
 - `untangle`: a tangle comes out as calm lines, for coaching
 - `letters`: a line learns to write, for languages
-- `stave`: a short stave, which `code/studio/stamp.py` joins with the portrait into `stamp`
+- `stave`: a short stave, which `code/studio/strokes.py` joins with the portrait into `stamp`
 - `crescendo`: the lines and the notes grow, after Boléro
 - `buttons`: rows of accordion buttons on the stave
 - `home` and `logo`: the logo in the menu, and large. `sign`: the signature, large

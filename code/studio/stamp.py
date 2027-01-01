@@ -1,8 +1,7 @@
-# Turns a cut-out photo into the stamped portrait: python3 code/studio/stamp.py <photo with transparent background>
+# Turns a cut-out photo into the ink of the portrait, before strokes.py: python3 code/studio/stamp.py <photo with transparent background>
 # Edges and dark areas become one ink (extended difference of Gaussians), then the print is worn and tilted.
 # Needs opencv-python-headless, numpy and Pillow. Positions are fitted to the photo of 2026-12. Keep the photo out of this repository.
 import cv2,numpy as np,sys
-from PIL import Image
 k=cv2.imread(sys.argv[1],cv2.IMREAD_UNCHANGED);k=cv2.resize(k,(1000,1000),interpolation=cv2.INTER_CUBIC)
 al=k[...,3]/255.
 g=cv2.cvtColor(k[...,:3],cv2.COLOR_BGR2GRAY)
@@ -40,16 +39,10 @@ ink=cv2.GaussianBlur(ink,(0,0),.9)*np.clip(.95-.07*press+.03*noise(12),.78,1)
 M=cv2.getRotationMatrix2D((500,500),3.5,.97)
 ink=cv2.warpAffine(ink,M,(1000,1000),flags=cv2.INTER_CUBIC)
 sil=cv2.warpAffine(al,M,(1000,1000)); sil=np.clip((sil-.45)/.1,0,1)
-# join it with the stave, whose lines stop at the outline: python3 code/studio/stamp.py <photo> [indigo|golden]
+# keep the ink (red) and the outline (green); strokes.py paints the portrait from them
 def place(a):
     b=np.zeros((1000,1440),np.float32); b[60:938,158:1036]=cv2.resize(a,(878,878),interpolation=cv2.INTER_AREA); return b
 P,Q=place(np.clip(ink,0,1)),place(sil)
-stave=np.asarray(Image.open('content/images/lines/stave.webp').convert('RGBA')).astype(np.float32)[...,3]/255
-stave=stave*(1-np.clip(cv2.GaussianBlur(cv2.dilate(Q,np.ones((15,15))),(0,0),2),0,1))
-# on a dark page the light parts are printed, otherwise the face would look like a negative; the shoulders fray out
 Y=np.mgrid[:1000,:1440][0]; streak=cv2.GaussianBlur(rng.normal(size=(1000,1440)).astype(np.float32),(0,0),sigmaX=60,sigmaY=3); streak/=streak.std()
-light=np.clip(Q-P,0,1)*cv2.GaussianBlur((Y+streak*26<835).astype(np.float32),(0,0),1.2)
-golden='golden' in sys.argv; out=sys.argv[3] if len(sys.argv)>3 else 'content/images/lines/stamp'
-for name,face,cf,cl in (('',P,(242,148,0) if golden else (75,0,130),(75,0,130)),('-dark',light,(255,185,61) if golden else (203,176,234),(203,176,234))):
-    a=np.maximum(face,stave)[...,None]; c=np.where((face>stave)[...,None],cf,cl)
-    Image.fromarray(np.dstack([c,a*255]).astype(np.uint8)).save(f'{out}{name}.webp',quality=88)
+low=cv2.GaussianBlur((Y+streak*26<835).astype(np.float32),(0,0),1.2) # the shoulders fray out
+cv2.imwrite('content/images/stamp-ink.png',(np.dstack([0*P,np.maximum(P,Q*low),P])*255).astype(np.uint8))

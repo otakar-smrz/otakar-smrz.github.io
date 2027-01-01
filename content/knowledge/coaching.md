@@ -10,7 +10,7 @@ People with a personal or professional challenge. Personal, career and executive
 
 > What keeps going round in my head? Who could help me with that? What if they don't understand my situation? How different can their questions ever be from mine? How could I find my own answer? When will I finally sort this out? And what do I actually want and need to change?
 
-They all stand in the list on the page. The first was the headline until Otakar noticed that it only repeats the list. The title goes on with a definition of coaching instead: "A creative partnership for the change you seek" and "Společná cesta ke změně, kterou hledáte", both in Otakar's wording. [Otakar, 2026-12-30]
+They all stand in the list on the page. The first was the headline until Otakar noticed that it only repeats the list. The title goes on with a short definition instead: "A fresh look at the change you seek" and "Nový pohled na změnu, kterou hledáte", a proposal. Before, "A creative partnership…" was long for a phone, and "Společná cesta…" repeats the "cesta" of a course. Otakar wants to say all of this: creativity and a fresh perspective, commitment and engagement, self-responsibility, an equal, grown-up approach. The title takes the first, and the text below the questions says the rest. [Otakar, 2027-01-01]
 
 ## How it works
 

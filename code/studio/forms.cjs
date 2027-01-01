@@ -72,5 +72,19 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   await l.click('.last .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
   // The address before 2027-01-01
   await l.goto(site + '/write/?about=music'); await l.waitForURL('**/contact/?why=music'); assert.equal(await on(l), 'Music');
+  // The chosen language holds across the pages, and when going back
+  await l.goto(site + '/contact/'); assert.equal(await title(), 'Kontakt or contact?'); await l.click('.pill a:visible');
+  await l.click('.menu a[href="/music/"]'); await l.click('.menu a[href="/coaching/"]'); assert.equal(await title(), 'Coaching nebo koučování?');
+  await l.click('.pill a:visible'); await l.click('.menu a[href="/contact/"]'); assert.equal(await title(), 'Kontakt or contact?'); await l.click('.pill a:visible');
+  await l.goBack(); assert.equal(await title(), 'Coaching nebo koučování?');
+  // The topics stay in one row, without making the page wider
+  await l.goto(site + '/contact/');
+  for (const width of [320, 360, 390, 430, 600, 768, 820, 1280]) for (const lang of ['en', 'cs']) {
+    await l.setViewportSize({ width, height: 800 });
+    assert.deepEqual(await l.evaluate(x => { document.documentElement.dataset.lang = x; return [new Set([...document.querySelectorAll('.pick')].map(p => p.offsetTop)).size, document.documentElement.scrollWidth]; }, lang), [1, width]);
+  }
+  // The golden dot opens into the degree and closes again
+  await l.goto(site + '/'); const name = async () => (await l.locator('h1').innerText()).replace(/\s+/g, ' ');
+  assert.equal(await name(), "Hello, I'm Otakar Smrž."); await l.click('.dot'); assert.equal(await name(), "Hello, I'm Otakar Smrž, Ph.D."); await l.click('.dot'); assert.equal(await name(), "Hello, I'm Otakar Smrž.");
   await b.close(); console.log('The contact form works.');
 })().catch(e => { console.error(e); process.exit(1); });

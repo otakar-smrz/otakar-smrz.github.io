@@ -1,5 +1,8 @@
 # The first page. Between the painted lines there is one short piece of the story each.
-hello: "Hello, I'm Otakar Smrž."
+hello: "Hello, I'm Otakar"
+# The golden dot after the surname opens into ", Ph.D." when tapped, and closes again
+surname: "Smrž"
+degree: "Ph.D."
 intro: "My days are made of AI agents, knowledge graphs, coaching and music. What I value most is exploring things with other people."
 parts:
   - title: "Making things together"

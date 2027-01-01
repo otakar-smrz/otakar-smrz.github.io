@@ -91,9 +91,14 @@ details p{margin-top:.5em}
 .more-links{list-style:none;margin:.2em 0 0;padding:0;display:grid;gap:.45em;line-height:1.4}
 .more-links a{font-weight:700;text-decoration-thickness:2px;text-decoration-color:#ffa500}
 /* Plain information at the end of the first page */
-.made h2{font-size:21px;letter-spacing:0}
-.verse.made p{font-size:17px;line-height:1.55;max-width:44em}
-.verse.made p a{text-decoration-thickness:2px}
+.verse.made .rights{font-size:17px;line-height:1.55;max-width:44em}
+.made .rights a{text-decoration-thickness:2px}
+/* The golden dot after the name, which hides the degree */
+.name{white-space:nowrap}
+.dot{all:unset;cursor:pointer;color:#ffa500;padding:.1em .35em;margin:-.1em -.35em}
+.dot i{font-style:normal;color:var(--ink)}
+.dot[aria-expanded=false] span+span,.dot[aria-expanded=true] span:first-child{display:none}
+.dot:focus-visible{outline:3px solid #ffa500;border-radius:12px}
 /* The forms: fields shaped like the questions on the coaching page */
 .form{--field:var(--leaf);--text:var(--ink);display:grid;gap:24px;max-width:640px;text-align:left}
 .form[hidden]{display:none}
@@ -101,16 +106,16 @@ details p{margin-top:.5em}
 .form input,.form textarea{display:block;width:100%;margin-top:8px;padding:13px 22px;border:2px solid transparent;border-radius:26px 26px 26px 6px;background:var(--field);color:var(--text);font:inherit;font-weight:400}
 .form textarea{resize:vertical}
 .form input:focus,.form textarea:focus{outline:3px solid #ffa500;outline-offset:2px}
-.form fieldset{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;border:0}
-.form legend{padding:0;margin-bottom:10px}
+/* The topics stay in one row: they shrink with the screen, and on a phone the row is a little wider than the text */
+.form fieldset{display:flex;gap:clamp(3px,1vw,10px);margin:0;padding:0;border:0;min-width:0;width:max-content;font-size:clamp(10px,3.35vw,18px)}
+.form legend{padding:0;margin-bottom:10px;font-size:clamp(17px,1.2em,20px)}
 /* Topics are switched on and off; they look like the pill in the title */
 .form .pick{position:relative}
 .form .pick input{position:absolute;inset:0;height:100%;margin:0;opacity:0;cursor:pointer}
-.pick>span{display:block;padding:9px 20px;border-radius:99px;background:var(--lilac)}
+.pick>span{display:block;white-space:nowrap;padding:.62em clamp(5px,1.5vw,20px);border-radius:99px;background:var(--lilac)}
 .pick input:checked+span{background:#ffa500;color:#35184f}
 .pick input:focus-visible+span{outline:3px solid #ffa500;outline-offset:3px}
-.form fieldset{width:max-content;max-width:calc(100vw - 2*max(6vw,20px) - clamp(0px,9vw,150px))}
-@media(max-width:600px){.form fieldset{gap:8px}.pick>span{padding:8px 13px;font-size:16px}}
+@media(max-width:600px){.form fieldset{margin-inline:-13px;gap:.6vw;font-size:3.12vw}.form legend{margin-left:13px;font-size:17px}.form .pick{font-weight:600;letter-spacing:-.01em}.pick>span{padding:.8em 1.25vw}}
 .change,.coaching .usual{display:none}
 .coaching .change{display:inline}
 .form .trap{position:absolute;left:-9999px}
