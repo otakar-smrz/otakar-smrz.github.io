@@ -59,4 +59,4 @@ For Boléro, Otakar uses the full score IMSLP878040, listed there under Brandon 
 
 Boléro, known since childhood: Otakar imagined an oriental caravan coming and entering a medieval fortress or city through the walled gates, maybe because of the 1982 television series Marco Polo. The final trombone fanfares sounded like elephants. On music in general: "I start noticing more as I try to play, or listen repeatedly and closely." No picture of this fantasy on the page. [Otakar, 2026-12-30]
 
-The true story of Boléro: clockwork, machines, and lullabies, from the origins of Ravel's parents. His father was an engineer, his mother Basque. Elephants and the Pyrenees might point to Hannibal. [Otakar, after Classics Explained, 2026-12-30]
+The true story of Boléro: clockwork, machines, and lullabies, from the origins of Ravel's parents. His father was a Swiss engineer, his mother Basque. [Otakar, 2027-01-01] Elephants and the Pyrenees might point to Hannibal. [Otakar, after Classics Explained, 2026-12-30]
