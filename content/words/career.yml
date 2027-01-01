@@ -14,7 +14,7 @@ now_title: "And now"
 now: "I work on giving AI agents the context they need: what a business knows, how it decides, and where each answer comes from."
 projects_title: "Projects you can open"
 projects:
-  - {name: "Website", url: "https://github.com/otakar-smrz/otakar-smrz.github.io", what: "This very one, made in conversation with an AI coding agent."}
+  - {name: "Website", url: "https://github.com/otakar-smrz/otakar-smrz.github.io", what: "This very one, an open-source agentic coding and creative arts experiment."}
   - {name: "Online Text Flow", url: "https://github.com/ELITR/online-text-flow", what: "The live subtitles from the story above."}
   - {name: "ElixirFM", url: "https://github.com/otakar-smrz/elixir-fm", what: "Give it an Arabic word, and it finds the root, the pattern and the meaning."}
   - {name: "Encode Arabic", url: "https://github.com/otakar-smrz/encode-arabic", what: "Converts between Arabic script and the many ways of writing it in Latin letters."}

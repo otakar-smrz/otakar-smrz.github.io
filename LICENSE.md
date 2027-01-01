@@ -1,6 +1,6 @@
 # License
 
-© 2026 Otakar Smrž
+© 2027 Otakar Smrž
 
 This repository is licensed under [Creative Commons Attribution-ShareAlike 4.0 International, CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Here is the [full text](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
 
