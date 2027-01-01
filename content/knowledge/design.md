@@ -71,21 +71,21 @@ Tried before: drawn avatars, a painted forest around the photo, a toned photo, a
 
 `/`, `/music/`, `/tongues/` and `/career/` read like a sheet of music: five brushed lines cross the page, with a short text between them. `code/studio/lines.cjs` draws them from `code/studio/lines.html`, in a light and a dark version each.
 
-- `hills`: the stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
+- `hills`: at the top of `/music/` since 2027-01-01, before that on `/`. The stave swells into a landscape, with golden notes lined up like chords. No stems; nothing realistic is needed
 - `together`: separate lines join into one stave
 - `graph`: lines meet in knots, like a knowledge graph
 - `untangle`: a tangle comes out as calm lines, for coaching
 - `letters`: a line learns to write, for languages
 - `stave`: a short stave, which `code/studio/strokes.py` joins with the portrait into `stamp`
-- `crescendo`: the lines and the notes grow, after Boléro
+- `crescendo`: the lines and the notes grow, after Boléro. It was at the top of `/music/` and is not used now: `hills` is "more massive" [Otakar, 2027-01-01]
 - `buttons`: rows of accordion buttons on the stave
-- `home` and `logo`: the logo in the menu, and large. `sign`: the signature, large
+- `home`, `mark` and `logo`: the logo in the menu, "in full scale" on `/` [Otakar, 2027-01-01], and as a file for other uses. `sign`: the signature, large
 - `open`: the lines end openly, for the invitation
 
 "Great idea and approach!" [Otakar, 2026-12-28]
 
 ## The repository
 
-Two folders, `content/` and `code/`, so that the folder decides the licence and nothing has to be listed file by file. Only `code/` is MIT, everything else is CC BY-SA 4.0. [Otakar, 2026-12-30]
+Two folders, `content/` and `code/`, so that the folder decides the licence and nothing has to be listed file by file. Only `code/` is MIT, and everything else is CC BY-SA 4.0. [Otakar, 2026-12-30]
 
 `/coaching/` has the same layout as `/contact/`: the pill, a short big title on the left, a subtitle and the lines, here `untangle`. Then come the questions. "What change do you seek?" is a heading and a link, just above "I'm Otakar": first coaching, then the question, then Otakar. The teams are told once, in one paragraph. Under every page title, the subtitle first says what the page offers. On `/coaching/` it is one sentence; where and in which language to meet "does not fit" there. [Otakar, 2027-01-01] The invitation and the lake are at the very end, without a link to the riddles or a second invitation there. [Otakar, 2027-01-01] The menu starts on the left. The sky of the forest is the page itself, so there is a light and a dark version. [Otakar, 2026-12-30]

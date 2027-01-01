@@ -29,7 +29,7 @@ If Otakar tells you something of this kind, use it in the conversation only and 
 | `code/pages/`, `code/layouts/`, `code/includes/`, `code/style/`, `code/fonts/` | Pages, layout, style and fonts. Each page sets its address with `permalink` |
 | `code/studio/` | Tools: build, checks, screenshots, painting code, and the script behind the forms (`inbox.gs`, set up as in `inbox.md`) |
 
-The folder decides the licence: `code/` is MIT, everything else is CC BY-SA 4.0. Put new texts and images in `content/`, new code in `code/`, and nothing new at the top level. Folders that should not be on the website go into `exclude` in `_config.yml`. `code/pages/coach.html` only forwards to `/coaching/`, the address before 2026-12-29, and `write.html` to `/contact/`; keep both.
+The folder decides the licence: `code/` is MIT, and everything else is CC BY-SA 4.0. Put new texts and images in `content/`, new code in `code/`, and nothing new at the top level. Folders that should not be on the website go into `exclude` in `_config.yml`. `code/pages/coach.html` only forwards to `/coaching/`, the address before 2026-12-29, and `write.html` to `/contact/`; keep both.
 
 ## How a change happens
 

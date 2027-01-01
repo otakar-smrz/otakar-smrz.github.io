@@ -66,6 +66,6 @@ scenes.sign=sign(1200);
 const logo=(px,w)=>[px,51,()=>{const Q=356,X=292,Y=107,Z=332;g.scale(px/Q,px/Q);g.translate(12-X,16-Y);
   for(let i=0;i<5;i++){const P=thread(i),inside=([x,y])=>x>X&&x<X+Z&&y>Y&&y<Y+Z,a=P.findIndex(inside);let b=a;while(inside(P[b]))b++;const T=[];for(let k=a;k<b;k++)T.push(P[k],[(P[k][0]+P[k+1][0])/2,(P[k][1]+P[k+1][1])/2]);brush(T,w,i===2?deep():ink())}
   note(566,181,17);note(590,236,17)},px];
-scenes.home=logo(160,19);scenes.logo=logo(1200,17);
+scenes.home=logo(200,19);scenes.logo=logo(1200,17);scenes.mark=logo(1200,17);
 window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return /^(sign|logo)$/.test(name)?c.toDataURL('image/png'):c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
 </script>

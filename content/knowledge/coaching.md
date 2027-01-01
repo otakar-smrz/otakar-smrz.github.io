@@ -4,7 +4,7 @@ In Otakar's own published words where possible. [LinkedIn post and services page
 
 ## For whom
 
-People with a personal or professional challenge. Personal, career and executive coaching. The page offers it, and does not look for clients for the training. [Otakar, 2026-12-30] Otakar does not need to know their field or their story.
+People with a personal or professional challenge. Personal, career and executive coaching. The page offers it and does not look for clients for the training. [Otakar, 2026-12-30] Otakar does not need to know their field or their story.
 
 ## The questions people carry
 

@@ -1,14 +1,14 @@
 # Greetings, in page order. Every sentence has its English translation, shown on hover or tap.
 title: "Tongues"
 lead: "Four languages, four seasons, four riddles."
-hint: "Hover over a sentence, or tap it, to read it in English."
+hint: "Hover over a sentence or tap it to read it in English."
 # After the riddles: how they lead to the other pages
 after:
   - title: "Four answers in one conversation"
-    text: "An echo, knowledge that grows when you share it, silence, and your name. In coaching, you can meet all four."
+    text: "An echo, knowledge that grows when you share it, silence and your name. In coaching, you can meet all four."
     link: {text: "About the coaching", url: "/coaching/"}
   - title: "A word found in a song"
-    text: "In a Czech song I play, the frowning sky is a <i lang='cs'>zlopověstné</i> sign. I took the word for an invention, until I found it in a dictionary."
+    text: "In a Czech song I play, the frowning sky is a <i lang='cs'>zlopověstné</i> sign. I took the word for an invention until I found it in a dictionary."
     link: {text: "The song, its door bell and its thunder", url: "/music/#stari"}
 list:
   - lang: cs
@@ -18,14 +18,14 @@ list:
     alt: "Painting of a snowy hillside in winter, with a castle ruin on two rocks, firs and a rowan with orange berries"
     riddle:
       - text: "Kdo umí všechny jazyky, ale nikdy nepromluví první?"
-        en: "Who knows every language, but never speaks first?"
+        en: "Who knows every language but never speaks first?"
     intro:
       - text: "Ozvěna!"
         en: "An echo!"
       - text: "Já jsem Otakar."
         en: "And I am Otakar."
       - text: "Taky vás rád nechám mluvit, jen se občas na něco zeptám."
-        en: "I am happy to let you talk too, I will just ask something now and then."
+        en: "I am happy to let you talk too, and I will just ask something now and then."
       - text: "Česky nebo anglicky."
         en: "In Czech or English."
   - lang: ar
@@ -35,7 +35,7 @@ list:
     alt: "Painting of a summer night in the desert: the constellations of Altair, Vega and Deneb, joined by thin lines, and the Milky Way above dunes and distant rocks"
     riddle:
       - text: "ما الشيء الذي كلما أعطيت منه زاد؟"
-        en: "What grows, the more of it you give away?"
+        en: "What grows the more of it you give away?"
     intro:
       - text: "المعرفة!"
         en: "Knowledge!"

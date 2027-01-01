@@ -12,10 +12,10 @@ groups:
         title: "Boléro"
         by: "Maurice Ravel"
         question: "What keeps changing while the drum stays the same?"
-        answer: "The colours. The drum repeats one rhythm from beginning to end, and two melodies take turns above it. Each time other instruments play them, a little louder. Close to the end even the key changes, for a few bars."
+        answer: "The colours. The drum repeats one rhythm from beginning to end, and two melodies take turns above it. Each time other instruments play them, a little louder. Close to the end, even the key changes for a few bars."
         notes:
           - "There is a true story behind it. Ravel's father was an engineer and took his sons to see factories. His Basque mother sang him to sleep with Spanish songs. So you can hear a clockwork, or machines at work, and a lullaby at the same time."
-          - "I have known Boléro since I was a child, and I heard something else. I imagined an oriental caravan, coming closer and closer, until it enters a medieval city through the gates in its walls. Maybe it was the <a href='https://en.wikipedia.org/wiki/Marco_Polo_(1982_TV_series)'>Marco Polo series</a> on television. And the trombones at the very end were elephants, raising their trunks and roaring. Ravel was born near the Pyrenees, though, so perhaps they were Hannibal's."
+          - "I have known Boléro since I was a child, and I heard something else. I imagined an oriental caravan, coming closer and closer, until it enters a medieval city through the gates in its walls. Maybe it was the <a href='https://en.wikipedia.org/wiki/Marco_Polo_(1982_TV_series)'>Marco Polo series</a> on television. And the trombones at the very end were elephants raising their trunks and roaring. Ravel was born near the Pyrenees, though, so perhaps they were Hannibal's."
         listen: {text: "Alondra de la Parra with the WDR Symphony Orchestra", url: "https://www.youtube.com/watch?v=cmNEvSFWftc"}
         more:
           - {text: "The true story: classical music meets the machine, by Classics Explained", url: "https://www.youtube.com/watch?v=1tSvt8vPihc"}
@@ -50,9 +50,9 @@ groups:
         lang: cs
         by: "Petr Hapka, words by Michal Horáček"
         question: "What is the weather like, and who is at the door?"
-        answer: "The title means Old Age. I like to think there is a door bell and a thunder in the composition, both played on the piano. The prelude opens with a C chord over C3, and then the bell rings, E3 G2. After a single C3 comes the thunder, a strong C2 under the same chord, just before the sky begins to frown. Later the bell is back, between two lines of the song: <i lang='cs'>a k tomu někdo zazvoní</i>, and then somebody rings, ends on D4, the piano rings E4 C4, and only then the voice goes on, <i lang='cs'>tak naléhavě</i>, so urgently."
+        answer: "The title means Old Age. I like to think there is a door bell and a thunder in the composition, both played on the piano. The prelude opens with a C chord over C3, and then the bell rings, E3 G2. After a single C3 comes the thunder, a strong C2 under the same chord, just before the sky begins to frown. Later the bell is back, between two lines of the song: <i lang='cs'>a k tomu někdo zazvoní</i> (and then somebody rings) ends on D4, the piano rings E4 C4, and only then the voice goes on: <i lang='cs'>tak naléhavě</i> (so urgently)."
         notes:
-          - "One word to notice: the frowning sky is a <a href='https://ssjc.ujc.cas.cz/search.php?heslo=zlo'><i lang='cs'>zlopověstné</i></a> sign. I thought the word was invented, merging <i lang='cs'>zlé znamení</i>, a bad omen, and <i lang='cs'>pověstné</i>, proverbial. I have just learned that it exists in a dictionary."
+          - "One word to notice: the frowning sky is a <a href='https://ssjc.ujc.cas.cz/search.php?heslo=zlo'><i lang='cs'>zlopověstné</i></a> sign. I thought the word was invented, merging <i lang='cs'>zlé znamení</i> (a bad omen) and <i lang='cs'>pověstné</i> (proverbial). I have just learned that it exists in a dictionary."
         listen: {text: "A piano version where you can watch the hands and the keys", url: "https://www.youtube.com/watch?v=AUPZRiRcneY"}
         original: {text: "The original with lyrics", url: "https://www.youtube.com/watch?v=jMqlDm3xSqM"}
         more:

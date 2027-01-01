@@ -5,13 +5,13 @@ stories:
   - title: "Subtitles that keep up with the speaker"
     text: "When a talk is recognised and translated live, the text keeps changing as the speaker goes on. For the European Live Translator, I wrote the part that turns this flow into subtitles people can read, in many languages at once."
   - title: "Reading less to know more"
-    text: "Scientists in drug discovery have more to read than anyone can. I started and led a group that sat down with them, built working prototypes, and shaped a platform for finding and connecting what matters."
+    text: "Scientists in drug discovery have more to read than anyone can. I started and led a group that sat down with them, built working prototypes and shaped a platform for finding and connecting what matters."
   - title: "Asking a graph"
-    text: "My team joined knowledge graphs, forecasts and language models, so that people could ask questions about a market in their own words. What began as prototypes became services."
+    text: "My team joined knowledge graphs, forecasts and language models so that people could ask questions about a market in their own words. What began as prototypes became services."
   - title: "Who is this text about?"
-    text: "The same name can mean a person, a town or a football club. With a small research team, I worked on a system that tells them apart, and on making web search more relevant."
+    text: "The same name can mean a person, a town or a band. With a small research team, I worked on a system that tells them apart, and on making web search more relevant."
 now_title: "And now"
-now: "I work on giving AI agents the context they need: what a business knows, how it decides, and where each answer comes from."
+now: "I work on giving AI agents the context they need: what a business knows, how it decides and where each answer comes from."
 projects_title: "Projects you can open"
 projects:
   - {name: "Website", url: "https://github.com/otakar-smrz/otakar-smrz.github.io", what: "This very one, an open-source agentic coding and creative arts experiment."}
