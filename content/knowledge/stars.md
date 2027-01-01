@@ -12,7 +12,7 @@ One night is just long enough for this around the beginning of August. The paint
 
 | Painting | When | What is there |
 |---|---|---|
-| `desert-east` | about 19:40, facing east, at dusk | Vega 57° high, Altair 37°, Deneb 34°. The moon is not up yet; the last light comes from behind you |
+| `desert-east` | about 19:40, facing east, at dusk | Vega 57° high, Altair 37°, Deneb 34°. The moon is not up yet; the last light comes from behind you, and the east has no glow [Otakar, 2027-01-01] |
 | `desert` | about 3:45, facing west | Deneb 40°, Altair 22°, Vega 16°, the tail of the Eagle 6° |
 | `desert-orion` | the same minute, facing east | Aldebaran 32°, Rigel 14°, Betelgeuse 11°, Saiph 6° |
 

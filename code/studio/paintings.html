@@ -75,14 +75,14 @@ const arch=(x,y,w,h)=>`M${x-w/2} ${y}V${y-h*.52}C${x-w*.62} ${y-h*.8} ${x-w*.22}
 const el=(x,y,a,b,c)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,a,b,0,0,7);g.fill()};
 
 // Arabic: a summer night in the desert, stars over dunes and far rocks
-const [view,ground]=location.hash.slice(1).split('/'),sky=SKIES[view]||SKIES.desert,orion=view=='desert-orion',ridge=ground?ground=='ridge':/east|orion/.test(view),MW=sky.milkyway,dusk=view=='desert-east'; // at dusk the moon is not up yet: a lighter sky, softer shadows
+const [view,ground]=location.hash.slice(1).split('/'),sky=SKIES[view]||SKIES.desert,orion=view=='desert-orion',ridge=ground?ground=='ridge':/east|orion/.test(view),MW=sky.milkyway,dusk=view=='desert-east'; // at dusk the moon is not up yet: softer shadows, and no glow in the east, opposite the sunset
 small('ar',23);g.fillStyle='#2e0a52';g.fillRect(0,0,W,H);g.save();g.scale(1,1.16);
-for(let i=0;i<150;i++){const y=r(-20,470),v=y/450+(dusk?.11:0);st(r(-20,W+20),y,r(180,380),-.1+r(-.12,.12),r(36,70),pick(v<.3?['#2e0a52','#260746','#3a0c68']:v<.6?['#3a0c68','#4b0082','#47127a']:v<.82?['#5b2a8c','#6d3d9c','#7440a3']:['#8f5a9c','#a9688f','#c98a86']),.85,8)}
+for(let i=0;i<150;i++){const y=r(-20,470),v=y/450+(dusk?.06:0);st(r(-20,W+20),y,r(180,380),-.1+r(-.12,.12),r(36,70),pick(v<.3?['#2e0a52','#260746','#3a0c68']:v<.6?['#3a0c68','#4b0082','#47127a']:v<.82?['#5b2a8c','#6d3d9c','#7440a3']:dusk?['#7440a3','#6d3d9c','#7f58ab']:['#8f5a9c','#a9688f','#c98a86']),.85,8)}
 g.restore();
 // the real sky from skies.js: Milky Way, brushed lines of the figures, then stars. The address says which: #desert, #desert-east or #desert-orion; add /dunes or /ridge to try the other land
-for(let i=0;i<110;i++){const u=R()*(MW.length-1.001),k=u|0,[a,b]=[MW[k],MW[k+1]],t=u-k,o=r(-1,1),A=Math.atan2(b[1]-a[1],b[0]-a[0]);st(a[0]+(b[0]-a[0])*t-Math.sin(A)*o*62,a[1]+(b[1]-a[1])*t+Math.cos(A)*o*62,r(60,150),A+r(-.15,.15),r(14,34),pick(['#7440a3','#8f6bb8','#5b2a8c','#a98acb']),(orion?.24:dusk?.2:.34)*(1-Math.abs(o)*.6)*(a[1]+(b[1]-a[1])*t>(dusk?330:395)?.25:1),8)}
+for(let i=0;i<110;i++){const u=R()*(MW.length-1.001),k=u|0,[a,b]=[MW[k],MW[k+1]],t=u-k,o=r(-1,1),A=Math.atan2(b[1]-a[1],b[0]-a[0]);st(a[0]+(b[0]-a[0])*t-Math.sin(A)*o*62,a[1]+(b[1]-a[1])*t+Math.cos(A)*o*62,r(60,150),A+r(-.15,.15),r(14,34),pick(['#7440a3','#8f6bb8','#5b2a8c','#a98acb']),(orion?.24:dusk?.2:.34)*(1-Math.abs(o)*.6)*(a[1]+(b[1]-a[1])*t>395?.25:1),8)}
 for(const [a,b,c,d] of sky.lines){const l=Math.hypot(c-a,d-b),A=Math.atan2(d-b,c-a),n=Math.ceil((l-16)/46);for(let i=0;i<n;i++){const t=(8+(l-16)*(i+.5)/n)/l;st(a+(c-a)*t,b+(d-b)*t,(l-16)/n-3,A,3,'#d9c2ec',.42,3)}}
-for(const [x,y,m,c,on] of sky.stars){const z=Math.max(1,(on?5.6:4.6)-m*(on?.75:.7)),h=['#fffaf0','#ffe7c2','#ffb95a'][c];if(m<1.4){for(const a of [0,1.57])st(x,y,(on?44:30)-m*7,a+.12,4,h,.95,3);el(x,y,5.4,5.4,h)}else{g.globalAlpha=on?1:r(.55,.9)*(y>400?.7:1);el(x,y,z,z,h);g.globalAlpha=1}}
+for(const [x,y,m,c,on] of sky.stars){if(dusk&&!on&&m>4.7)continue;const z=Math.max(1,(on?5.6:4.6)-m*(on?.75:.7)),h=['#fffaf0','#ffe7c2','#ffb95a'][c];if(m<1.4){for(const a of [0,1.57])st(x,y,(on?44:30)-m*7,a+.12,4,h,.95,3);el(x,y,5.4,5.4,h)}else{g.globalAlpha=on?1:r(.55,.9)*(y>400?.7:1);el(x,y,z,z,h);g.globalAlpha=1}}
 s=3445667051;// the land stays the same under any sky
 const N1=['#7440a3','#8f5a9c','#6d3d9c'],N2=['#3a0c68','#47127a','#2e0a52'];
 const dune=(body,shade,lit,dark,a,b,y0)=>{clip(body,()=>{g.fillStyle=lit[0];g.fillRect(0,0,W,H);fill(lit,-20,y0,W+20,H,64,a,[120,280],[22,44],.85)});clip(shade,()=>{g.fillStyle=dark[0];g.fillRect(0,0,W,H);fill(dark,-20,y0,W+20,H,64,b,[110,240],[22,44],.9)})};
@@ -98,12 +98,12 @@ dune('M-10 660C90 640 190 640 300 668S520 720 620 740H-10Z','M300 668C250 690 28
 // ripples in the sand
 for(let i=0;i<26;i++){const x=r(20,620),y=r(592,650);st(x,y-(x-300)*.05,r(50,120),-.12+r(-.05,.05),r(3,6),pick(['#d97f35','#ffe2a8','#c9703a']),.6,4)}
 g.restore()}else{// facing east: the moonlight comes from the right, or at dusk the last light from behind you
-const far=dusk?['#a9688f','#b57a9a','#9a6aa8']:['#7440a3','#6d3d9c','#8f5a9c'],near=dusk?['#7f58ab','#8f5a9c','#8f6bb8','#a9688f']:['#4b0082','#5b2a8c','#47127a','#6d3d9c'],front=dusk?near:['#5b2a8c','#7440a3','#4b0082'];
-fill(['#a9688f','#c98a86','#8f5a9c'],-20,478,W+20,516,22,0,[160,320],[14,26],.8);
+const N3=['#5b2a8c','#4b0082','#47127a'],far=dusk?['#8f5a9c','#7f58ab','#8f6bb8']:['#7440a3','#6d3d9c','#8f5a9c'],near=dusk?['#6d3d9c','#7440a3','#5b2a8c','#7f58ab']:['#4b0082','#5b2a8c','#47127a','#6d3d9c'],front=dusk?near:['#5b2a8c','#7440a3','#4b0082'];
+fill(dusk?['#7440a3','#7f58ab','#8f6bb8']:['#a9688f','#c98a86','#8f5a9c'],-20,478,W+20,516,22,0,[160,320],[14,26],.8);
 // a long flat table mountain and one lone rock
-crag([[-60,560],[-50,486],[20,470],[120,468],[168,474],[196,484],[236,490],[262,512],[300,560]],N2,N1,150,1);
-crag([[806,560],[816,500],[826,462],[842,446],[858,450],[866,470],[884,482],[900,520],[912,560]],N2,N1,852,1);
-fill(['#a9688f','#8f5a9c','#c98a86'],-20,520,W+20,534,16,0,[160,320],[10,20],.8);
+crag([[-60,560],[-50,486],[20,470],[120,468],[168,474],[196,484],[236,490],[262,512],[300,560]],N2,dusk?N3:N1,150,1);
+crag([[806,560],[816,500],[826,462],[842,446],[858,450],[866,470],[884,482],[900,520],[912,560]],N2,dusk?N3:N1,852,1);
+fill(dusk?['#7f58ab','#8f6bb8','#8f5a9c']:['#a9688f','#8f5a9c','#c98a86'],-20,520,W+20,534,16,0,[160,320],[10,20],.8);
 // low dunes far away, then one great ridge that winds towards the horizon
 dune('M-10 540C120 520 240 516 360 528S620 546 760 528S920 522 970 528V730H-10Z','M-10 540C120 520 240 516 300 521C270 536 210 540 150 556C90 570 40 574 -10 590Z',['#e0955a','#d98a55','#eeb070','#c97a62'],far,.06,-.3,515);
 dune('M-10 622C90 606 200 572 300 548C340 538 372 533 398 536C480 546 640 584 780 580S930 568 970 562V730H-10Z','M398 536C372 533 340 538 300 548C200 572 90 606 -10 622V730H610C600 690 500 676 440 644C380 612 436 580 398 536Z',['#f2a94e','#ffb95a','#e88f3e','#ffcf86'],near,.12,-.3,530);

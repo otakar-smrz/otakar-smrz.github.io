@@ -10,7 +10,7 @@ const orion = { figures: ['Ori', 'Tau'], names: { Betelgeuse: 27989, Rigel: 2443
 // One real night, 2 to 3 August 2026: the triangle rises at dusk; before dawn it sets while Orion rises.
 // lst: sidereal time in hours; az: direction of view, 90 is east; cx: where that direction is in the picture; alt0: middle of the view in degrees; k: pixels per degree
 const views = {
-  'desert-east': { lst: 16.35, az: 76, cx: 480, alt0: 30, k: 7.9, ...triangle }, // facing east, about 19:40
+  'desert-east': { lst: 16.35, az: 80, cx: 480, alt0: 30, k: 7.3, ...triangle }, // facing east, about 19:40
   desert: { lst: .5, az: 289, cx: 480, alt0: 22, k: 10.2, ...triangle }, // facing west, about 3:45
   'desert-orion': { lst: .5, az: 92, cx: 470, alt0: 22, k: 10.2, ...orion }, // turned around, the same minute
 };
