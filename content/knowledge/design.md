@@ -2,7 +2,7 @@
 
 ## Pages
 
-Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29] Otakar's full name in the menu "eats up space" [Otakar, 2027-01-01], so the logo leads home: a square piece of `untangle`, which Otakar cropped. "I like the golden line breaks down, and so does the top one." The golden line must not return on the right, which was "illogical"; its gold comes back as two notes at the top right. `home.webp` is for the menu, `content/images/logo.png` and `logo-dark.png` are large and without background. Smoother redrawings without the break were less liked.
+Each page has one purpose, its own address and its own scenery. [2026-12-28] The address matches the menu exactly, and names an activity rather than labels a person: Coaching, Tongues, Music, Career, Contact, in this order. [Otakar, 2026-12-29] Otakar's full name in the menu "eats up space" [Otakar, 2027-01-01], so the logo leads home: a square piece of `untangle`, which Otakar cropped. "I like the golden line breaks down, and so does the top one." The golden line must not return on the right, which was "illogical"; its gold comes back as two notes at the top right, in the spaces between the lines, not on them. `home.webp` is for the menu, `content/images/logo.png` and `logo-dark.png` are large and without background. Smoother redrawings without the break were less liked.
 
 Otakar's sign, `content/images/sign.png` and `sign-dark.png`, is for other uses, "as a signature maybe": handwriting on a stave, with two notes as its dots, after a crop of `letters`.
 

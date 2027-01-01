@@ -63,8 +63,8 @@ const sign=px=>[px,9,()=>{g.scale(px/300,px/300);
 scenes.sign=sign(1200);
 // the logo: a square of the tangle from 292, 107. Each thread stops where it first leaves it, so the golden one does not come back; notes bring the gold back instead
 const logo=(px,w)=>[px,51,()=>{const Q=356,X=292,Y=107,Z=332;g.scale(px/Q,px/Q);g.translate(12-X,16-Y);
-  const at=[];for(let i=0;i<5;i++){const P=thread(i),inside=([x,y])=>x>X&&x<X+Z&&y>Y&&y<Y+Z,a=P.findIndex(inside);let b=a;while(inside(P[b]))b++;const T=at[i]=[];for(let k=a;k<b;k++)T.push(P[k],[(P[k][0]+P[k+1][0])/2,(P[k][1]+P[k+1][1])/2]);brush(T,w,i===2?deep():ink())}
-  for(const [i,x] of [[1,556],[3,586]]){let k=at[i].length-1;while(at[i][k][0]>x)k--;note(...at[i][k],18)}},px];
+  for(let i=0;i<5;i++){const P=thread(i),inside=([x,y])=>x>X&&x<X+Z&&y>Y&&y<Y+Z,a=P.findIndex(inside);let b=a;while(inside(P[b]))b++;const T=[];for(let k=a;k<b;k++)T.push(P[k],[(P[k][0]+P[k+1][0])/2,(P[k][1]+P[k+1][1])/2]);brush(T,w,i===2?deep():ink())}
+  note(566,181,17);note(590,236,17)},px];
 scenes.home=logo(160,19);scenes.logo=logo(1200,17);
 window.paint=(name,d)=>{const [H,s,f,w]=scenes[name],c=document.createElement('canvas');c.width=w||W;c.height=H;g=c.getContext('2d');seed=s;dark=d;f();return /^(sign|logo)$/.test(name)?c.toDataURL('image/png'):c.toDataURL('image/webp',.82)};window.names=Object.keys(scenes);
 </script>
