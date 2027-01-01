@@ -4,34 +4,33 @@ layout: default
 title: Coaching
 # The text is in content/words/. This file only arranges it.
 ---
-{% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="hero">
+{% assign site_ = site.data.site %}{% assign en = site.data.en %}{% assign cs = site.data.cs %}<header class="open">
   <nav>{% include menu.html %}</nav>
   <script src="/code/style/language.js?v={{ site.time | date: '%s' }}"></script>
-  <div class="say">
-    <h1 class="define" lang="en">{% include pill.html now=en.title or=cs.or other=cs.title to="cs" %} {{ en.definition }}</h1>
-    <h1 class="define" lang="cs">{% include pill.html now=cs.title or=en.or other=en.title to="en" %} {{ cs.definition }}</h1>
+  <div class="verse">
+    <h1 class="define" lang="en">{% include pill.html now=en.title or=cs.or other=cs.title to="cs" %} {{ en.heading }}</h1>
+    <h1 class="define" lang="cs">{% include pill.html now=cs.title or=en.or other=en.title to="en" %} {{ cs.heading }}</h1>
+    <p class="define" lang="en">{{ en.definition }}</p>
+    <p class="define" lang="cs">{{ cs.definition }}</p>
   </div>
+  {% include lines.html name="untangle" height="560" %}
 </header>
-{% include lines.html name="untangle" height="560" %}
 <main>
-{% if site_.training_url != "" %}{% capture qed %}<a href="{{ site_.training_url }}">QED&nbsp;GROUP</a>{% endcapture %}{% else %}{% assign qed = "QED&nbsp;GROUP" %}{% endif %}<section class="band both">
-{% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article lang="{{ code }}">
-    <ul class="asks">
+{% if site_.training_url != "" %}{% capture qed %}<a href="{{ site_.training_url }}">QED&nbsp;GROUP</a>{% endcapture %}{% else %}{% assign qed = "QED&nbsp;GROUP" %}{% endif %}{% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}<article class="verse" lang="{{ code }}">
+  <ul class="asks">
 {% for q in t.questions %}      <li>{{ q }}</li>
-{% endfor %}    </ul>
-{% for p in t.about %}    <p>{{ p | replace: "QED GROUP", qed }}</p>
-{% endfor %}    <p class="go"><a href="/contact/?why=Coaching#{{ code }}">{{ t.ask }}</a></p>
-    <h2>{{ t.growth_title }}</h2>
-{% for p in t.growth %}    <p>{{ p }}</p>
-{% endfor %}    <ul class="courses">
+{% endfor %}  </ul>
+{% for p in t.about %}  <p>{{ p | replace: "QED GROUP", qed }}</p>
+{% endfor %}  <h2><a href="/contact/?why=Coaching#{{ code }}">{{ t.ask }}</a></h2>
+{% for p in t.growth %}  <p>{{ p }}</p>
+{% endfor %}  <ul class="courses">
 {% for c in t.courses %}      <li><b>{{ c.what }}</b><br>{{ c.who }}, {{ c.year }}</li>
-{% endfor %}    </ul>
-    <p>{{ t.books }}</p>
-  </article>
-{% endfor %}</section>
-<section class="last" id="talk">
-  <p lang="en"><a class="button" href="/contact/?why=Coaching#en">{{ en.talk }}</a></p>
-  <p lang="cs"><a class="button" href="/contact/?why=Coaching#cs">{{ cs.talk }}</a></p>
-  <picture><source srcset="/content/images/paintings/{{ site_.end_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.end_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.end_painting.alt | escape }}"></picture>
+{% endfor %}  </ul>
+  <p>{{ t.books }}</p>
+</article>
+{% endfor %}<section class="verse" id="talk">
+  <a class="button" href="/contact/?why=Coaching#en" lang="en">{{ en.talk }}</a>
+  <a class="button" href="/contact/?why=Coaching#cs" lang="cs">{{ cs.talk }}</a>
 </section>
+<picture class="lake"><source srcset="/content/images/paintings/{{ site_.end_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.end_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.end_painting.alt | escape }}"></picture>
 </main>

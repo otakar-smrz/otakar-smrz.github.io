@@ -69,7 +69,7 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   assert.equal(await title(), 'Coaching nebo koučování?'); assert.equal(await l.locator('h1:visible').count(), 1);
   await l.keyboard.press('Enter'); assert.equal(await title(), 'Koučování or coaching?');
   assert.equal(await l.locator('a[href^="/contact/?why="]:visible').count(), 2);
-  await l.click('.last .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
+  await l.click('#talk .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
   // The address before 2027-01-01
   await l.goto(site + '/write/?about=music'); await l.waitForURL('**/contact/?why=music'); assert.equal(await on(l), 'Music');
   // The chosen language holds across the pages, and when going back

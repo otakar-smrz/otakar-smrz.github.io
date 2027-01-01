@@ -15,18 +15,12 @@ p{margin:0 0 1em;max-width:56ch}
 a{color:var(--link);text-underline-offset:.25em}
 a:focus-visible{outline:3px solid var(--lake);outline-offset:4px;border-radius:8px}
 .button{display:inline-block;background:var(--lake);color:#fff;font-weight:700;text-decoration:none;padding:13px 30px;border-radius:99px}
-.hero{text-align:center}
 nav{text-align:left;display:flex;flex-wrap:wrap;gap:0 24px;justify-content:space-between;align-items:center;padding:12px max(6vw,20px);font-weight:700}
 nav div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 20px}
 nav a{color:var(--link);padding:8px 0;text-decoration:none}
 nav a:hover{text-decoration:underline}
-.hero .say{position:relative;z-index:1;padding:clamp(20px,3vw,40px) 20px 0}
-.say p{text-wrap:balance;margin-inline:auto;max-width:44ch;font-size:clamp(19px,1.8vw,22px);line-height:1.5}
-.last{text-align:center}
-.last p{margin:0 auto;position:relative;z-index:1}
-.last img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%}
-.both{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:64px clamp(32px,6vw,80px)}
-.asks{list-style:none;margin:28px 0 36px;padding:0;display:grid;gap:12px;justify-items:start}
+.lake img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%}
+.asks{list-style:none;max-width:680px;margin:0 0 40px;font-size:clamp(19px,1.7vw,22px);padding:0;display:grid;gap:12px;justify-items:start}
 .asks li{background:var(--leaf);border-radius:26px 26px 26px 6px;padding:14px 24px;line-height:1.4}
 .asks li:nth-child(even){justify-self:end;border-radius:26px 26px 6px 26px}
 [lang=cs] .asks li{background:var(--lilac)}
@@ -57,12 +51,16 @@ nav a:hover{text-decoration:underline}
 .verse h1{font-size:clamp(46px,9vw,124px);font-weight:800;line-height:1;letter-spacing:-.025em;margin:.35em 0 .3em}
 .verse h2{font-size:clamp(31px,4.6vw,60px);font-weight:800;line-height:1.08;letter-spacing:-.015em;margin-bottom:.4em}
 .verse p{font-size:clamp(20px,1.9vw,25px);line-height:1.5;max-width:34em;margin-bottom:.7em}
-.verse p a{font-weight:700;text-decoration-thickness:3px;text-decoration-color:#ffa500}
+.verse p a,.verse dt a,.verse h2 a{font-weight:700;text-decoration-thickness:3px;text-decoration-color:#ffa500}
+/* A question as a heading, which leads to the form */
+.verse h2 a{font-weight:inherit;text-decoration-thickness:.09em;text-underline-offset:.18em}
+article.verse h2{margin-top:1em}
 .lines{display:block}
 .lines img{display:block;width:100%;height:clamp(190px,24vw,430px);object-fit:cover;object-position:38% 50%}
 .hills img{height:clamp(250px,31vw,600px);margin-top:-2vw;object-position:62% 50%}
 .open img{height:clamp(130px,16vw,280px)}
 .open .hills img{height:clamp(250px,31vw,600px)}
+.open .untangle img{height:clamp(190px,24vw,430px)}
 .open .together img{height:clamp(190px,20vw,360px)}
 picture.open img{object-position:88% 50%}
 /* Linked in the stave: the lines of the portrait lead to the link */
@@ -75,8 +73,8 @@ picture.open img{object-position:88% 50%}
 .verse:last-child{padding-bottom:80px}
 .story{padding-block:clamp(22px,2.6vw,36px)}
 .story h2{font-size:clamp(27px,3.2vw,42px)}
-dl{margin:0;display:grid;gap:20px}
-dt{font-weight:700;font-size:23px}
+dl{margin:0;display:grid;gap:20px;font-size:clamp(20px,1.9vw,25px);line-height:1.5;max-width:34em}
+dt{font-weight:700}
 dd{margin:0}
 @media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}}
 /* Music: a question first, the answer on a tap */
@@ -125,20 +123,13 @@ details p{margin-top:.5em}
 .done{font-size:clamp(23px,2.6vw,32px);font-weight:700;outline:none}
 /* Coaching and contact in one language at a time; language.js sets data-lang */
 [data-lang=en] main [lang=cs]:not(.keep),[data-lang=cs] main [lang=en]:not(.keep),[data-lang=en] .define.define[lang=cs],[data-lang=cs] .define.define[lang=en],[data-lang] main .between{display:none}
-.say h1{font-size:clamp(34px,5.6vw,72px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:13em;margin:0 auto .4em}
 .pill{display:flex;align-items:center;width:fit-content;margin:0 auto .45em;padding:.16em;border-radius:99px;background:#eadff3;font-size:clamp(17px,5.5vw,60px);line-height:1.2;letter-spacing:-.01em;white-space:nowrap}
 .pill b{color:var(--dusk);padding:.26em .65em;border-radius:99px;background:#ffa500;font-weight:800}
 .pill a{padding:.26em .7em .26em .45em;border-radius:99px;color:var(--dusk);font-weight:600;text-decoration:none}
 .pill a:hover{color:#5b2a8c;text-decoration:underline}
-[data-lang] .both{display:block}
-[data-lang] .both article{max-width:680px;margin:0 auto}
-.both .asks{margin-top:0}
-.both h2{margin-top:1.4em}
-.courses{list-style:none;margin:0 0 1.2em;padding:0;display:grid;gap:14px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));font-size:17px;line-height:1.45}
+.courses{list-style:none;margin:0 0 1.2em;padding:0;display:grid;gap:14px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));font-size:clamp(18px,1.6vw,21px);line-height:1.45;max-width:850px}
 .courses li{padding-left:16px;border-left:3px solid #ffa500}
 .verse .pill{margin-left:0}
 .verse h1 .pill{margin-bottom:.5em}
-.go{font-weight:700}
-.go a{text-decoration-thickness:3px;text-decoration-color:#ffa500}
 @media(max-width:600px){nav{font-size:clamp(13px,4vw,16px)}.menu{gap:0 2.4vw;flex-wrap:nowrap}nav{padding-inline:max(4.5vw,12px)}.menu .home img{width:32px;height:32px}}
 @media(max-width:350px){.menu .home img{width:28px;height:28px}.menu{gap:0 1.8vw}}

@@ -1,9 +1,10 @@
 # English text of the page. Rules for wording: content/knowledge/voice.md
 # The title begins with a pill, the switch between the languages: "Coaching nebo koučování?" in English, "Koučování or coaching?" in Czech
-definition: "A fresh look at the change you seek"
+heading: "A fresh look"
+definition: "A creative partnership for the change you seek."
 title: "Coaching"
 or: "or"
-# Two invitations to the contact page: at the end with the lake, and after the training
+# Two invitations to the contact page: at the end with the lake, and as a heading after the training
 talk: "Let's talk"
 ask: "What change do you seek?"
 questions:
@@ -19,7 +20,6 @@ about:
   - "It is a creative partnership in which we are equals and talk openly. I bring my full attention, and offer approaches and methods. You discover your own needs, and find out what to change and how. You strengthen your motivation, and take responsibility for your own steps."
   - "I'm Otakar. I offer personal, career and executive coaching. I have led diverse innovation teams and supported others in their own growth, and I build on that experience and on earlier courses."
   - "I am completing my coach training at QED GROUP, accredited by EMCC and the Czech Ministry of Education. We are a dozen peer coaches, with five coaches as trainers. We coach each other and learn from each other's experience. Supervision and self-reflection are part of it, and so are a case study and a personal profile as a coach."
-growth_title: "Leadership and growth"
 growth:
   - "I have led multicultural and multidisciplinary teams, and worked in both academia and business, in the USA and Qatar too. I have built teams from zero to more than ten people, and helped others grow into leaders. In many interviews, I looked for how people work with others as much as for what they know. I have led negotiations and difficult conversations, with mutual respect."
   - "I keep learning, and I want to use it in leading teams and developing business as well. These courses have shaped me:"
