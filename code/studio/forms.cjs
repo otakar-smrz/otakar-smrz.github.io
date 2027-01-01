@@ -50,7 +50,7 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   const on = p => p.evaluate(() => [...document.querySelectorAll('[name=why]:checked')].map(x => x.value).join());
   const seen = (p, t) => p.getByText(t, { exact: true }).first().isVisible();
   const c = await open('/contact/?why=Music&why=Coaching#en');
-  assert.equal(await on(c), 'Coaching,Music'); assert(await seen(c, 'What change do you seek? One sentence is enough to start.')); assert(!await seen(c, 'What is on your mind?'));
+  assert.equal(await on(c), 'Coaching,Music'); assert(await seen(c, 'What change do you seek?')); assert(!await seen(c, 'What is on your mind?'));
   await c.click('.form button'); assert.equal(g.rows.length, 1, 'an empty form was sent');
   await c.fill('[name=name]', 'Jana'); await c.fill('[name=email]', visitor);
   await c.click('.form button'); assert.equal(g.rows.length, 1, 'a message without words was sent'); await c.fill('[name=message]', 'Hello\nthere');
@@ -59,7 +59,7 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   let r = g.last(); assert.deepEqual([r.Name, r.Language, r.Interest, r.Message, r.Stage], ["'Jana", "'English", "'Coaching, Music", "'Hello\nthere", 'New']);
   // Topics can be switched off and on by hand, and unknown ones are ignored
   const w = await open('/contact/?why=Nonsense&why=music#cs'); assert.equal(await on(w), 'Music'); assert(await seen(w, 'O čem přemýšlíte?'));
-  await w.click('[value=Music]'); await w.click('[value=Coaching]'); assert.equal(await on(w), 'Coaching'); assert(await seen(w, 'Jakou změnu hledáte? Pro začátek stačí jedna věta.'));
+  await w.click('[value=Music]'); await w.click('[value=Coaching]'); assert.equal(await on(w), 'Coaching'); assert(await seen(w, 'Jakou změnu hledáte?'));
   await w.click('[value=Coaching]'); await w.fill('[name=name]', 'Sam'); await w.fill('[name=email]', visitor); await w.fill('[name=message]', 'Ahoj'); await w.click('.form button'); await w.waitForSelector('.done');
   r = g.last(); assert.deepEqual([r.Interest, r.Language, r.Stage], ['', "'Czech", 'New']); assert.equal(g.mails.length, 2);
   // One language at a time, the switch between them, and the way from coaching to the form in the same language

@@ -34,8 +34,7 @@ description: "A change you seek, an idea to try together, a piece of music, or a
     <p>{% include say.html t=c.private between="<br>" %}</p>
   </form>
   <p class="done" tabindex="-1" hidden>{% include say.html t=c.done between="<br>" %}</p>
-  <p class="else"><a href="{{ site.data.site.contact_url }}">{% include say.html t=c.other %}</a></p>
-  {% include lines.html name="stamp" width="1440" height="1000" alt=c.portrait_alt %}
+  <div class="linked">{% include lines.html name="stamp" width="1440" height="1000" alt=c.portrait_alt %}<p><a href="{{ site.data.site.contact_url }}">{% include say.html t=c.other %}</a></p></div>
   <script src="/code/style/form.js?v={{ site.time | date: '%s' }}" defer></script>
 </section>
 </main>

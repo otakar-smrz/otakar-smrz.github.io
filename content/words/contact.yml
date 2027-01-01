@@ -15,7 +15,7 @@ name: {en: "Your name", cs: "Vaše jméno"}
 email: {en: "Your email", cs: "Váš e-mail"}
 message: {en: "What is on your mind?", cs: "O čem přemýšlíte?"}
 # Asked instead while Coaching is switched on
-change: {en: "What change do you seek? One sentence is enough to start.", cs: "Jakou změnu hledáte? Pro začátek stačí jedna věta."}
+change: {en: "What change do you seek?", cs: "Jakou změnu hledáte?"}
 send: {en: "Send", cs: "Odeslat"}
 private: {en: "Thank you for writing! Only I read your message, and I will reply as soon as I can.", cs: "Děkuji za vaši zprávu! Čtu ji jen já a ozvu se vám co nejdříve."}
 done: {en: "Thank you! I will write to you by email.", cs: "Děkuji! Ozvu se vám e-mailem."}
