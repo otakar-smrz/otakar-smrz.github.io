@@ -10,8 +10,8 @@ title: Coaching
   <div class="verse">
     <h1 class="define" lang="en">{% include pill.html now=en.title or=cs.or other=cs.title to="cs" %} {{ en.heading }}</h1>
     <h1 class="define" lang="cs">{% include pill.html now=cs.title or=en.or other=en.title to="en" %} {{ cs.heading }}</h1>
-    <p class="define" lang="en">{{ en.definition }}</p>
-    <p class="define" lang="cs">{{ cs.definition }}</p>
+    <p class="define" lang="en">{{ en.definition }} {{ en.practical }}</p>
+    <p class="define" lang="cs">{{ cs.definition }} {{ cs.practical }}</p>
   </div>
   {% include lines.html name="untangle" height="560" %}
 </header>
@@ -20,9 +20,9 @@ title: Coaching
   <ul class="asks">
 {% for q in t.questions %}      <li>{{ q }}</li>
 {% endfor %}  </ul>
-{% for p in t.about %}  <p>{{ p | replace: "QED GROUP", qed }}</p>
+{% for p in t.about %}  <p>{{ p }}</p>
 {% endfor %}  <h2><a href="/contact/?why=Coaching#{{ code }}">{{ t.ask }}</a></h2>
-{% for p in t.growth %}  <p>{{ p }}</p>
+{% for p in t.me %}  <p>{{ p | replace: "QED GROUP", qed }}</p>
 {% endfor %}  <ul class="courses">
 {% for c in t.courses %}      <li><b>{{ c.what }}</b><br>{{ c.who }}, {{ c.year }}</li>
 {% endfor %}  </ul>
