@@ -18,7 +18,7 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 ## Ideas
 
-- The stars on `/tongues/`, interactively, from `stars.md`. Proposed: tap a star in the desert to read its Arabic name, meaning and story; then "turn around" to the painting with Orion. It fits the Arabic riddle, whose answer is knowledge that grows when you give it away. `code/studio/skies.js` has the place of each named star.
+- The stars as an interesting topic on the website, anytime later; how to present it is open. [Otakar, 2027-01-01] Material is in `stars.md`. Ideas: tap a star to read its Arabic name, meaning and story; turn around, or wait, to see another sky; follow the Milky Way as one arch. It fits the Arabic riddle, whose answer is knowledge that grows when you give it away. `code/studio/skies.js` has the place of each named star.
 
 - An own domain name.
 - Further pages, each with its own scenery: a mountain stream, a misty meadow, a winter forest.

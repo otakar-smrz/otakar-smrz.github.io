@@ -6,10 +6,15 @@ Meanings and stories are from the English Wikipedia articles on each star, read 
 
 ## Two skies, one summer night
 
-Both are seen from the Arabian desert, at latitude 24° north, around 2 or 3 at night in late August, about half an hour apart. Turn around, and you see the other one.
+Both are seen from the Arabian desert, at latitude 24° north, around 2 or 3 at night in late August.
 
-- `desert`, facing west: the Summer Triangle of Altair, Vega and Deneb goes down, with the Milky Way running through it. On the page: "I prefer B visually." [Otakar, 2026-12-31]
-- `desert-orion`, facing east: Orion rises lying on its side, with Aldebaran above it. Kept for interactive use.
+- `desert`, facing west: the Summer Triangle of Altair, Vega and Deneb goes down, with the Milky Way running through it. Otakar chose it over Orion for how it looks, but has no fixed preference for the western view. [Otakar, 2026-12-31 and 2027-01-01]
+- `desert-orion`, facing east: Orion rises lying on its side, with Aldebaran above it.
+
+The same scenery cannot mean looking east and looking west. [Otakar, 2027-01-01] There are two honest ways to connect the skies:
+
+- **Turn around:** the same night, but another land behind you.
+- **Wait:** the same land, but another hour. Orion and the triangle stand on nearly opposite sides of the sky, so when one sets, the other rises. Facing east works in summer: the triangle rises on a midsummer evening, Orion before dawn in late August. Facing west, Orion sets in the dark only in winter and spring.
 
 ## Facing west: `desert`
 
@@ -44,3 +49,27 @@ Otakar knew Betelgeuse as an armpit, إبط *ibṭ*. [Otakar, 2026-12-31] That i
 ## The fish
 
 Al-ḥūt, the fish, was on Otakar's first list. [Otakar, 2026-12-31] It lives on in Fomalhaut, فم الحوت *fam al-ḥūt*, the mouth of the fish. It is in neither painting: it stands in the south. A third view could show it.
+
+## How the sky turns
+
+Calculated on 2027-01-01 from the positions of the stars, unless a source is given.
+
+- The Summer Triangle never changes its shape; the whole sky turns around the celestial pole, near Polaris, by 15° an hour. Rising in the east, Vega leads at the top. Highest, seen from Europe facing south, Deneb is upper left, Vega upper right, Altair at the bottom. Setting in the west, Deneb is at the top.
+- The pole stands as high as your latitude. A star passes exactly overhead where your latitude equals its declination: Deneb 45°, Vega 39°, Altair 9°. In the desert the zenith falls inside the triangle; at 50° north, in Central Europe, the triangle hangs to the south of it, and Deneb never sets.
+- Vega is 52° from the North Star today. The Earth's axis turns like a spinning top, once in about 26,000 years: Vega was near the pole around 12,000 BC and will be again around AD 14,000, within about 5°. [Wikipedia, Pole star]
+
+## One arch: the Milky Way
+
+- The Milky Way is not aligned with the ecliptic, the plane of the Earth's orbit: the two are tilted by 60°. To the celestial equator the Milky Way is tilted by 63°.
+- The Sun rises as / and sets as \\, seen from the northern hemisphere, yet the Milky Way stands as \\ beside Orion in the east and as / beside Vega in the west. Otakar noticed this. [2027-01-01] The first are paths over hours, the second is a band seen all at once. On that August night it is one arch, from the east over the north, 51° high, to the west, and the two paintings show its two ends.
+- The slope changes with the hour: when the triangle rises in the east, the Milky Way lies much flatter than when it sets.
+- Towards Orion we look roughly outwards from the Galaxy, so the band is faint. Towards Deneb we look roughly where the Sun is heading on its way around the Galaxy. The bright centre is in Sagittarius.
+- In our era, the Sun crosses the Milky Way almost exactly at the solstices, by coincidence.
+
+## Zenith, azimuth, nadir
+
+Otakar found the first one. [2027-01-01] All three go back to *samt*, سمت, the direction.
+
+- **Zenith:** سمت الرأس *samt al-raʾs*, the direction of the head. Scribes misread *semt* or *zemt* as *zenit*, with *ni* for *m*. [Czech Wikipedia, quoted by Otakar] So a misread letter made this word too, like Betelgeuse.
+- **Azimuth:** السموت *al-sumūt*, the directions, the plural of the same word. [Wikipedia]
+- **Nadir:** نظير السمت *naẓīr al-samt*, the opposite of the direction. [Wikipedia]
