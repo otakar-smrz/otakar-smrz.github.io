@@ -3,10 +3,9 @@
 definition: "A creative partnership for the change you seek"
 title: "Coaching"
 or: "or"
-# Three invitations to the contact page: under the title, after the training, and at the end
+# Two invitations to the contact page: at the end with the lake, and after the training
 talk: "Let's talk"
 ask: "What change do you seek?"
-write: "Write to me"
 questions:
   - "What keeps going round in my head?"
   - "Who could help me with that?"
@@ -31,5 +30,3 @@ courses:
   - {what: "Men's Balance", who: "Martin Jára and Michal Vybíral", year: 2022}
   - {what: "Men's Journey for Fathers and Sons", who: "Ladislav Chvátal and Martin Galbavý", year: 2023}
 books: "So have books and talks by Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté and others."
-riddles: "Or start with a riddle"
-talk_title: "Happy to talk!"

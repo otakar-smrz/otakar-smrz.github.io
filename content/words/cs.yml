@@ -3,10 +3,9 @@
 definition: "Společná cesta ke změně, kterou hledáte"
 title: "Koučování"
 or: "nebo"
-# Three invitations to the contact page: under the title, after the training, and at the end
+# Two invitations to the contact page: at the end with the lake, and after the training
 talk: "Promluvme si"
 ask: "Jakou změnu hledáte?"
-write: "Napište mi"
 questions:
   - "O čem přemýšlím pořád dokola?"
   - "Kdo by mi s tím mohl pomoct?"
@@ -31,5 +30,3 @@ courses:
   - {what: "Mužská rovnováha", who: "Martin Jára a Michal Vybíral", year: 2022}
   - {what: "Mužská cesta pro otce a syny", who: "Ladislav Chvátal a Martin Galbavý", year: 2023}
 books: "A také knihy a přednášky, jejichž autory jsou Carol Dweck, Daniel Pink, Erin Meyer, Frédéric Laloux, Dan Ariely, Don Miguel Ruiz, Petr Ludwig, Ram Charan, Radvan Bahbouh, Gabor Maté a další."
-riddles: "Nebo začněte hádankou"
-talk_title: "Těším se na vás!"

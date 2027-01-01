@@ -10,11 +10,9 @@ title: Coaching
   <div class="say">
     <h1 class="define" lang="en">{% include pill.html now=en.title or=cs.or other=cs.title to="cs" %} {{ en.definition }}</h1>
     <h1 class="define" lang="cs">{% include pill.html now=cs.title or=en.or other=en.title to="en" %} {{ cs.definition }}</h1>
-    <p class="define" lang="en"><a class="button" href="/contact/?why=Coaching#en">{{ en.talk }}</a></p>
-    <p class="define" lang="cs"><a class="button" href="/contact/?why=Coaching#cs">{{ cs.talk }}</a></p>
   </div>
-  <picture><source srcset="/content/images/paintings/{{ site_.top_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.top_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.top_painting.alt | escape }}"></picture>
 </header>
+{% include lines.html name="untangle" height="560" %}
 <main>
 {% if site_.training_url != "" %}{% capture qed %}<a href="{{ site_.training_url }}">QED&nbsp;GROUP</a>{% endcapture %}{% else %}{% assign qed = "QED&nbsp;GROUP" %}{% endif %}<section class="band both">
 {% for l in (1..2) %}{% if l == 1 %}{% assign t = en %}{% assign code = "en" %}{% else %}{% assign t = cs %}{% assign code = "cs" %}{% endif %}  <article lang="{{ code }}">
@@ -31,11 +29,9 @@ title: Coaching
     <p>{{ t.books }}</p>
   </article>
 {% endfor %}</section>
-{% include lines.html name="untangle" height="560" %}
-<p class="aside"><a href="/tongues/" lang="en">{{ en.riddles }}</a><span class="between"><br></span><a href="/tongues/" lang="cs">{{ cs.riddles }}</a></p>
-<section class="band end" id="talk">
-  <h2><span lang="en">{{ en.talk_title }}</span> <span lang="cs">{{ cs.talk_title }}</span></h2>
-  <a class="button" href="/contact/?why=Coaching#en" lang="en">{{ en.write }}</a>
-  <a class="button" href="/contact/?why=Coaching#cs" lang="cs">{{ cs.write }}</a>
+<section class="last" id="talk">
+  <p lang="en"><a class="button" href="/contact/?why=Coaching#en">{{ en.talk }}</a></p>
+  <p lang="cs"><a class="button" href="/contact/?why=Coaching#cs">{{ cs.talk }}</a></p>
+  <picture><source srcset="/content/images/paintings/{{ site_.end_painting.file }}-dark.webp" media="(prefers-color-scheme:dark)"><img src="/content/images/paintings/{{ site_.end_painting.file }}.webp" width="2400" height="1200" alt="{{ site_.end_painting.alt | escape }}"></picture>
 </section>
 </main>

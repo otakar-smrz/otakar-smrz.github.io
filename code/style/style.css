@@ -22,7 +22,9 @@ nav a{color:var(--link);padding:8px 0;text-decoration:none}
 nav a:hover{text-decoration:underline}
 .hero .say{position:relative;z-index:1;padding:clamp(20px,3vw,40px) 20px 0}
 .say p{text-wrap:balance;margin-inline:auto;max-width:44ch;font-size:clamp(19px,1.8vw,22px);line-height:1.5}
-.hero img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%}
+.last{text-align:center}
+.last p{margin:0 auto;position:relative;z-index:1}
+.last img{display:block;width:100%;height:clamp(400px,50vw,860px);object-fit:cover;object-position:56% 100%}
 .both{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:64px clamp(32px,6vw,80px)}
 .asks{list-style:none;margin:28px 0 36px;padding:0;display:grid;gap:12px;justify-items:start}
 .asks li{background:var(--leaf);border-radius:26px 26px 26px 6px;padding:14px 24px;line-height:1.4}
@@ -40,10 +42,6 @@ nav a:hover{text-decoration:underline}
 #tip[hidden]{display:none}
 [lang=ar],[lang=fa]{line-height:1.9}
 [lang=ko]{word-break:keep-all}
-.end{background:var(--lake);color:#fff;text-align:center}
-.end p{margin-inline:auto}
-.end .button{background:#fff;color:#4b0082}
-.end a:focus-visible{outline-color:#fff}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:600px){nav{font-size:16px}nav div{gap:0 15px}}
 @media(max-width:600px){.more article{grid-template-columns:1fr}}
@@ -79,7 +77,7 @@ picture.open img{object-position:88% 50%}
 dl{margin:0;display:grid;gap:20px}
 dt{font-weight:700;font-size:23px}
 dd{margin:0}
-@media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}.end .button{background:#fff;color:#4b0082}}
+@media(prefers-color-scheme:dark){.button{background:#d9c2ee;color:#211030}}
 /* Music: a question first, the answer on a tap */
 .pieces{display:grid;gap:clamp(40px,5vw,68px)}
 .pieces h2{margin:0}
@@ -90,7 +88,6 @@ summary{cursor:pointer;color:var(--link);font-weight:700;padding:6px 0;width:fit
 summary::marker{color:#ffa500}
 summary:focus-visible{outline:3px solid var(--link);outline-offset:4px;border-radius:8px}
 details p{margin-top:.5em}
-.aside{max-width:none;margin:0;padding:clamp(28px,4vw,56px) 24px clamp(48px,6vw,84px);text-align:center;font-weight:700}
 .more-links{list-style:none;margin:.2em 0 0;padding:0;display:grid;gap:.45em;line-height:1.4}
 .more-links a{font-weight:700;text-decoration-thickness:2px;text-decoration-color:#ffa500}
 /* Plain information at the end of the first page */
@@ -140,6 +137,5 @@ details p{margin-top:.5em}
 .verse h1 .pill{margin-bottom:.5em}
 .go{font-weight:700}
 .go a{text-decoration-thickness:3px;text-decoration-color:#ffa500}
-.end h2{margin-bottom:.8em}
 @media(max-width:600px){nav{font-size:clamp(13px,4vw,16px)}.menu{gap:0 2.4vw;flex-wrap:nowrap}nav{padding-inline:max(4.5vw,12px)}.menu .home img{width:32px;height:32px}}
 @media(max-width:350px){.menu .home img{width:28px;height:28px}.menu{gap:0 1.8vw}}

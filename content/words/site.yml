@@ -7,4 +7,4 @@ contact_url: "https://www.linkedin.com/in/otakarsmrz"
 training_url: "https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani"
 # The address of the script behind the forms, from the steps in code/studio/inbox.md. It ends in /exec
 form_url: "https://script.google.com/macros/s/AKfycbzGhn5U57K3IwFj1GvftjwOtPedKcYfVwgm0Jsf8oxWlLZ1d0NGFslE-O_SwHBHXtMeqQ/exec"
-top_painting: {file: forest, alt: "Coarse painting of an autumn forest in indigo and orange: firs, birches and an oak beside a lake, with rocks to sit on"}
+end_painting: {file: forest, alt: "Coarse painting of an autumn forest in indigo and orange: firs, birches and an oak beside a lake, with rocks to sit on"}

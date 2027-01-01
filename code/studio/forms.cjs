@@ -68,8 +68,8 @@ const at = '@', visitor = 'visitor' + at + 'example.org';
   assert.equal(await title(), 'Koučování or coaching?'); await l.click('.pill a:visible');
   assert.equal(await title(), 'Coaching nebo koučování?'); assert.equal(await l.locator('h1:visible').count(), 1);
   await l.keyboard.press('Enter'); assert.equal(await title(), 'Koučování or coaching?');
-  assert.equal(await l.locator('a[href^="/contact/?why="]:visible').count(), 3);
-  await l.click('.end .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
+  assert.equal(await l.locator('a[href^="/contact/?why="]:visible').count(), 2);
+  await l.click('.last .button:visible'); await l.waitForURL('**/contact/?why=Coaching#cs'); assert.equal(await title(), 'Kontakt or contact?'); assert.equal(await on(l), 'Coaching'); assert.equal(await l.inputValue('[name=language]'), 'Czech');
   // The address before 2027-01-01
   await l.goto(site + '/write/?about=music'); await l.waitForURL('**/contact/?why=music'); assert.equal(await on(l), 'Music');
   await b.close(); console.log('The contact form works.');
