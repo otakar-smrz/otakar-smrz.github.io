@@ -21,7 +21,7 @@ groups:
           - {text: "The true story: classical music meets the machine, by Classics Explained", url: "https://www.youtube.com/watch?v=1tSvt8vPihc"}
           - {text: "The score I use, on IMSLP: open Brandon Amaro, 2023", url: "https://imslp.org/wiki/Bol%C3%A9ro,_M.81_(Ravel,_Maurice)"}
           - {text: "Leonard Bernstein and Boléro, from the Young People's Concert What Is Orchestration?", url: "https://youtu.be/MhcqyiUwwY0?t=2612"}
-          - {text: "The script of that concert, with Boléro", url: "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/what-is-orchestration"}
+          - {text: "The script of that concert, with Boléro", url: "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/what-is-orchestration#:~:text=the%20famous%20%22Bolero%22%20by%20Ravel"}
       - id: eleanor-rigby
         title: "Eleanor Rigby"
         by: "The Beatles, strings by George Martin"
