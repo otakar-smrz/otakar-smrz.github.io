@@ -9,6 +9,7 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 - Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
 - Affiliated with Džám-e Džam Language Institute, dzamedzam.eu. [GitHub and Google Scholar profiles, 2026-12]
+- Džám-e Džam teaches Arabic, Persian, Turkish, and Hebrew in Prague, in groups and individually, and offers translation and interpreting. [dzamedzam.eu, 2027-01-02] Linked from `/tongues/`. [Otakar asked for a text and a link, 2027-01-02]
 
 ## Leadership and growth
 
@@ -29,6 +30,8 @@ Given by Otakar for the coaching page. [Otakar, 2026-12-30]
 ## Research and open source
 
 - Ph.D. thesis at Charles University, 2007: "Functional Arabic Morphology: Formal System and Implementation". [Google Scholar]
+- Master's thesis in physics (geophysics and seismology) at Charles University, 2001: "Earthquake of Athens, 1999: Study of aftershocks". [List of defended theses of the Department of Geophysics, and LinkedIn, seen through web search 2027-01-02]
+- Both theses are linked from the projects on `/career/`. [Otakar, 2027-01-02]
 - ElixirFM, a model of Arabic morphology in Haskell: https://github.com/otakar-smrz/elixir-fm
 - Encode Arabic, conversion between Arabic script and its transliterations: https://github.com/otakar-smrz/encode-arabic
 - Prague Arabic Dependency Treebank; the 2004 paper with Hajič and others is the most cited, with 262 citations. [Google Scholar, 2026-12-28]

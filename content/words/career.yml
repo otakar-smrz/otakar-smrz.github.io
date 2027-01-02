@@ -18,6 +18,8 @@ projects:
   - {name: "Online Text Flow", url: "https://github.com/ELITR/online-text-flow", what: "The live subtitles from the story above."}
   - {name: "ElixirFM", url: "https://github.com/otakar-smrz/elixir-fm", what: "Give it an Arabic word, and it finds the root, the pattern, and the meaning."}
   - {name: "Encode Arabic", url: "https://github.com/otakar-smrz/encode-arabic", what: "Converts between Arabic script and the many ways of writing it in Latin letters."}
+  - {name: "Doctoral thesis", url: "https://dspace.cuni.cz/handle/20.500.11956/13736", what: "Functional Arabic Morphology: Formal System and Implementation, 2007. The ideas behind ElixirFM."}
+  - {name: "Master's thesis", url: "https://geo.mff.cuni.cz/prace.htm", what: "Earthquake of Athens, 1999: Study of Aftershocks, 2001. Before languages, I studied geophysics."}
   - {name: "Publications", url: "https://scholar.google.com/citations?user=flBSfMoAAAAJ", what: "Research papers on language technology, on Google Scholar."}
 invite: "What could we try together?"
 invite_text: "I am open to new collaborations, large or small."
