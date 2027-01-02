@@ -10,9 +10,6 @@ after:
   - title: "A word found in a song"
     text: "In a Czech song I play, the frowning sky is a <i lang='cs'>zlopověstné</i> sign. I took the word for an invention until I found it in a dictionary."
     link: {text: "The song, its door bell and its thunder", url: "/music/#stari"}
-  - title: "If you want to learn one"
-    text: "Džám-e Džam is a language school in Prague. It teaches Arabic, Farsi, Turkish, and Hebrew, in small groups or one to one. Its website is in Czech."
-    link: {text: "Džám-e Džam, the language school", url: "https://www.dzamedzam.eu/"}
 list:
   - lang: cs
     name: "Česky"

@@ -8,8 +8,8 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 - Offers personal, career, and executive coaching, while completing the requirements of an accredited coach training at QED GROUP: https://www.qedgroup.cz/vycviky-a-kurzy/vycvik-v-individualnim-koucovani [Otakar, 2026-12-30]
 - Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
-- Affiliated with Džám-e Džam Language Institute, dzamedzam.eu. [GitHub and Google Scholar profiles, 2026-12]
-- Džám-e Džam teaches Arabic, Persian, Turkish, and Hebrew in Prague, in groups and individually, and offers translation and interpreting. [dzamedzam.eu, 2027-01-02] Linked from `/tongues/`. [Otakar asked for a text and a link, 2027-01-02]
+- Partner in Džám-e Džam Language Institute, dzamedzam.eu, since October 2009, and a co-founder; it provides Arabic, Persian, and Turkish language services and culture consulting. [LinkedIn, quoted by Otakar, 2027-01-02] Helps with its technical operations. [Otakar, 2027-01-02]
+- Džám-e Džam teaches Arabic, Persian, Turkish, and Hebrew in Prague, in groups and individually, and offers translation and interpreting. [dzamedzam.eu, 2027-01-02] It is one of the stories on `/career/`, not on `/tongues/`, and without the year, because the page is not a timeline. [Otakar, 2027-01-02]
 
 ## Leadership and growth
 
@@ -46,7 +46,7 @@ Given by Otakar for the coaching page. [Otakar, 2026-12-30]
 
 ## Career
 
-The timeline stays on LinkedIn. `/career/` tells stories of collaborations instead; those are what Otakar values most, together with future engagements. [Otakar, 2026-12-28] No employer names on the site or in this repository. The full CV was given for reference only and must not be published.
+The timeline stays on LinkedIn. `/career/` tells stories of collaborations instead; those are what Otakar values most, together with future engagements. [Otakar, 2026-12-28] No employer names on the site or in this repository; Džám-e Džam is the exception Otakar asked for [Otakar, 2027-01-02]. The full CV was given for reference only and must not be published.
 
 Today: agentic AI, knowledge graphs, coaching, and music. Languages are part of the interests and projects; Arabic was long ago, so it is not highlighted up front. [Otakar, 2026-12-28]
 

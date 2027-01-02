@@ -10,6 +10,8 @@ stories:
     text: "My team joined knowledge graphs, forecasts, and language models so that people could ask questions about a market in their own words. What began as prototypes became services."
   - title: "Who is this text about?"
     text: "The same name can mean a person, a town, or a band. With a small research team, I worked on a system that tells them apart, and on making web search more relevant."
+  - title: "Helping a school run"
+    text: "<a href='https://www.dzamedzam.eu/'>Džám-e Džam</a> is a language school and consultancy in Prague, at home in Arabic, Persian, Turkish, and Hebrew. Others there teach, translate, and interpret. I am a partner, and I help with the technical side."
 now_title: "And now"
 now: "I work on giving AI agents the context they need: what a business knows, how it decides, and where each answer comes from."
 projects_title: "Projects you can open"

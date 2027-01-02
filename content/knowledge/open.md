@@ -4,7 +4,6 @@ Remove an item once it is settled, and record the answer where it belongs.
 
 ## Waiting for Otakar
 
-- The text about Džám-e Džam on `/tongues/`: is it right, and should it mention Otakar's own part?
 - One real test message through the form on the website: does it arrive in the Sheet and by email?
 - Otakar's coaching profile, an overview of the approach: to be provided later, for this site or as a link to a separate page. [Otakar, 2026-12-30]
 - The Czech names of the courses on `/coaching/`: they are described by topic in `content/words/cs.yml`, except "Respektovat a být respektován".
