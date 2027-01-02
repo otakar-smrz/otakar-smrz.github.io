@@ -11,7 +11,8 @@ stories:
   - title: "Who is this text about?"
     text: "The same name can mean a person, a town, or a band. With a small research team, I worked on a system that tells them apart, and on making web search more relevant."
 now_title: "And now"
-now: "I work on giving AI agents the context they need: what a business knows, how it decides, and where each answer comes from. I am also starting my coaching practice and help with the technical operations of <a href='https://www.dzamedzam.eu/' style='white-space: nowrap'>Džám-e Džam</a>, a language school in Prague where I am a partner."
+now: "I work on giving AI agents the context they need: what a business knows, how it decides, and where each answer comes from."
+now_also: "I am starting my <a href='/coaching/'>coaching</a> practice and help with the operations of <a href='https://www.dzamedzam.eu/' style='white-space: nowrap'>Džám-e Džam</a> Language Institute as a partner."
 projects_title: "Projects you can open"
 projects:
   - {name: "Website", url: "https://github.com/otakar-smrz/otakar-smrz.github.io", what: "This very one, an open-source agentic coding and creative arts experiment."}

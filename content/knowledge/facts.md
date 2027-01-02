@@ -9,7 +9,7 @@ Only facts that are already public or that Otakar has cleared for the page. The 
 - Has led diverse innovation teams and supported others in their own growth; knows the coaching approaches from personal experience. [LinkedIn services page, 2026-12]
 - LinkedIn headline begins "Agentic AI and Knowledge Graphs | Coaching f…" (cut off in the screenshot). [LinkedIn, 2026-12]
 - Partner in Džám-e Džam Language Institute, dzamedzam.eu, since October 2009, and a co-founder; it provides Arabic, Persian, and Turkish language services and culture consulting. [LinkedIn, quoted by Otakar, 2027-01-02] Helps with its technical operations. [Otakar, 2027-01-02]
-- Džám-e Džam teaches Arabic, Persian, Turkish, and Hebrew in Prague, in groups and individually, and offers translation and interpreting. [dzamedzam.eu, 2027-01-02] On `/career/`, it has one sentence under "And now", beside the coaching practice that Otakar is starting; no story of its own, and no year, because the page is not a timeline. [Otakar, 2027-01-02]
+- Džám-e Džam teaches Arabic, Persian, Turkish, and Hebrew in Prague, in groups and individually, and offers translation and interpreting. [dzamedzam.eu, 2027-01-02] On `/career/`, it has one sentence, a paragraph of its own in Otakar's words, under "And now", beside the coaching practice that Otakar is starting; no story of its own, and no year, because the page is not a timeline. [Otakar, 2027-01-02]
 
 ## Leadership and growth
 
